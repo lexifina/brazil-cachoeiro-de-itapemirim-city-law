@@ -1,0 +1,1452 @@
+{
+ "country": {
+  "code": "BR-ES-CACHOEIRO-DE-ITAPEMIRIM",
+  "name": "Cachoeiro de Itapemirim",
+  "slug": "brazil-cachoeiro-de-itapemirim-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cachoeiro de Itapemirim (SAPL)",
+   "email": "sapl@cachoeirodeitapemirim.es.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cachoeiro de Itapemirim, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cachoeirodeitapemirim.es.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cachoeiro de Itapemirim, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Cachoeiro de Itapemirim, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cachoeirodeitapemirim.es.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "24 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2018-07621": {
+   "label": "Lei nº 7.621, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA HERBERT JOSÉ DE SOUZA, A VIA LOCAL NÚMERO 03 DO LOTEAMENTO LIBERDADE,LOCALIZADO NO BAIRRO MARBRASA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/660",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07620": {
+   "label": "Lei nº 7.620, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA MÁRIO JURUNA, A VIA LOCAL NÚMERO 02 DO LOTEAMENTO LIBERDADE,LOCALIZADO NO BAIRRO MARBRASA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/659",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07619": {
+   "label": "Lei nº 7.619, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA LEOLINDA DALTRO, A VIA LOCAL NÚMERO 01 DO LOTEAMENTO LIBERDADE,LOCALIZADO NO BAIRRO MARBRASA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/658",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07618": {
+   "label": "Lei nº 7.618, de 5 de dezembro de 2018",
+   "title": "ALTERA DISPOSITIVOS DA LEI Nº 7035, DE 18 DE JULHO DE 2014.",
+   "kind": "law",
+   "enacted": "2018-12-05",
+   "published": "2018-12-05",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/594",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07617": {
+   "label": "Lei nº 7.617, de 5 de dezembro de 2018",
+   "title": "ALTERA DISPOSITIVOS DA LEI Nº 7579, DE 22 DE AGOSTO DE 2018.(PROGRAMA DE APOSENTADORIA INCENTIVADA - PAI).",
+   "kind": "law",
+   "enacted": "2018-12-05",
+   "published": "2018-12-05",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/593",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07612": {
+   "label": "Lei nº 7.612, de 28 de novembro de 2018",
+   "title": "ALTERA DISPOSITIVO DA LEI Nº 7578, DE 22 DE AGOSTO DE 2018.(PROGRAMA DE DESLIGAMENTO VOLUNTÁRIO - PDV 2.",
+   "kind": "law",
+   "enacted": "2018-11-28",
+   "published": "2018-11-28",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/586",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07611": {
+   "label": "Lei nº 7.611, de 22 de novembro de 2018",
+   "title": "ALTERA O DISPOSITIVOS DA LEI Nº 7540 DE 28 DE DEZEMBRO DE 2017",
+   "kind": "law",
+   "enacted": "2018-11-22",
+   "published": "2018-11-22",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/581",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07610": {
+   "label": "Lei nº 7.610, de 22 de novembro de 2018",
+   "title": "INSTITUI O DIA MUNICIPAL DA PREVENÇÃO DA GRAVIDEZ NA ADOLESCÊNCIA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-11-22",
+   "published": "2018-11-22",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/584",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07609": {
+   "label": "Lei nº 7.609, de 22 de novembro de 2018",
+   "title": "INSTITUI NO ÂMBITO DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES, A SEMANA MUNICIPAL DE COMBATE A VIOLÊNCIA CONTRA O PROFESSOR, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-11-22",
+   "published": "2018-11-22",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/583",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07605": {
+   "label": "Lei nº 7.605, de 16 de novembro de 2018",
+   "title": "AUTORIZA O PODER EXECUTIVO MUNICIPAL A CRIAR PROGRAMAS, CRIAR AÇÕES E TRANSFERIR AÇÃO DE PROGRAMA DO PLANO PLURIANUAL PARA O EXERCÍCIO DE 2019 E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-11-16",
+   "published": "2018-11-16",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/580",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07603": {
+   "label": "Lei nº 7.603, de 16 de novembro de 2018",
+   "title": "AUTORIZA O PODER EXECUTIVO MUNICIPAL A CRIAR AÇÃO DE PROGRAMA NO PLANO PLURIANUAL PARA O EXERCÍCIO DE 2018, A TRANSFERIR RECURSOS FINANCEIROS DA AGERSA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-11-16",
+   "published": null,
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/588",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07602": {
+   "label": "Lei nº 7.602, de 16 de novembro de 2018",
+   "title": "DISPÕE SOBRE A CONCESSÃO E PRESTAÇÃO DE CONTAS DA SUBVENÇÃO PARA INVESTIMENTOS, PARA SUBSÍDIO DAS OBRAS DE EXTENSÃO DE REDES DE DISTRIBUIÇÃO DE ÁGUA.",
+   "kind": "law",
+   "enacted": "2018-11-16",
+   "published": "2018-11-16",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/579",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07601": {
+   "label": "Lei nº 7.601, de 5 de novembro de 2018",
+   "title": "AUTORIZA O PODER EXECUTIVO MUNICIPAL A REALIZAR CAMPANHAS COM A FINALIDADE DE ESTIMULAR A EMISSÃO DE DOCUMENTOS FISCAIS, VISANDO A AMPLIAÇÃO DA RECEITA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-11-05",
+   "published": null,
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/576",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07595": {
+   "label": "Lei nº 7.595, de 5 de outubro de 2018",
+   "title": "DISPÕE SOBRE A REESTRUTURAÇÃO DO CONSELHO CONSULTIVO DO MONUMENTO DO ITABIRA - MNI DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-10-05",
+   "published": null,
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/573",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07587": {
+   "label": "Lei nº 7.587, de 11 de setembro de 2018",
+   "title": "AUTORIZA O PODER EXECUTIVO MUNICIPAL A ABERTURA DE CRÉDITO ESPECIAL PARA INCLUSÃO DE DESPESA NÃO PREVISTA NA SECRETARIA MUNICIPAL DE EDUCAÇÃO E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-09-11",
+   "published": "2018-09-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/561",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07586": {
+   "label": "Lei nº 7.586, de 11 de setembro de 2018",
+   "title": "AUTORIZA O PODER EXECUTIVO MUNICIPAL A ABERTURA DE CRÉDITO ESPECIAL PARA INCLUSÃO DE DESPESA NÃO PREVISTA NA SECRETARIA DE ADMINISTRAÇÃO - SEMAD E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-09-11",
+   "published": "2018-09-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/560",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07585": {
+   "label": "Lei nº 7.585, de 11 de setembro de 2018",
+   "title": "ALTERA DESTINAÇÃO DE IMÓVEL MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-09-11",
+   "published": "2018-09-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/559",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07578": {
+   "label": "Lei nº 7.578, de 22 de agosto de 2018",
+   "title": "PROJETO DE LEI Nº22/2018 INSTITUI O PROGRAMA DE DESLIGAMENTO VOLUNTÁRIO 2-PDV DOS EMPREGADOS PÚBLICOS MUNICIPAIS DO PODER EXECUTIVO MUNICIPAL.",
+   "kind": "law",
+   "enacted": "2018-08-22",
+   "published": "2018-08-23",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/557",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07577": {
+   "label": "Lei nº 7.577, de 7 de agosto de 2018",
+   "title": "CRIA O FUNDO MUNICIPAL DE EDUCAÇÃO INFANTIL - FMEI DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, EM CONFORMIDADE COM A LEI ESTADUAL Nº 10.787, DE 18 DE DEZEMBRO DE 2017, REGULAMENTADA PELO DECRETO Nº 4217-R, DE 08 DE FEVEREIRO DE 2018, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-08-07",
+   "published": "2018-08-09",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/556",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07575": {
+   "label": "Lei nº 7.575, de 13 de julho de 2018",
+   "title": "FICA DENOMINADA COMO RUA MARILENE SPOLADORI BIAQUE A PROJETADA QUE SE INICIA NA RUA JOSÉ RIBEIRO AVELAR E TERMINA SEM SAÍDA, LOCALIZADA NO DISTRITO DE CÓRREGO DOS MONOS, NESTE MUNICÍPIO.",
+   "kind": "law",
+   "enacted": "2018-07-13",
+   "published": "2018-07-23",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/525",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07573": {
+   "label": "Lei nº 7.573, de 9 de julho de 2018",
+   "title": "INSTITUI O DIA MUNICIPAL DO VIGILANTE NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "2018-07-09",
+   "published": "2018-07-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/523",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07572": {
+   "label": "Lei nº 7.572, de 9 de julho de 2018",
+   "title": "INSTITUI O JUNHO VERMELHO, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, PARA CONSCIENTIZAÇÃO DA DOAÇÃO DE SANGUE, A SER COMEMORADO NO MÊS DE JUNHO DE CADA ANO.",
+   "kind": "law",
+   "enacted": "2018-07-09",
+   "published": "2018-07-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/536",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07571": {
+   "label": "Lei nº 7.571, de 9 de julho de 2018",
+   "title": "DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.(RUA DOMINGOS TROCATE MOREIRA, A RUA PROJETADA Nº 274, NA LOCALIDADE DO BAIRRO SÃO LUCAS).",
+   "kind": "law",
+   "enacted": "2018-07-09",
+   "published": "2018-07-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/529",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07570": {
+   "label": "Lei nº 7.570, de 26 de junho de 2018",
+   "title": "INSTITUI O TÍQUETE FEIRA PARA OS SERVIDORES DO PODER LEGISLATIVO MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "2018-06-26",
+   "published": "2018-06-28",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/521",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2018-07621",
+   "short": "Lei 7621/2018",
+   "title": "Lei nº 7.621, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/660",
+   "first_law": "lei-2018-07621",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/660/7621.pdf",
+     "sha256": "5e1fef19bd53ab7115d04e66616a5ea8f4ce94e8d79e4ba4e9c36729ce65b3f7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7621/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"HERBERT JOSÉ DE SOUZA\", a via local número 03 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7622/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"MARIA QUITÉRIA\", a via local número 04 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.621, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07620",
+   "short": "Lei 7620/2018",
+   "title": "Lei nº 7.620, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/659",
+   "first_law": "lei-2018-07620",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/659/7620.pdf",
+     "sha256": "05ade0bd9f6368f77c5a24840b4c05d57ee80c6cee4bd47f870ec148fe1743a1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7620/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"MÁRIO JURUNA\", a via local número 02 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7621/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"HERBERT JOSÉ DE SOUZA\", a via local número 03 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7622/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"MARIA QUITÉRIA\", a via local número 04 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.620, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07619",
+   "short": "Lei 7619/2018",
+   "title": "Lei nº 7.619, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/658",
+   "first_law": "lei-2018-07619",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/658/7619.pdf",
+     "sha256": "b572642198e8b4c5793b51fdee455dc03a95d39fdd4088424b04ce32b0476ba4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7619/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"LEOLINDA DALTRO\", a via local número 01 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7620/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"MÁRIO JURUNA\", a via local número 02 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7621/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"HERBERT JOSÉ DE SOUZA\", a via local número 03 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7622/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"MARIA QUITÉRIA\", a via local número 04 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.619, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07618",
+   "short": "Lei 7618/2018",
+   "title": "Lei nº 7.618, de 5 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/594",
+   "first_law": "lei-2018-07618",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-05",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/594/lei_7618.pdf",
+     "sha256": "0d8c2e47e6d8560082c0a250817262a94abdd138c9c2fd8350da876dc8227ac5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7618 ALTERA DISPOSITIVOS DA LEI N° 7035, DE 18 DE JULHO DE 2014.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os §§ 1° e 2° do artigo 13, da Lei n° 7035, de 18 de julho de 2014, passam a vigorar conforme a seguir:\n\"Art. 13 (...)\n§ 1º. Sem prejuízo aos demais órgãos que podem participar, as seguintes Secretarias deverão necessariamente fazer parte da CAISAN: Desenvolvimento Social, Agricultura e Interior, Educação, Meio Ambiente e Saúde.\n§ 2º. Os titulares das Secretarias integrantes da CAISAN formarão o Pleno Secretarial, em conformidade com o artigo 11 da Lei Federal n° 11.346/06. No caso de impedimento ou ausência do titular, será convocado o suplente indicado da secretaria.\n(...).\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 04 de dezembro de 2018.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO Nº 28.150 O PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, RESOLVE:\nArt. 1° Exonerar, a pedido, do respectivo cargo em comissão, a servidora abaixo mencionada, lotada na Secretaria Municipal de Educação - SEME, a partir de 03 de dezembro de 2018, conforme segue:\nSERVIDORA CARGO EM COMISSÃO PADRÃO LOTAÇÃO Simone Damascena Cordeiro Subsecretária de Apoio ao Ensino CE 3 SEME\nArt. 2° Exonerar os servidores abaixo relacionados, dos respectivos cargos em comissão, lotados nas Secretarias Municipais descritas, a partir das referidas datas, conforme segue:\nServidor Cargo Em Comissão Padrão Lotação A Partir De IVONI CARMEN COSTA FURLAN Gerente De Captação De Recursos, Programas E Projetos C 2 Seme 03/12/2018 RÊNIA LOPES BIAZATI Coordenadora De Contratos E Convênios C 4 Seme 03/12/2018 REGIANE DE FÁTIMA ELIAS ALVES Assessora Técnica De Nível Médio C 5 Seme 30/11/2018\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Nomear os servidores abaixo relacionados para exercerem os respectivos cargos em comissão, em conformidade com o padrão de remuneração citado, lotados nas Secretarias Municipais descritas, a partir de 03 de dezembro de 2018, fixando-lhes o vencimento mensal estabelecido nos termos da Lei n° 7516/17:\nSERVIDOR CARGO EM COMISSÃO PADRÃO LOTAÇÃO IVONI CARMEN COSTA FURLAN Subsecretária de Apoio ao Ensino CE 3 SEME RÊNIA LOPES BIAZATI Gerente de Captação de Recursos, Programas e Projetos C 2 SEME ERIKA LARYSSA VIANNA GOMES Coordenadora de Contratos e Convênios C 4 SEME CASSIANO GONÇALVES AGOSTINHO Assessor Técnico de Nível Médio C 5 SEME ANA LÚCIA PASSINI Gerente de Obrigações Legais e Informações C 2 SEMFA CONSTANTINO NUNES ATHANÁZIO Gerente de Análise, Estatística e de Processamento de Autos de Infração C 2 SEMSET MARILENE GOZZI PEREIRA Gerente de Logística, Manutenção, Patrimônio e Almoxarifado C 2 SEMDES\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Tornar sem efeito, a partir de 26 de novembro de 2018, a nomeação de Thiago Rainho Fontoura, no cargo em comissão de Coordenador de Modernização da Frota, Padrão C 4, na SEMTRA, constante do Decreto n° 28.123/18.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Revogam-se as disposições em contrário.\nCachoeiro de Itapemirim, 03 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.618, de 5 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07617",
+   "short": "Lei 7617/2018",
+   "title": "Lei nº 7.617, de 5 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/593",
+   "first_law": "lei-2018-07617",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-05",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/593/lei_7617.pdf",
+     "sha256": "1617bd38d076d72534fe8a14a4d3909d5e8fc63f0c05f755f51c92a690b7501e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7617 ALTERA DISPOSITIVOS DA LEI N° 7579, DE 22 DE AGOSTO DE 2018.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O parágrafo único do artigo 1° da Lei n° 7579, de 22/08/2018, que instituiu o Programa de Aposentadoria Incentivada - PAI, fica alterado, passando a vigorar conforme a seguir:\n\"Art. 1° (...)\nParágrafo único. O período para adesão ao programa será entre 15/08/2018 a 14/12/2018.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os artigos 11 e 12 da Lei n° 7579, de 22/08/2018, que Cachoeiro de Itapemirim (ES), quarta-feira, 05 de dezembro de 2018 DOM nº 5716 Página 10 instituiu o Programa de Aposentadoria Incentivada - PAI, ficam alterados, passando a vigorar conforme a seguir:\n\"Art. 11. Será destinado R$ 9.000.000,00 (nove milhões de reais) como valor máximo a custear todas as despesas com o pagamento dos incentivos financeiros relativos a presente lei.\nParágrafo único. (...)\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Fica o Poder Executivo Municipal autorizado a incluir despesa não prevista no orçamento 2018, criando para tanto o seguinte:\nUnidade Orçamentária Programa de Trabalho Natureza da Despesa Fonte Valor - R$ 18.01 04.122.1841.2.163 3.1.90.94.01 - INDENIZAÇÕES POR DEMISSÃO E COM PROGRAMAS DE INCENTIVOS A DEMISSÃO VOLUNTÁRIA - TRAB. ATIVO CIVIL 3.000.0001 - RECURSOS ORDINÁRIOS 9.000.000,00 \"\nArt. 2° Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim - ES, 04 de dezembro de 2018.\nVICTOR DA SILVA COELHO Prefeito Municipal LEI Nº 7618 ALTERA DISPOSITIVOS DA LEI N° 7035, DE 18 DE JULHO DE 2014.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\nArt. 1º Os §§ 1° e 2° do artigo 13, da Lei n° 7035, de 18 de julho de 2014, passam a vigorar conforme a seguir:\n\"Art. 13 (...)\n§ 1º. Sem prejuízo aos demais órgãos que podem participar, as seguintes Secretarias deverão necessariamente fazer parte da CAISAN: Desenvolvimento Social, Agricultura e Interior, Educação, Meio Ambiente e Saúde.\n§ 2º. Os titulares das Secretarias integrantes da CAISAN formarão o Pleno Secretarial, em conformidade com o artigo 11 da Lei Federal n° 11.346/06. No caso de impedimento ou ausência do titular, será convocado o suplente indicado da secretaria.\n(...).\"\nArt. 2° Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 04 de dezembro de 2018.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO Nº 28.150 O PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, RESOLVE:\nArt. 1° Exonerar, a pedido, do respectivo cargo em comissão, a servidora abaixo mencionada, lotada na Secretaria Municipal de Educação - SEME, a partir de 03 de dezembro de 2018, conforme segue:\nSERVIDORA CARGO EM COMISSÃO PADRÃO LOTAÇÃO Simone Damascena Cordeiro Subsecretária de Apoio ao Ensino CE 3 SEME\nArt. 2° Exonerar os servidores abaixo relacionados, dos respectivos cargos em comissão, lotados nas Secretarias Municipais descritas, a partir das referidas datas, conforme segue:\nServidor Cargo Em Comissão Padrão Lotação A Partir De IVONI CARMEN COSTA FURLAN Gerente De Captação De Recursos, Programas E Projetos C 2 Seme 03/12/2018 RÊNIA LOPES BIAZATI Coordenadora De Contratos E Convênios C 4 Seme 03/12/2018 REGIANE DE FÁTIMA ELIAS ALVES Assessora Técnica De Nível Médio C 5 Seme 30/11/2018\nArt. 3° Nomear os servidores abaixo relacionados para exercerem os respectivos cargos em comissão, em conformidade com o padrão de remuneração citado, lotados nas Secretarias Municipais descritas, a partir de 03 de dezembro de 2018, fixando-lhes o vencimento mensal estabelecido nos termos da Lei n° 7516/17:\nSERVIDOR CARGO EM COMISSÃO PADRÃO LOTAÇÃO IVONI CARMEN COSTA FURLAN Subsecretária de Apoio ao Ensino CE 3 SEME RÊNIA LOPES BIAZATI Gerente de Captação de Recursos, Programas e Projetos C 2 SEME ERIKA LARYSSA VIANNA GOMES Coordenadora de Contratos e Convênios C 4 SEME CASSIANO GONÇALVES AGOSTINHO Assessor Técnico de Nível Médio C 5 SEME ANA LÚCIA PASSINI Gerente de Obrigações Legais e Informações C 2 SEMFA CONSTANTINO NUNES ATHANÁZIO Gerente de Análise, Estatística e de Processamento de Autos de Infração C 2 SEMSET MARILENE GOZZI PEREIRA Gerente de Logística, Manutenção, Patrimônio e Almoxarifado C 2 SEMDES\nArt. 4° Tornar sem efeito, a partir de 26 de novembro de 2018, a nomeação de Thiago Rainho Fontoura, no cargo em comissão de Coordenador de Modernização da Frota, Padrão C 4, na SEMTRA, constante do Decreto n° 28.123/18.\nArt. 5° Revogam-se as disposições em contrário.\nCachoeiro de Itapemirim, 03 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.617, de 5 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07612",
+   "short": "Lei 7612/2018",
+   "title": "Lei nº 7.612, de 28 de novembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/586",
+   "first_law": "lei-2018-07612",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-11-28",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/586/lei_7612.pdf",
+     "sha256": "c56775efcaa99aa8f557b93c0148f37814e139e06d25532ec147856829a9364d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7612 ALTERA DISPOSITIVO DA LEI N° 7578, DE 22 DE AGOSTO DE 2018.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O parágrafo único do artigo 1° da Lei n° 7578, de 22/08/2018, que instituiu o Programa de Desligamento Voluntário - PDV 2, fica alterado, passando a vigorar conforme a seguir:\n\"Art. 1° (...)\nParágrafo único. O período para adesão ao programa será entre 15/08/2018 a 14/12/2018.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim - ES, 27 de novembro de 2018.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO Nº 28.102 O Prefeito Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, DECRETA:\nArt. 1º Determinar o cancelamento dos Empenhos e Saldos de Empenhos de Exercícios Anteriores da Agência Municipal de Regulação dos Serviços Públicos Delegados - AGERSA, relacionados abaixo, como restos a pagar, em função da não efetivação de fornecimento e/ou prestação de serviços para os quais foram emitidos, da prescrição conforme Art. 1º do Decreto nº 20.910, de 06 de janeiro de 1932 e do Art. 70 do Decreto Federal nº 93.872, de 23 de dezembro de 1986 e de acordo com o artigo 68 do Decreto Federal nº 93.872, de 23 de dezembro de 1986, no valor total de R$ 4.810,02 (Quatro mil. oitocentos e dez reais, dois centavos).\nNº/Ano Empenho Credor Valor 0000001/2013 FOLHA DE PAGAMENTO 767,34 0000222/2015 FOLHA DE PAGAMENTO 90,00 0000318/2015 VIAÇÃO REAL ITA LTDA 312,00 0000014/2016 FOLHA DE PAGAMENTO 311,75 0000140/2016 LUCIELE NOLASCO SILVA 100,00 0000141/2016 TATIANA APARECIDA PIROVANI RODRIGUES 888,00 0000148/2016 RUI CRISOSTOMO DE VARGAS 560,00 0000004/2017 FOLHA DE PAGAMENTO 184,88 0000006/2017 ESCELSA - ESP CENT ELET SA 29,47 0000023/2017 AUTO POSTO BANCEIRA 1.173,98 0000211/2017 AZ TURISMO E VIAGENS LTDA - EPP 392,60 TOTAL GERAL 4.810,02\nArt. 2º Este Decreto entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 13 de novembro de 2018.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO Nº 28.129 O PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, RESOLVE:\nArt. 1º Homologar as Resoluções n° 271, 272, 273 e 274/2018, datadas de 22 de novembro de 2018, em anexo, exaradas pelo Conselho Municipal de Saúde de Cachoeiro de Itapemirim.\nArt. 2º Este Decreto entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 27 de novembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.612, de 28 de novembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07611",
+   "short": "Lei 7611/2018",
+   "title": "Lei nº 7.611, de 22 de novembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/581",
+   "first_law": "lei-2018-07611",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-11-22",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/581/lei_7611.pdf",
+     "sha256": "b480ad69c9bee4b89b81e92936a709c1e0d3fbbc159d79ede315a454a270fb9e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7611 ALTERA DISPOSITIVOS DA LEI N° 7.540, DE 28 DE DEZEMBRO DE 2017.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O artigo 16 da Lei n° 7.540, de 28 de dezembro de 2017, passa a vigorar com a seguinte redação:\n\"Art. 16. Aplica-se o disposto nesta lei aos servidores públicos municipais estatutários, celetistas, contratados, ocupantes de cargos comissionados e aos conselheiros municipais.\n§ 1°. Os recursos financeiros utilizados na concessão de diárias aos conselheiros municipais serão aqueles provenientes de fundos específicos do conselho municipal no qual o conselheiro pertencer.\n§ 2°. Quando o conselho não possuir fundo específico para tal fim, deverá usufruir da verba de dotação destinada para despesas, conforme orçamento anual, sendo vedada a utilização de recurso do tesouro municipal.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim - ES, 21 de novembro de 2018.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO Nº 28.119 CONVOCA A 5ª CONFERÊNCIA MUNICIPAL DOS DIREITOS DA PESSOA IDOSA.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, Considerando a convocação da 5ª Conferência Nacional, de acordo com a Resolução do CNDI - Conselho Nacional dos Direitos da Pessoa Idosa Nº 42, de 9 de julho de 2018, para novembro de 2019;\nConsiderando, também, a convocação de V Conferência Estadual, de acordo com a Resolução do CEDDIPI - Conselho Estadual de Defesa dos Direitos da Pessoa Idosa Nº 001, de 12 de março de 2018, para até 15 de agosto de 2019;\nConsiderando, ainda, que o prazo para os municípios realizarem as suas Conferências Municipais dos Direitos da Pessoa Idosa se encerra em 31 de março de 2019, RESOLVE:\nArt. 1º Convocar a 5ª Conferência Municipal dos Direitos da Pessoa Idosa, a ser realizada nos dias 29 e 30 de novembro de 2018, sob a responsabilidade da Secretaria Municipal de Desenvolvimento Social - SEMDES em parceria com o Centro Universitário São Camilo.\nArt. 2º A 5ª Conferência Municipal dos Direitos da Pessoa Idosa será realizada no auditório do Centro Universitário São Camilo situado à Rua São Camilo de Lellis nº 1, Bairro Paraíso, nesta cidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A 5ª Conferência Municipal dos Direitos da Pessoa Idosa terá como objetivo debater tema: \"Os desafios de envelhecer no século XXI e o papel das políticas públicas\", além de discutir sobre a efetivação da Política de Atenção da Pessoa Idosa no âmbito Municipal e Estadual da Pessoa Idosa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A 5ª Conferência Municipal de Defesa dos Direitos da Pessoa Idosa será presidida de forma colegiada, pelo Conselho Municipal do Idoso e pela Secretaria Municipal de Desenvolvimento Social.\n.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas com a 5ª Conferência Municipal dos Direitos da Pessoa Idosa correrão por conta de recursos da Secretaria Municipal de Desenvolvimento Social.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Este Decreto entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 21 de novembro de 2018\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.611, de 22 de novembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07610",
+   "short": "Lei 7610/2018",
+   "title": "Lei nº 7.610, de 22 de novembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/584",
+   "first_law": "lei-2018-07610",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-11-22",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/584/lei_7610.pdf",
+     "sha256": "29c36df2ba121460db06648e4718ebe68479a04ef1c2f12e633156b06339619f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7610/2018 INSTITUI O DIA MUNICIPAL DA PREVENÇÃO DA GRAVIDEZ NA ADOLESCÊNCIA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído o \"DIA MUNICIPAL DA PREVENÇÃO DA GRAVIDEZ NA ADOLESCÊNCIA\" no Município de Cachoeiro de Itapemirim, a ser comemorado na data de 26 de setembro de cada ano.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 14 de novembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.610, de 22 de novembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07609",
+   "short": "Lei 7609/2018",
+   "title": "Lei nº 7.609, de 22 de novembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/583",
+   "first_law": "lei-2018-07609",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-11-22",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/583/lei_7609.pdf",
+     "sha256": "b497e16006f0bf19493793aac6bb9655e410b9942f6c2ad89c566160cef2a047",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7609/2018.\nINSTITUI NO ÂMBITO DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM - ES, A \"SEMANA MUNICIPAL DE COMBATE À VIOLÊNCIA CONTRA O PROFESSOR\" E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído no âmbito do Município de Cachoeiro de Itapemirim - ES, a Semana Municipal de Combate à Violência Contra o Professor, a ser comemorada anualmente durante a semana do dia 15 de outubro, data que se comemora o Dia do Professor.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- São objetivos fundamentais da Semana:\nI - Promover ações voltadas para a prevenção e debate da temática, tais como palestras, debates, eventos teatrais e musicais, bem como atividades de lazer relacionadas ao combate à violência contra o professor, assim como à saúde e bem-estar social do professor;\nII - Explanar conhecimentos importantes para o combate da violência contra o professor, assim como à saúde psíquica e física, nas diferentes etapas da sua vida, fortalecendo a prevenção e quebrando tabus e barreiras que impeçam cuidados necessários para uma vida saudável do docente;\nIII - Acompanhar, informar e conscientizar os professores e a população em geral acerca do crescente índice de violência, bem como os cuidados que devem ser adotados em casos de violência física ou psíquica;\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O Poder Executivo, diretamente ou por seus órgãos, poderá compor as atividades e fornecer apoio à realização da Semana, envolvendo todas as Secretarias que porventura possam promover ações para fortalecimento da presente Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Não ocorrerão despesas resultantes da execução desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 14 de novembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7610/2018 INSTITUI O DIA MUNICIPAL DA PREVENÇÃO DA GRAVIDEZ NA ADOLESCÊNCIA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica instituído o \"DIA MUNICIPAL DA PREVENÇÃO DA GRAVIDEZ NA ADOLESCÊNCIA\" no Município de Cachoeiro de Itapemirim, a ser comemorado na data de 26 de setembro de cada ano.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 14 de novembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.609, de 22 de novembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07605",
+   "short": "Lei 7605/2018",
+   "title": "Lei nº 7.605, de 16 de novembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/580",
+   "first_law": "lei-2018-07605",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-11-16",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/580/lei_7605.pdf",
+     "sha256": "a1e7bc38f6db480b88292635fa411ff74e3cf665df2380ed0a2599df50c2f7f3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7605 AUTORIZA O PODER EXECUTIVO MUNICIPAL A CRIAR PROGRAMAS, CRIAR AÇÕES E TRANSFERIR AÇÃO DE PROGRAMA DO PLANO PLURIANUAL PARA O EXERCÍCIO DE 2019 DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a transferir a Ação 2-117 Manutenção do Centro de Especialidades Odontológicas - CEO do Programa 1633 - ATENÇÃO ESPECIALIZADA EM SAÚDE, para o Programa 1632 - ATENÇÃO PRIMÁRIA A SAÚDE, ambos da Secretaria Municipal de Saúde no exercício de 2019, constante do Plano Plurianual do Município de Cachoeiro de Itapemirim para o quadriênio 2018 a 2021, aprovado pela Lei Municipal n° 7.510, de 28 de novembro de 2017.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Executivo Municipal autorizado a efetuar a mudança no descritivo do Projeto 1.036 - BIENAL DO REI ROBERTO CARLOS para 1.036 - SEMANA DO REI ROBERTO CARLOS, constante do Plano Plurianual do Município de Cachoeiro de Itapemirim para o quadriênio 2018 a 2021, aprovado pela Lei Municipal 7.510, de 28 de novembro de 2017.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica o Poder Executivo Municipal autorizado a incluir o PROGRAMA 0752 - AVANCAR CIDADE CACHOEIRO e suas ações no Plano Plurianual do Município de Cachoeiro de Itapemirim para o quadriênio 2018 a 2021, aprovado pela Lei Municipal 7.510, de 28 de novembro de 2017, conforme disposto em seu art. 3º.\nPROGRAMA:\n0752 - AVANCAR CIDADES CACHOEIRO ÓRGÃO RESPONSÁVEL 07 - SEC MUNIC DE DESENV URBANO Tipo de Programa:\nFinalístico PÚBLICO ALVO:\nPopulação BASE ESTRATÉGICA:\n3 - Desenvolvimento Urbano, Meio Ambiente e Agricultura Tipo de Execução:\nSetorial SECRETARIA (AS) EXECUTORA (AS) 07 - SEMDURB INDICADOR (ES) Nome do Indicador Unidade de Medida Índice Recente Índice Futuro Taxa de Execução Financeira % AÇÃO (ES) Código Tipo Esfera Orçamento Nome da Ação Produto da Ação Metas do Período Unidade de Medida Valor de Referência 1- Projeto Fiscal PAVIMENTACAO NOVA OBRA REALIZADA Física unidade % Financeira Valor em R$ 18.852.100,00 1 - Projeto Fiscal MICRODRENAGEM OBRA REALIZADA Física unidade % Financeira Valor em R$ 1.800.000,00 1 - Projeto Fiscal S I N A L I Z A C A O VIARIA OBRA REALIZADA Física unidade % Financeira Valor em R$ 346.900,00 1 - Projeto Fiscal CALCADA COM ACESSIBILIDADE OBRA REALIZADA Física unidade % Financeira Valor em R$ 4.443.000,00 1 - Projeto Fiscal CICLOFAIXA OBRA REALIZADA Física unidade % Financeira Valor em R$ 420.000,00 1 - Projeto Fiscal BICICLETARIO OBRA REALIZADA Física unidade % Financeira Valor em R$ 5.000,00 1 - Projeto Fiscal ABRIGO DE ÔNIBUS OBRA REALIZADA Física unidade % Financeira Valor em R$ 970.000,00 1 - Projeto Fiscal REVEGETACAO, ARBORIZACAO E IMPLEMENTACAO DE ÁREAS VERDES OBRA REALIZADA Física unidade % Financeira Valor em R$ 91.000,00 1 - Projeto Fiscal CONTENCAO DE ENCOSTAS OBRA REALIZADA Física unidade % Financeira Valor em R$ 2.000.000,00 1 - Projeto Fiscal I L U M I N A C A O PÚBLICA OBRA REALIZADA Física unidade % Financeira Valor em R$ 72.000,00 1 - Projeto Fiscal A Ç Õ E S MITIGADORAS OBRA REALIZADA Física unidade % Financeira Valor em R$ 1.000.000,00 Resumo por Categoria Valor Previsto Resumo por Fonte Valor Previsto Despesas Correntes 3.072.000,00 Tesouro Municipal 0,00 Despesas de Capital 2.928.000,00 Convênios Estado 0,00 Valor Previsto Total 30.000.000,00 Convênios União 0,00 Operações de Crédito 30.000.000,00 Parcerias 0,00\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica o Poder Executivo Municipal autorizado a incluir o PROGRAMA 1251 - TURISMO CACHOEIRO e suas ações no Plano Plurianual do Município de Cachoeiro de Itapemirim para o quadriênio 2018 a 2021, aprovado pela Lei Municipal 7.510, de 28 de novembro de 2017, conforme disposto em seu art. 3º.\nPROGRAMA:\n1251 - TURISMO CACHOEIRO ÓRGÃO RESPONSÁVEL 12 - SEC MUNIC DE CULTURA E TURISMO Tipo de Programa:\nFinalístico PÚBLICO ALVO:\nPopulação BASE ESTRATÉGICA:\n2 - Desenvolvimento Social Tipo de Execução:\nSetorial SECRETARIA (AS) EXECUTORA (AS) 12 - SEMCULT Cachoeiro de Itapemirim (ES), sexta-feira, 16 de novembro de 2018 DOM nº 5703 Página 10 INDICADOR (ES) Nome do Indicador Unidade de Medida Índice Recente Índice Futuro Taxa de Execução Financeira % AÇÃO (ES) Código Tipo Esfera Orçamento Nome da Ação Produto da Ação Metas do Período Unidade de Medida Valor de Referência 2 - Atividade Fiscal E V E N T O S TURÍSTICOS E V E N T O REALIZADO Física unidade % Financeira Valor em R$ 55.000,00 2 - Atividade Fiscal GESTAO DE TURISMO A T I V I D A D E MANTIDA Física unidade % Financeira Valor em R$ 641.000,00 Resumo por Categoria Valor Previsto Resumo por Fonte Valor Previsto Despesas Correntes 667.000,00 Tesouro Municipal 696.000,00 Despesas de Capital 29.000,00 Convênios Estado 0,00 Valor Previsto Total 696.000,00 Convênios União 0,00 Operações de Crédito 0,00 Parcerias 0,00\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica o Poder Executivo Municipal autorizado a incluir o PROGRAMA 1953 - FINISA e suas ações no Plano Plurianual do Município de Cachoeiro de Itapemirim para o quadriênio 2018 a 2021, aprovado pela Lei Municipal 7.510, de 28 de novembro de 2017, conforme disposto em seu art. 3º.\nPROGRAMA:\n1953 - FINISA ÓRGÃO RESPONSÁVEL 19 - SEC MUNIC OBRAS Tipo de Programa:\nFinalístico PÚBLICO ALVO:\nPopulação BASE ESTRATÉGICA:\n4 - Infraestrutura Tipo de Execução:\nSetorial SECRETARIA (AS) EXECUTORA (AS) 19 - SEMO INDICADOR (ES) Nome do Indicador Unidade de Medida Índice Recente Índice Futuro Taxa de Execução Financeira % AÇÃO (ES) Código Tipo Esfera Orçamento Nome da Ação Produto da Ação Metas do Período Unidade de Medida Valor de Referência 1- Projeto Fiscal FINISA DRENAGEM E/OU PAVIMENTACAO E/OU ESCADARIA OBRA REALIZADA Física unidade % Financeira Valor em R$ 15.000.000,00 1 - Projeto Fiscal FINISA CONTENÇÃO DE ENCOSTAS OBRA REALIZADA Física unidade % Financeira Valor em R$ 5.000.000,00 1 - Projeto Fiscal FINISA AVENIDA UNIVERSITARIA OBRA REALIZADA Física unidade % Financeira Valor em R$ 24.000.000,00 1 - Projeto Fiscal FINISA MACRODRENAGEM OBRA REALIZADA Física unidade % Financeira Valor em R$ 20.000.000,00 1 - Projeto Fiscal FINISA AV BEIRA RIO OBRA REALIZADA Física unidade % Financeira Valor em R$ 10.000.000,00 1 - Projeto Fiscal FINISA PONTE OBRA REALIZADA Física unidade % Financeira Valor em R$ 11.000.000,00 Resumo por Categoria Valor Previsto Resumo por Fonte Valor Previsto Despesas Correntes 0,00 Tesouro Municipal 0,00 Despesas de Capital 85.000.000,00 Convênios Estado 0,00 Valor Previsto Total 85.000.000,00 Convênios União 0,00 Operações de Crédito 85.000.000,00 Parcerias 0,00\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim, ES, 14 de novembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.605, de 16 de novembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07603",
+   "short": "Lei 7603/2018",
+   "title": "Lei nº 7.603, de 16 de novembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/588",
+   "first_law": "lei-2018-07603",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-11-16",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/588/lei_7603.pdf",
+     "sha256": "6c149fe65ce52176576f7a125ac6a68f16450d9b446d75c4cd6ed7c9139a838b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7603 AUTORIZA O PODER EXECUTIVO MUNICIPAL A CRIAR AÇÃO DE PROGRAMA NO PLANO PLURIANUAL PARA O EXERCÍCIO DE 2018, A TRANSFERIR RECURSOS FINANCEIROS DA AGERSA E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a incluir o projeto 1.087 - CONSTRUÇÃO E EXTENSÃO DE REDE DE SANEAMENTO BÁSICO no programa 1943 - CIDADE MAIS HUMANA do Plano Plurianual do Município de Cachoeiro de Itapemirim para o quadriênio 2018 a 2021, aprovado pela Lei Municipal 7.510, de 28 de novembro de 2017.\nAÇÃO (ES) Código Tipo Esfera Orça-mento Nome da Ação Produto da Ação Metas do Período Unidade de Medida Valor de referência 1 - Projeto Fiscal CONSTRUÇÃO E EXTENSÃO DE REDE DE SANEAMENTO BÁSICO OBRA REALIZADA Física Unidade % Financeira Valor em R$ 2.461.529,00 Resumo por Categoria Valor Previsto Resumo por Fonte Valor Previsto Despesas Correntes 0,00 Tesouro Municipal 2.461.529,00 Despesas de Capital 2.461.529,00 Convênios Estado 0,00 Valor Previsto Total 2.461.529,00 Convênios União 0,00 Operações de Crédito 0,00 Parcerias 0,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Executivo Municipal autorizado a transferir recursos financeiros na ordem de R$ 2.461.529,00 (Dois milhões, quatrocentos e sessenta e um mil, quinhentos e vinte e nove reais) da AGERSA para a Prefeitura Municipal de Cachoeiro de Itapemirim, a fim conceder, através da Secretaria Municipal de Obras, subvenção para investimento para execução das obras de extensão de redes de distribuição de água tratada nas localidades de Lambari, Tijuca, Safra, Timbó, Quilômetro Nove, Gironda e Monte Líbano, georreferenciadas nos autos do Processo 53-32184/2018.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica o Poder Executivo Municipal autorizado a efetuar suplementação no orçamento de 2018:\nUnidade Orçamentária Programa de Trabalho Natureza da Despesa Fonte Valor - R$ 19.01 17.511.1943.1.087 4.4.60.45.00 - SUBVENÇÕES ECONOMICAS 1.999.0073 - CONST/ EXTENSAO REDE SANEAMENTO BASICO 2.461.529,00\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os recursos a serem utilizados para atender ao que dispõe o artigo anterior é o proveniente de: SUPERAVIT FINANCEIRO nos termos de que dispõe o Art. 43, Parágrafo Primeiro, item I, da Lei Federal nº 4.320/64.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim, ES, 14 de novembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.603, de 16 de novembro de 2018; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07602",
+   "short": "Lei 7602/2018",
+   "title": "Lei nº 7.602, de 16 de novembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/579",
+   "first_law": "lei-2018-07602",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-11-16",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/579/lei_7602.pdf",
+     "sha256": "3506193eef85992e07359a938034070e0d587f153dbb720a52b479974d5d696a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7602 DISPÕE SOBRE A CONCESSÃO E PRESTAÇÃO DE CONTAS DA SUBVENÇÃO PARA INVESTIMENTOS, PARA SUBSÍDIO DAS OBRAS DE EXTENSÃO DE REDES DE DISTRIBUIÇÃO DE ÁGUA.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Poder Executivo autorizado a conceder subvenção para investimento a empresa BRK Ambiental - Cachoeiro de Itapemirim S.A. nos termos do Artigo 29 da Lei 11.445/2007, com redação dada pela Medida Provisória 844/2018 e no Artigo 30 da Lei 12973/2014 para execução das obras de extensão de redes de distribuição de água tratada nas localidades de Lambari, Tijuca, Safra, Timbó, Quilômetro Nove, Gironda e Monte Líbano, georreferenciadas nos autos do Processo 53-32184/2018.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° A transferência de recursos via subvenção para investimentos deverá obedecer aos seguintes requisitos:\nI - determinação dos mecanismos de controle por meio da comprovação material e física do investimento, os quais deverão ser executados pelo Poder Concedente, por meio da fiscalização da efetiva expansão;\nII - manutenção pela SUBVENCIONADO da devida sincronia temporal entre recebimento e aplicação de modo que os recursos sejam imediatamente aplicados;\nIII - vinculação quantitativa, onde os recursos recebidos sejam proporcionais ao investimento realizado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° O valor da subvenção para investimentos será de R$ 2.461.529,00 (Dois milhões, quatrocentos e sessenta e um mil, quinhentos e vinte nove reais).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° A Secretaria Municipal da Fazenda deverá acompanhar, avaliar e fiscalizar todas as fases da subvenção para investimentos autorizada por esta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Os recursos recebidos pela subvencionada só poderão ser utilizados na execução das obras de extensão de redes de distribuição de água tratada e nas localidades constantes no artigo primeiro desta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° A prestação de contas da subvenção para investimentos será apresentada pelo SUBVENCIONADO até 45 dias após o término da finalização das obras.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° Para a prestação de contas o SUBVENCIONADO deverá apresentar os seguintes documentos:\nI - Ofício de encaminhamento dirigido ao Poder Concedente;\nII - Balanço ou Balancete do período e demonstrativo analítico dos recursos recebidos e despesas realizadas, devidamente assinado pelo responsável ou por profissional devidamente registrado no CRC/ES;\nIII - comprovantes da despesa realizada, em original e ordem cronológica;\nIV - extrato bancário comprovando toda movimentação dos recursos, inclusive os rendimentos auferidos da aplicação no mercado financeiro, quando for o caso;\nCachoeiro de Itapemirim (ES), sexta-feira, 16 de novembro de 2018 DOM nº 5703 Página 7 Secretaria Municipal de Administração - SEMAD\nV - Comprovante de devolução do saldo não utilizado, se for o caso.\nParágrafo único. O subvencionado deverá abrir conta corrente específica para recebimento e movimentação dos recursos.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° Compete ao Poder Concedente:\nI - Disciplinar o processo de prestação de contas e de acompanhamento da execução das obras;\nII - Verificar se a documentação está em perfeita ordem;\nIII - Emitir parecer confrontando as informações da execução com as previstas no plano de aplicação aprovado;\nIV - Juntar a documentação da prestação de contas ao processo de subvenção para investimentos;\nV - Nomear técnico para acompanhar a execução da subvenção para investimento.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9°",
+       "kind": "article",
+       "text": "Art. 9° Caberá ao técnico responsável pelo acompanhamento da execução da subvenção para investimento emitir relatório que ateste o cumprimento do cronograma financeiro.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. A aprovação final da prestação de contas será feita pelo órgão ordenador de despesa do Poder Concedente.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim-ES, 14 de novembro de 2018.\nVICTOR DA SILVA COELHO Prefeito Municipal LEI Nº 7603 AUTORIZA O PODER EXECUTIVO MUNICIPAL A CRIAR AÇÃO DE PROGRAMA NO PLANO PLURIANUAL PARA O EXERCÍCIO DE 2018, A TRANSFERIR RECURSOS FINANCEIROS DA AGERSA E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\nArt. 1º Fica o Poder Executivo Municipal autorizado a incluir o projeto 1.087 - CONSTRUÇÃO E EXTENSÃO DE REDE DE SANEAMENTO BÁSICO no programa 1943 - CIDADE MAIS HUMANA do Plano Plurianual do Município de Cachoeiro de Itapemirim para o quadriênio 2018 a 2021, aprovado pela Lei Municipal 7.510, de 28 de novembro de 2017.\nAÇÃO (ES) Código Tipo Esfera Orça-mento Nome da Ação Produto da Ação Metas do Período Unidade de Medida Valor de referência 1 - Projeto Fiscal CONSTRUÇÃO E EXTENSÃO DE REDE DE SANEAMENTO BÁSICO OBRA REALIZADA Física Unidade % Financeira Valor em R$ 2.461.529,00 Resumo por Categoria Valor Previsto Resumo por Fonte Valor Previsto Despesas Correntes 0,00 Tesouro Municipal 2.461.529,00 Despesas de Capital 2.461.529,00 Convênios Estado 0,00 Valor Previsto Total 2.461.529,00 Convênios União 0,00 Operações de Crédito 0,00 Parcerias 0,00\nArt. 2º Fica o Poder Executivo Municipal autorizado a transferir recursos financeiros na ordem de R$ 2.461.529,00 (Dois milhões, quatrocentos e sessenta e um mil, quinhentos e vinte e nove reais) da AGERSA para a Prefeitura Municipal de Cachoeiro de Itapemirim, a fim conceder, através da Secretaria Municipal de Obras, subvenção para investimento para execução das obras de extensão de redes de distribuição de água tratada nas localidades de Lambari, Tijuca, Safra, Timbó, Quilômetro Nove, Gironda e Monte Líbano, georreferenciadas nos autos do Processo 53-32184/2018.\nArt. 3º Fica o Poder Executivo Municipal autorizado a efetuar suplementação no orçamento de 2018:\nUnidade Orçamentária Programa de Trabalho Natureza da Despesa Fonte Valor - R$ 19.01 17.511.1943.1.087 4.4.60.45.00 - SUBVENÇÕES ECONOMICAS 1.999.0073 - CONST/ EXTENSAO REDE SANEAMENTO BASICO 2.461.529,00\nArt. 4º Os recursos a serem utilizados para atender ao que dispõe o artigo anterior é o proveniente de: SUPERAVIT FINANCEIRO nos termos de que dispõe o Art. 43, Parágrafo Primeiro, item I, da Lei Federal nº 4.320/64.\nArt. 5º Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim, ES, 14 de novembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.602, de 16 de novembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07601",
+   "short": "Lei 7601/2018",
+   "title": "Lei nº 7.601, de 5 de novembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/576",
+   "first_law": "lei-2018-07601",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-11-05",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/576/576_texto_integral.pdf",
+     "sha256": "6a6b882402122a1636baa7440b013c097df342e32f54b46972b9086b1023be99",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7601 AUTORIZA O PODER EXECUTIVO MUNICIPAL A REALIZAR CAMPANHAS COM A FINALIDADE DE ESTIMULAR A EMISSÃO DE DOCUMENTOS FISCAIS, VISANDO A AMPLIAÇÃO DA RECEITA E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a realizar campanhas com o objetivo de estimular a emissão de documentos fiscais, por meio da conscientização da população cachoeirense, quanto aos fins sociais do tributo e incremento da arrecadação municipal.\nParágrafo único. São objetivos das Campanhas:\nI - Educar e conscientizar a população sobre a importância do tributo e sua função social;\nII - Promover o cumprimento voluntário das obrigações tributárias;\nIII - Combater a sonegação e a evasão fiscal;\nIV - Incutir na população o hábito de exigir documentos fiscais;\nV - Estimular a população para comprar no comércio local;\nVI - Contemplar com a concessão de prêmios e realização de sorteios bem como de outros instrumentos promocionais, motivando a sociedade e sua plena participação nestas campanhas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As campanhas serão coordenadas pela Secretaria Municipal de Fazenda, em parceria com as demais Secretarias Municipais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As formas de participação, os participantes, a validade dos documentos fiscais, os prêmios a serem sorteados, os prazos estabelecidos para as campanhas, o local de realização dos sorteios e a entrega dos prêmios, bem como as disposições gerais, serão objetos de regulamentação por meio de Decreto.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim (ES), 01 de novembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.601, de 5 de novembro de 2018; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07595",
+   "short": "Lei 7595/2018",
+   "title": "Lei nº 7.595, de 5 de outubro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/573",
+   "first_law": "lei-2018-07595",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-10-05",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/573/573_texto_integral.pdf",
+     "sha256": "1b39c8a87f0a9b654adf87609fb1c88ec44c28707b02bb2ac54c3a033c33a289",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7595 DISPÕE SOBRE A REESTRUTURAÇÃO DO CONSELHO CONSULTIVO DO MONUMENTO DO ITABIRA - MNI DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica reestruturado nos termos desta Lei, o Conselho Consultivo do Monumento Natural do Itabira (CCMNI), localizado no município de Cachoeiro de Itapemirim, com a finalidade de contribuir para adequação e aprovação do Plano de Manejo da Unidade de Conservação do Monumento Natural do Itabira e implementar ações emergenciais da Unidade de Conservação e desenvolvimento sustentável no seu entorno, bem como assegurar a sua adequada implantação, observando a legislação em vigor, podendo firmar convênios, acordos ou termos de cooperação com instituições públicas ou privadas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° o Conselho Consultivo do Monumento Natural do Itabira (CCMNI) terá a seguinte composição:\nI - Representante do Instituto Brasileiro de Meio Ambiente e Recursos Naturais - IBAMA;\nII - Representante do Instituto de Defesa Agropecuária e Florestal - IDAF;\nIII - Representante do Batalhão da Polícia Ambiental;\nIV - Representante da Secretaria Municipal de Meio Ambiente - SEMMA;\nV - Representante da Secretaria Municipal de Educação - SEME;\nVI - Representante da Secretaria Municipal de Cultura e Turismo - SEMCULT;\nVII - Representante da Secretaria Municipal de Desenvolvimento Urbano - SEMDURB;\nVIII - Representante do Comitê da Bacia Hidrográfica do Rio Itapemirim;\nIX - Representante da ONG Caminhadas e Trilhas - Preserve;\nX - Instituto Estadual de Meio Ambiente e Recursos Hídricos - IEMA;\nXI - Representante da Associação de Moradores do Itabira;\nXII - Representante da ONG Gota Verde;\nXIII - Representante da Associação de Moradores da Gruta;\nXIV - Representante dos Proprietários de Imóveis situados na Unidade de Conservação;\nXV - Representante do Sindicato Rural;\nXVI - Representante da Pastoral da Ecologia.\nParágrafo único. A Presidência do Conselho Consultivo do Monumento Natural do Itabira (CCMNI) caberá ao Secretário Municipal de Meio Ambiente e, na sua ausência, o mesmo indicará seu substituto.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° As atribuições dos mesmos, a organização e o funcionamento do Conselho Consultivo do Monumento Natural do Itabira (CCMNI) serão fixados em regimento interno elaborados por seus membros no prazo de 90 (noventa) dias após a publicação deste e aprovado por ato do Chefe do Poder Executivo Municipal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Os membros efetivos e suplentes do Conselho Consultivo do Monumento Natural do Itabira (CCMNI) serão nomeados por ato do Chefe do Poder Executivo Municipal, mediante indicação das entidades participantes.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° O Conselho Consultivo do Monumento Natural do Itabira (CCMNI) reunir-se-á ordinariamente, quatro vezes por ano, e extraordinariamente, por convocação do Presidente ou o requerimento da maioria de seus membros.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° As sessões ordinárias e extraordinárias deverão ser divulgadas e assegurado o acesso ao público.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, em especial o Decreto n° 27.782, de 04/07/2018.\nCachoeiro de Itapemirim, 04 de outubro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.595, de 5 de outubro de 2018; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07587",
+   "short": "Lei 7587/2018",
+   "title": "Lei nº 7.587, de 11 de setembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/561",
+   "first_law": "lei-2018-07587",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-09-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/561/561_texto_integral.pdf",
+     "sha256": "4376c46457f012979321d4edc4ca9686a6026625f875fc247ae3480f08d69b6f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7587 AUTORIZA O PODER EXECUTIVO MUNICIPAL A ABERTURA DE CRÉDITO ESPECIAL PARA INCLUSÃO DE DESPESA NÃO PREVISTA NA SECRETARIA MUNICIPAL DE EDUCAÇÃO E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\nPODER EXECUTIVO MUNICIPAL VICTOR DA SILVA COELHO Prefeito Municipal JONAS NOGUEIRA DIAS JUNIOR Vice - Prefeito DIÁRIO OFICIAL DO MUNICÍPIO Prefeitura Municipal de Cachoeiro de Itapemirim Secretaria Municipal de Administração Rua Brahim Antônio Seder, 34 - 3° Andar - Centro Cachoeiro de Itapemirim - ES E-mail: pmci.diario.oficial@gmail.com Publicações e Contatos (28) 3521-2001 Diário Oficial (28) 3522-4708 Cachoeiro de Itapemirim (ES), quarta-feira, 12 de setembro de 2018 DOM nº 5660 Página 7 Secretaria Municipal de Administração - SEMAD\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a incluir despesas não previstas no orçamento 2018, criando para tanto o seguinte:\nUnidade Orçamentária Funcional Programática Natureza Despesa Fonte de recurso Valor - R$ 17.01 12.364.1739.2.137 3.1.90.04.01 1.000.0001 5.000,00 17.01 12.364.1739.2.137 3.1.90.04.99 1.000.0001 5.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O recurso a ser utilizado para atender ao disposto no artigo anterior é o proveniente de anulações de dotações orçamentárias, nos termos do que estabelece o Artigo 43, § 1º, item III, da Lei Federal 4.320/64, conforme segue:\nUnidade Orçamentária Funcional Programática Natureza Despesa Fonte de recurso Ficha Valor - R$ 17.01 12.364.1739.2.137 3.1.90.11.01 1.000.0001 0003166 10.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, ES, 11 de setembro de 2018.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO Nº 27.950 O PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, RESOLVE:\nExonerar, a pedido, do cargo em comissão de Subsecretário de Gestão de Serviços Urbanos, Padrão CE 3, o servidor FABRÍCIO FERREIRA SOARES, com lotação na Secretaria Municipal de Serviços Urbanos - SEMSUR, a partir de 31 de agosto de 2018.\nCachoeiro de Itapemirim, 11 de setembro de 2018.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO Nº 27.951 O PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, e considerando a Certidão de Óbito lavrada pelo Cartório \"Fernando Vieira\" - Registro Civil do 1° Ofício de Cachoeiro de Itapemirim-ES DECRETA:\nArt. 1° Fica declarado vago o cargo de Auxiliar de Serviços Públicos Municipais, até então ocupado pela servidora SÔNIA MARIA FREITAS RODRIGUES, falecida em 07 de setembro de 2018, a partir de seu óbito, com base no Inciso IV do Art. 49, da Lei n° 4.009/94.\nArt. 2° Este Decreto entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 11 de setembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.587, de 11 de setembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07586",
+   "short": "Lei 7586/2018",
+   "title": "Lei nº 7.586, de 11 de setembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/560",
+   "first_law": "lei-2018-07586",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-09-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/560/560_texto_integral.pdf",
+     "sha256": "4f712fa351a2c6f16f048aa25266c4c360d0595a2cdffc635117186e5600879f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7586 AUTORIZA O PODER EXECUTIVO MUNICIPAL A ABERTURA DE CRÉDITO ESPECIAL PARA INCLUSÃO DE DESPESA NÃO PREVISTA NA SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO - SEMAD E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a incluir na Unidade Orçamentária 18.01 - Secretaria Municipal de Administração, despesas não previstas no orçamento 2018, criando para tanto o seguinte:\nUnidade Orçamentária Programa de Trabalho Natureza da Despesa Fonte Valor (R$) 18.01 04.122.1841.2.163 31900399 - OUTRAS PENSÕES - PODER EXECUTIVO 1.000.0001 - RECURSOS ORDINÁRIOS 170.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos a serem utilizados para atender ao disposto no artigo anterior são os provenientes da REDUÇÃO nos termos do que dispõe o Artigo 43, § 1º, item III, da Lei Federal n° 4.320/64, conforme segue:\nUnidade Orçamentária Programa de Trabalho Natureza da Despesa Fonte Ficha Valor (R$) 18.01 04.331.1842.2.176 33903942 - SERV. MÉDICO - HOSPITAL., ODONTOL. E LABORATORIAIS 1.000.0001 - RECURSOS ORDINÁRIOS 3754 170.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim, ES, 11 de setembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.586, de 11 de setembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07585",
+   "short": "Lei 7585/2018",
+   "title": "Lei nº 7.585, de 11 de setembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/559",
+   "first_law": "lei-2018-07585",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-09-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/559/559_texto_integral.pdf",
+     "sha256": "77e73d6b9eb977b523114f24e000102181856b24342120308cd0902cfedd67b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7585 ALTERA DESTINAÇÃO DE IMÓVEL MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica desafetada de sua primitiva utilização o imóvel de propriedade do Município de Cachoeiro de Itapemirim, que compreende uma área de terreno medindo quarenta e oito metros e cinquenta centímetros (48,50m) para a rua vinte e um, e cinquenta metros (50,00m) para a rua vinte e dois, por vinte e oito metros (28,00m) para a área verde, totalizando 840,00 m² (oitocentos e quarenta metros quadrados), situada na quadra T do \"Loteamento Residencial Coramara\", nesta cidade, registrado no Cartório de Registro de Imóveis 1º Ofício / Primeira Zona, sob o número 1-5790 de ordem, do Livro 2-AE, fls. 190, conforme planta topográfica e memorial descritivo relativo ao citado loteamento, aprovado através do Decreto n° 2.615, de 08 de novembro de 1978.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O imóvel descrito no artigo anterior passa a ser destinado à construção de Unidade de Saúde, mantida a natureza do bem como de uso especial.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 11 de setembro de 2018.\nVICTOR DA SILVA COELHO Prefeito Municipal LEI Nº 7586 AUTORIZA O PODER EXECUTIVO MUNICIPAL A ABERTURA DE CRÉDITO ESPECIAL PARA INCLUSÃO DE DESPESA NÃO PREVISTA NA SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO - SEMAD E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\nArt. 1º Fica o Poder Executivo Municipal autorizado a incluir na Unidade Orçamentária 18.01 - Secretaria Municipal de Administração, despesas não previstas no orçamento 2018, criando para tanto o seguinte:\nUnidade Orçamentária Programa de Trabalho Natureza da Despesa Fonte Valor (R$) 18.01 04.122.1841.2.163 31900399 - OUTRAS PENSÕES - PODER EXECUTIVO 1.000.0001 - RECURSOS ORDINÁRIOS 170.000,00\nArt. 2º Os recursos a serem utilizados para atender ao disposto no artigo anterior são os provenientes da REDUÇÃO nos termos do que dispõe o Artigo 43, § 1º, item III, da Lei Federal n° 4.320/64, conforme segue:\nUnidade Orçamentária Programa de Trabalho Natureza da Despesa Fonte Ficha Valor (R$) 18.01 04.331.1842.2.176 33903942 - SERV. MÉDICO - HOSPITAL., ODONTOL. E LABORATORIAIS 1.000.0001 - RECURSOS ORDINÁRIOS 3754 170.000,00\nArt. 3º Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim, ES, 11 de setembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.585, de 11 de setembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07578",
+   "short": "Lei 7578/2018",
+   "title": "Lei nº 7.578, de 22 de agosto de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/557",
+   "first_law": "lei-2018-07578",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-08-23",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/557/557_texto_integral.pdf",
+     "sha256": "b94143fa3cc1bb7a7f7004b7afdf07bccf5dc4bf11165bba84d439d539f564c3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7578 INSTITUI O PROGRAMA DE DESLIGAMENTO VOLUNTÁRIO 2 - PDV DOS EMPREGADOS PÚBLICOS MUNICIPAIS DO PODER EXECUTIVO MUNICIPAL.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do Poder Executivo Municipal, o Programa de Desligamento Voluntário - PDV 2, para empregados públicos municipais, sob a égide celetista.\nParágrafo único. O período para adesão ao programa será entre 15/08/2018 a 15/10/2018.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Poderão aderir ao PDV 2 os empregados públicos municipais da Administração Direta, exceto aqueles que:\nI - tenham sido condenados por decisão judicial transitada em julgado, que importe na perda do cargo;\nII - tenham respondido a processo administrativo disciplinar, com decisão acatada que importe em exoneração ou aplicação da pena de demissão;\nIII - estejam afastados em virtude de licença para tratamento de saúde junto ao INSS, podendo aderir ao PDV ao término da licença, desde que a adesão ocorra dentro do período estabelecido no parágrafo único do art. 1º dessa lei.\n§ 1º. Os empregados públicos municipais não amparados pelo art.\n19 do Ato das Disposições Constitucionais Transitórias poderão, igualmente, aderir ao PDV 2.\n§ 2º. O deferimento definitivo da inclusão no PDV 2 de empregado público municipal que esteja respondendo a procedimento administrativo dependerá da conclusão do processo dentro do prazo de adesão ao programa.\n§ 3º. Fica o Poder Executivo Municipal autorizado a criar a Comissão Especial com o objetivo de estabelecer procedimentos, avaliar e deferir ou não os requerimentos de solicitação de inclusão no Programa.\n§ 4º. O empregado público municipal com participação em curso às expensas do Governo Municipal poderá aderir ao PDV 2, mediante o ressarcimento das despesas havidas, a ser compensando quando do pagamento da indenização, da seguinte forma:\na) integral, se o curso estiver em andamento;\nb) proporcional, na hipótese de ainda não ter decorrido, após o curso, período de efetivo exercício equivalente ao do afastamento.\n§ 5º. Os pedidos de adesão ao PDV 2 indeferidos serão publicados no Diário Oficial do Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O empregado público municipal que aderir ao PDV 2 deverá permanecer em efetivo exercício até a data da publicação do deferimento do seu requerimento no Diário Oficial do Município.\n§ 1º. A publicação no Diário Oficial do Município dos nomes dos empregados públicos municipais que tiveram deferida sua adesão ao PDV 2, se dará, impreterivelmente, nos 45 (quarenta e cinco) dias seguintes à data da entrega do pedido de adesão ao Programa no setor de protocolo da Secretaria Municipal de Administração - SEMAD.\n§ 2º. A baixa na Carteira de Trabalho e Previdência Social ocorrerá em até 30 dias após o deferimento da adesão ao PDV 2.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ao empregado público municipal que aderir ao PDV 2 será concedido o incentivo financeiro para cada ano efetivamente trabalhado, de acordo com a faixa de vencimento base acrescido de gratificação de assiduidade, expostas abaixo, utilizando como referência o mês anterior ao do requerimento.\nI - até R$ 2.999,99 (dois mil novecentos e noventa e nove reais e noventa e nove centavos), o incentivo no valor de R$ 1.500,00 (um mil e quinhentos reais) para cada ano efetivamente trabalhado.\nII - entre R$ 3.000,00 (três mil reais) e R$ 3.999,99 (três mil novecentos e noventa e nove reais e noventa e nove centavos), o incentivo no valor de R$ 2.000,00 (dois mil reais) para cada ano efetivamente trabalhado.\nIII - entre R$ 4.000,00 (quatro mil reais) e R$ 4.999,99 (quatro mil novecentos e noventa e nove reais e noventa e nove centavos), o incentivo no valor de R$ 2.500,00 (dois mil e quinhentos reais) PODER EXECUTIVO MUNICIPAL VICTOR DA SILVA COELHO Prefeito Municipal JONAS NOGUEIRA DIAS JUNIOR Vice - Prefeito DIÁRIO OFICIAL DO MUNICÍPIO Prefeitura Municipal de Cachoeiro de Itapemirim Secretaria Municipal de Administração Rua Brahim Antônio Seder, 34 - 3° Andar - Centro Cachoeiro de Itapemirim - ES E-mail: pmci.diario.oficial@gmail.com Publicações e Contatos (28) 3521-2001 Diário Oficial (28) 3522-4708 Cachoeiro de Itapemirim (ES), quinta-feira, 23 de agosto de 2018 DOM nº 5647 Página 7 Secretaria Municipal de Administração - SEMAD para cada ano efetivamente trabalhado.\nIV - entre R$ 5.000,00 (cinco mil reais) e R$ 6.999,99 (seis mil novecentos e noventa e nove reais e noventa e nove centavos), o incentivo no valor de R$ 3.000,00 (três mil reais) para cada ano efetivamente trabalhado.\nV - a partir de R$ 7.000,00 (sete mil reais) em diante, o incentivo no valor de R$ 3.500,00 (três mil e quinhentos reais) para cada ano efetivamente trabalhado.\n§ 1º. Considera-se como ano efetivamente trabalhado o período de 365 (trezentos e sessenta e cinco) dias;\n§ 2º. Na apuração do período trabalhado, o tempo dos meses incompletos serão calculados por fração e o período igual ou superior a 15 dias será arredondado para um mês.\n§ 3º. Não se inclui no tempo de serviço computado para os efeitos desta Lei, o tempo de vinculação empregatícia averbado de entidades ou empresas não integrantes do Poder Executivo, e o tempo em que houve licença para trato particular, disposto no art.\n105 e seguintes da Lei 4.009/1994.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O pagamento dos incentivos de que trata o art. 4º desta Lei será realizado, mediante depósito em conta-corrente, até o quinto dia útil do mês subsequente da data da publicação, no Diário Oficial do Município, do desligamento do empregado público municipal, e mediante a entrega da Carteira de Trabalho e Previdência Social para a sua devida baixa.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Além dos incentivos, a que se refere o art. 4º, serão pagos, na folha subsequente à publicação do deferimento do desligamento, os direitos relativos ao saldo de salário, as férias, férias proporcionais, 1/3 de férias e a gratificação natalina proporcional a que o empregado público municipal tiver direito.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º No caso de novo ingresso no serviço público municipal, via concurso público, o tempo de serviço considerado para apuração do incentivo, nos termos desta Lei, não poderá ser reutilizado para o mesmo fim ou usufruto de qualquer benefício ou vantagem de idêntico fundamento.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Ficam extintos os empregos públicos que vagarem em decorrência do desligamento de seus ocupantes, nos termos desta Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Fica a Secretaria Municipal de Administração incumbida de coordenar, no âmbito da Administração Municipal, o Programa de Desligamento Voluntário, podendo, para tanto, convocar servidores públicos e requisitar equipamentos e instalações de órgãos e entidades da Administração Municipal, com encargos para o órgão de origem.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Para fins de incidência do Imposto de Renda na Fonte e na declaração de rendimentos, serão considerados como indenizações isentas, os pagamentos efetuados por pessoas jurídicas de direito público a servidores públicos civis, a título de incentivo à adesão a programas de desligamento voluntário.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Será destinado R$ 10.000.000,00 (dez milhões de reais) como valor máximo a custear todas as despesas com o pagamento dos incentivos financeiros relativos a presente lei.\nParágrafo único. No caso das adesões superarem o montante descrito no caput desse artigo, será adotado o critério cronológico, considerando a data de protocolo do pedido de adesão ao Programa de Demissão Voluntária.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Fica o Poder Executivo Municipal autorizado a incluir despesa não prevista no orçamento 2018, criando para tanto o seguinte:\nUnidade Orçamentária Programa de Trabalho Natureza da Despesa Fonte Valor - R$ 18.01 04.122.1841.2.163 3.1.90.94.01 - INDENIZAÇÕES POR DEMISSÃO E COM PROGRAMAS DE INCENTIVOS A DEMISSÃO VOLUNTÁRIA - TRAB. ATIVO CIVIL 3.000.0001 - RECURSOS ORDINÁRIOS 10.000.000,00\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Os recursos a serem utilizados para atender ao que dispõe o artigo anterior é o proveniente de: SUPERAVIT FINANCEIRO nos termos de que dispõe o Art. 43, Parágrafo Primeiro, item I, da Lei Federal nº 4.320/64.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim - ES, 22 de agosto de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.578, de 22 de agosto de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07577",
+   "short": "Lei 7577/2018",
+   "title": "Lei nº 7.577, de 7 de agosto de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/556",
+   "first_law": "lei-2018-07577",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-08-09",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/556/556_texto_integral.pdf",
+     "sha256": "9545cf84d17391a5663592003c07e3c5af46e1d3ff10249d7221461bcd71ea0f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7577 CRIA O FUNDO MUNICIPAL DE EDUCAÇÃO INFANTIL - FMEI DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, EM CONFORMIDADE COM A LEI ESTADUAL N° 10.787, DE 18 DE DEZEMBRO DE 2017, REGULAMENTADA PELO DECRETO N°4217-R, DE 08 DE FEVEREIRO DE 2018, E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado o Fundo Municipal de Educação Infantil do Município de Cachoeiro de Itapemirim, de natureza financeira e contábil, vinculado à Secretaria Municipal de Educação.\nParágrafo único. O fundo de que trata o caput deste artigo terá vigência até o ano de 2025, nos termos da Lei Estadual n° 10.787, de 18 de dezembro de 2017, regulamentada pelo Decreto n° 4217-R, 08 de fevereiro de 2018.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Em atendimento às disposições da legislação estadual citada, o Fundo Municipal de Educação Infantil de Cachoeiro de Itapemirim tem por objetivos:\nI - constituir-se em instrumento de captação e aplicação de recursos destinados à educação infantil;\nII - criar condições financeiras e gerenciais para utilização dos recursos destinados à implantação e ao desenvolvimento das ações de educação infantil;\nIII - viabilizar o recebimento de repasse de recursos oriundos do Fundo Estadual de Apoio à Ampliação e Melhoria das Condições de Oferta da Educação Infantil no Espírito Santo - FUNPAES.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Constituem receitas do Fundo Municipal da Educação Infantil de Cachoeiro de Itapemirim:\nI - as dotações orçamentárias consignadas anualmente no Orçamento Geral do Município e os créditos adicionais que lhe forem atribuídos;\nII - os recursos transferidos do Estado ou Município;\nIII - a remuneração decorrente de aplicação no mercado financeiro;\nIV - outros recursos que legalmente lhe forem atribuídos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A aplicação dos recursos do Fundo Municipal da Educação Infantil de Cachoeiro de Itapemirim terá identificação conforme unidade orçamentária específica, no orçamento da educação.\n§ 1°. Os recursos do Fundo Municipal da Educação Infantil de Cachoeiro de Itapemirim serão movimentados em conta-corrente específica, aberta junto ao Banco do Estado do Espírito Santo - BANESTES, ou outra instituição bancária oficial.\n§ 2°. O saldo positivo do Fundo Municipal da Educação Infantil de Cachoeiro de Itapemirim, apurado em balanço, em cada exercício financeiro, será transferido para o exercício seguinte, a crédito do mesmo Fundo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica instituído o Conselho Gestor do Fundo Municipal da Educação Infantil de Cachoeiro de Itapemirim, a quem compete a administração geral dos recursos e a correspondente prestação de contas, nos termos da lei.\n§ 1º. O Conselho Gestor será composto por 05 (cinco) membros, nomeados por Decreto do Chefe do Poder Executivo, sendo:\nI - O Secretário Municipal de Educação;\nII - Dois representantes do Conselho Municipal de Educação de Cachoeiro de Itapemirim - CME/CI, escolhidos entre seus pares.\nIII - Dois representantes do Conselho Municipal do FUNDEB, escolhidos dentre seus pares.\n§ 2º. Os membros do Conselho Gestor não serão remunerados a qualquer título, sendo, entretanto, as atividades desenvolvidas consideradas como serviços públicos relevantes.\n§ 3º. Atuará como Presidente do Conselho Gestor do Fundo Municipal da Educação Infantil de Cachoeiro de Itapemirim o Secretário Municipal de Educação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º No exercício de sua competência, o Conselho Gestor do Fundo Municipal da Educação Infantil de Cachoeiro de Itapemirim, terá as seguintes atribuições:\nI - fixar as diretrizes operacionais do FMEI;\nII - acompanhar a elaboração do plano de aplicação de recursos;\nCachoeiro de Itapemirim (ES), quinta-feira, 09 de agosto de 2018 DOM nº 5637 Página 7 Secretaria Municipal de Administração - SEMAD\nIII - disciplinar e fiscalizar o ingresso de receitas;\nIV - analisar e aprovar as contas do FMEI;\nV - zelar para que os objetivos do fundo sejam alcançados;\nVI - apresentar relatório de suas atividades.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Fundo Municipal da Educação Infantil de Cachoeiro de Itapemirim será implementado em 2018 e terá escrituração contábil própria, com dotações orçamentárias consignadas no orçamento do Município, vinculado à Secretaria Municipal de Educação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A aplicação dos recursos do Fundo Municipal da Educação Infantil de Cachoeiro de Itapemirim sujeita-se à apreciação por parte do Tribunal de Contas do Estado do Espírito Santo, nos prazos previstos e nos termos da legislação vigente.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Para fins do disposto nos artigos 4º e 7º desta Lei, o município de Cachoeiro de Itapemirim utilizará Unidade Orçamentária e Atividade/Projeto referente a construção, ampliação e reforma, já contempladas no orçamento municipal.\nParágrafo único. Em caso de necessidade, fica autorizado ao município a abertura de créditos suplementares e especiais para atendimento as ações do Fundo Municipal da Educação Infantil de Cachoeiro de Itapemirim.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O Poder Executivo, no prazo de até 90 (noventa) dias, contados da publicação desta Lei, regulamentará por Decreto o funcionamento do FMEI\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim-ES, 08 de agosto de 2018 VICTOR DA SILVA COELHO Prefeito Municipal DECRETO Nº 27.860 O Prefeito Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, tendo em vista o que consta dos Memorandos de Seq. n° 2-13348/2018 e 2-13613/2018, da SEME, RESOLVE:\nArt. 1° Alterar, a partir das respectivas datas, o Anexo do Decreto n° 27.074, de 05/07/2017, modificado pelos Decretos n° 27.669/18 e 27.840/18, que dispõe sobre nomeação de Gestores das Unidades de Ensino do Município, conforme segue:\nNº Unidade de Ensino Categoria Gestor (a) Escolar A partir de Onde se lê:\nLeia-se:\nEMEB \"Anísio Vieira de Almeida Ramos\" 4ª 3ª Maria Anita Fraga de Oliveira 01/08/2018 EMEB \"Prof. Athayr Cagnin\" 4ª 3ª Adriana Fraga Oliveira 01/08/2018 EMEB \"Sebastião da Rosa Machado\" 4ª 3ª Elizimar Lunz Bazoni Ribeiro 01/08/2018 EMEB \"Prof.ª Cibélia Teixeira Zippinotti\" 5ª 6ª Sandra Fossi Souza de Abreu 06/08/2018\nArt. 2° O artigo 3° do Decreto n° 27.820, de 19/07/2018, fica alterado, passando a vigorar com a seguinte redação:\n\"Art. 3º A partir da incorporação de que trata o presente decreto, a referida unidade de ensino passa a contar com a denominação de Escola Municipal de Educação Básica \"Coutinho\" - 6ª Categoria, aplicando-se a ela as normas relacionadas ao ensino estabelecidas na legislação municipal vigente.\"\nArt. 3° Revogam-se as disposições em contrário.\nCachoeiro de Itapemirim, 07 de agosto de 2018.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO Nº 27.861 DISPÕE SOBRE RETIFICAÇÃO DE DESIGNAÇÃO TEMPORÁRIA DE PROFESSORES E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, tendo em vista o que consta dos Memorandos de Seq. n° 2-13407/2018, 2-13408/2018, 2-13643/2018, 2-13646/2018 e 2-13648/2018, ambos da SEME, RESOLVE:\nArt. 1° Retificar a designação temporária dos professores abaixo relacionados, conforme a seguir:\nNOME Cargo Localização Onde se lê:\nLeia-se:\nPeríodo LUCIENE CRISTINA DE OLIVEIRA PEB-D IV Emeb Aurora Estellita Herkenhoff 40 h/s 25 h/s 02/08/18 a 21/12/18 ADRIANA DE OLIVEIRA DOS SANTOS PEB-C IV Emeb Prof. Deusdedit Baptista 25 h/s 33 h/s 15/05/18 a 21/07/18 LETÍCIA FIORINE LIMA PEB-C IV Emeb Prof. Deusdedit Baptista 22 h/s 28 h/s 18/05/18 a 21/07/18 ELBA LIGIA GUEDES DAS NEVES PEB-B IV Emeb Aurora Estellita Herkenhoff 44 h/s 40 h/s 20/07/18 a 21/12/18 ANDRESSA DE MATTOS SILVA PEB-B IV Emeb Aurora Estellita Herkenhoff 48 h/s 40 h/s 20/07/18 a 21/12/18 TÂNIA MARIA DA SILVA BOS PEB-A IV Emeb Carim Tanure 25 h/s 40 h/s 02/08/18 a 21/12/18 MARILACK AUGUSTO BASTOS FONTOURA PEB-C IV Emeb Luiz Marques Pinto 40 h/s 46 h/s 23/07/18 a 21/12/18\nArt. 2° Rescindir a designação temporária da professora mencionada abaixo, conforme a seguir:\nNOME CARGO\nC.H.\nLOCALIZAÇÃO A PARTIR DE CREUSA MARIA DEPRETTI PEB-C IV 32 h/s Emeb Prof.ª Gércia Ferreira Guimarães 02/08/2018\nArt. 3° Revogam-se as disposições em contrário.\nCachoeiro de Itapemirim, 07 de agosto de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.577, de 7 de agosto de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07575",
+   "short": "Lei 7575/2018",
+   "title": "Lei nº 7.575, de 13 de julho de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/525",
+   "first_law": "lei-2018-07575",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-07-23",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/525/525_texto_integral.pdf",
+     "sha256": "074dd3ffa16551946545eaf0d9fe3d432e4bac5a955a3fffce4196fd65f3f4ac",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7575/2018.\nDISPÕE SOBRE DENOMINAÇÃO DE VIA PÚBLICA.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada Rua \"Marilene Spoladori Biaque\", a Rua Projetada, que se inicia na Rua José Ribeiro Avelar e termina sem saída, localizada no Distrito de Córrego dos Monos, neste Município de Cachoeiro de Itapemirim/ES.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições contrárias.\nCachoeiro de Itapemirim - ES, 13 de julho de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.575, de 13 de julho de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07573",
+   "short": "Lei 7573/2018",
+   "title": "Lei nº 7.573, de 9 de julho de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/523",
+   "first_law": "lei-2018-07573",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-07-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/523/523_texto_integral.pdf",
+     "sha256": "0e82bf6068c7794c23b9e41b19f7d0e7a4eb4366d862941f217242d0f82da0a3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7573/2018.\nINSTITUI O \"DIA MUNICIPAL DO VIGILANTE\", NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído o \"DIA MUNICIPAL DO VIGILANTE\", no Município de Cachoeiro de Itapemirim.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei visa homenagear esta importante classe profissional, que se destaca pelos relevantes serviços prestados na área da segurança de nossa população, seja no serviço público ou na iniciativa privada.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Fica instituído o dia 20 de junho como data comemorativa do \"DIA MUNICIPAL DO VIGILANTE\", em conformidade com a Lei Federal 13.136/2015 de 17/06/2015 e a Lei Estadual 9.846/2012 de 05/06/2012.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 09 de julho de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.573, de 9 de julho de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07572",
+   "short": "Lei 7572/2018",
+   "title": "Lei nº 7.572, de 9 de julho de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/536",
+   "first_law": "lei-2018-07572",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-07-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/536/536_texto_integral.pdf",
+     "sha256": "682ac730bed9e0550c4d793a213fb708916c87c98310f3f1476ee5db6479a02e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7572/2018.\nINSTITUI O \"JUNHO VERMELHO\", NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, PARA CONSCIENTIZAÇÃO DA DOAÇÃO DE SANGUE, A SER COMEMORADO NO MÊS DE JUNHO DE CADA ANO.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído no Município de Cachoeiro de Itapemirim o \"JUNHO VERMELHO\", a ser realizado, anualmente no mês de junho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O \"Junho Vermelho\" tem como objetivo orientar, valorizar e incentivar as pessoas para importância da doação de sangue.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Todos os cidadãos e segmentos institucionais do município poderão desenvolver atividades de incentivo, relacionadas com a doação de sangue.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim - ES, 09 de julho de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.572, de 9 de julho de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07571",
+   "short": "Lei 7571/2018",
+   "title": "Lei nº 7.571, de 9 de julho de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/529",
+   "first_law": "lei-2018-07571",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-07-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/529/529_texto_integral.pdf",
+     "sha256": "7907e2301dc9bb0c208e4fac00870acb860da36e74371a8c37d84618b1f2928f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7571/2018.\nDENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Fica denominada como Rua \"DOMINGOS TROCATE MOREIRA\", a Rua Projetada nº 274, que se encontra com a Av.\nLeopoldino Smarzaro, na localidade do Bairro São Lucas, no Município de Cachoeiro de Itapemirim-ES.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 09 de julho de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7572/2018.\nINSTITUI O \"JUNHO VERMELHO\", NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, PARA CONSCIENTIZAÇÃO DA DOAÇÃO DE SANGUE, A SER COMEMORADO NO MÊS DE JUNHO DE CADA ANO.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica instituído no Município de Cachoeiro de Itapemirim o \"JUNHO VERMELHO\", a ser realizado, anualmente no mês de junho.\nArt. 2º - O \"Junho Vermelho\" tem como objetivo orientar, valorizar e incentivar as pessoas para importância da doação de sangue.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Todos os cidadãos e segmentos institucionais do município poderão desenvolver atividades de incentivo, relacionadas com a doação de sangue.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim - ES, 09 de julho de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.571, de 9 de julho de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07570",
+   "short": "Lei 7570/2018",
+   "title": "Lei nº 7.570, de 26 de junho de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/521",
+   "first_law": "lei-2018-07570",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-06-28",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/521/521_texto_integral.pdf",
+     "sha256": "e4fdbd01add94e2396e501c3bf255176ff28283b67f4c051087f00dce9202989",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7570/2018.\nINSTITUI O TÍQUETE FEIRA PARA OS SERVIDORES DO PODER LEGISLATIVO MUNICIPAL E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - É instituído o tíquete feira para os Servidores do Poder Legislativo Municipal conforme segue.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O tíquete feira será de R$ 30,00 (trinta) reais a ser concedido quinzenalmente, iniciando o fornecimento na segunda semana.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O Poder concedente adotará providências para que a utilização do benefício se dê em Feira Livre da Agricultura Familiar, exclusiva de produtores rurais do Município de Cachoeiro de Itapemirim, para aquisição de produtos hortifrutigranjeiros e produtos beneficiados por agroindústrias artesanais rurais de base familiar.\nParágrafo único. É vedada a utilização do tíquete feira para aquisição de produtos não especificados no caput deste artigo, bem como aqueles oriundos de outros municípios.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O benefício que trata a presente Lei não incorpora ao vencimento, remuneração, proventos ou pensão.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Não será devido o tíquete feira, durante o período em que o servidor se encontrar nas seguintes situações:\nI - Licença sem vencimentos;\nII - Afastamento em decorrência de inquérito administrativo;\nIII - Suspensão por medida disciplinar;\nIV - Cumprimento de pena privativa de liberdade;\nV - Licença para campanha eleitoral e mandato sindical;\nVI - Afastamentos a qualquer título, quando por prazo superior a 60 (sessenta) dias, exceto os decorrentes de doença ocupacional, licença maternidade e acidente de trabalho.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - O benefício que trata esta Lei, depois de decorridos 12 (doze) meses de sua implantação, terá natureza permanente, respeitadas as condições para sua concessão.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - A forma de concessão do benefício, os instrumentos de controle e o modo de utilização do tíquete feira, tal como previsto nesta Lei, serão objeto de regulamentação específica por Ato do Chefe do Poder Legislativo Municipal.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - As despesas decorrentes da execução desta Lei correrão a conta de dotações orçamentárias fixadas no orçamento vigente.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 26 de junho de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.570, de 26 de junho de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

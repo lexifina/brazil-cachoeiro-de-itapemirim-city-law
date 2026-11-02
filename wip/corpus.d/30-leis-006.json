@@ -1,0 +1,1067 @@
+{
+ "country": {
+  "code": "BR-ES-CACHOEIRO-DE-ITAPEMIRIM",
+  "name": "Cachoeiro de Itapemirim",
+  "slug": "brazil-cachoeiro-de-itapemirim-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cachoeiro de Itapemirim (SAPL)",
+   "email": "sapl@cachoeirodeitapemirim.es.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cachoeiro de Itapemirim, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cachoeirodeitapemirim.es.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cachoeiro de Itapemirim, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Cachoeiro de Itapemirim, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cachoeirodeitapemirim.es.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "19 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2018-07569": {
+   "label": "Lei nº 7.569, de 24 de maio de 2018",
+   "title": "INSTITUI O DIA MUNICIPAL DO NOTÁRIO E REGISTRADOR NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, A SER COMEMORADO NO DATA DE 18 DE NOVEMBRO DE CADA ANO E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "2018-05-24",
+   "published": "2018-06-04",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/530",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07568": {
+   "label": "Lei nº 7.568, de 23 de maio de 2018",
+   "title": "FICA DENOMINADO RUA OLINTO PEREIRA DA SILVA. A RUA PROJETADA QUE INICIA NA RUA PAULINA SIMONATO ( 1813/1975) E TERMINA SEM SAÍDA. LOCALIZADA NO BAIRRO (037) AGOSTINHO SIMONATO EM CACHOEIRO DE ITAP E/S",
+   "kind": "law",
+   "enacted": "2018-05-23",
+   "published": "2018-05-28",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/531",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07567": {
+   "label": "Lei nº 7.567, de 23 de maio de 2018",
+   "title": "FICA DENOMINADO RUA CECÍLIA SIMONATO A RUA PROJETADA SEQUENCIAL 3248, QUE INICIA A RUA VALTER SILVA ( LEI 3841/1993) E TERMINA SEM SAÍDA NO BAIRRO (037) - AGOSTINHO SIMONATO EM CACHOEIRO DEITAPEMIRIM E/S",
+   "kind": "law",
+   "enacted": "2018-05-23",
+   "published": "2018-05-28",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/532",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07559": {
+   "label": "Lei nº 7.559, de 25 de abril de 2018",
+   "title": "DISPÕE SOBRE O FORNECIMENTO DE FRALDAS DESCARTÁVEIS PARA PESSOAS QUE NECESSITAM ,MAS NÃO TEM RECURSOS PARA ADQUIRI-LAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-04-25",
+   "published": "2018-04-26",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/535",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07558": {
+   "label": "Lei nº 7.558, de 16 de abril de 2018",
+   "title": "DISPÕE, EM CONFORMIDADE COM A LEI FEDERAL Nº 11.788/2008, SOBRE SISTEMA DE ESTÁGIO NA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-04-16",
+   "published": "2018-04-24",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/526",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07554": {
+   "label": "Lei nº 7.554, de 20 de março de 2018",
+   "title": "DISPÕE SOBRE A UTILIZAÇÃO DOS EQUIPAMENTOS PÚBLICOS NA PROTEÇÃO DA CRIANÇA E DO ADOLESCENTE, E VEDA O APOIO E USO DE RECURSO PÚBLICO EM PRÁTICAS QUE IMPORTEM INDUZIMENTO OU INSTIGAÇÃO DE TERCEIROS AO USO INDEVIDO DE DROGAS OU À PRÁTICA DE CRIMES CONTRA A DIGNIDADE SEXUAL E/OU QUE TENHAM MENSAGENS NOCIVAS OU ATENTATÓRIAS À MORAL PÚBLICA, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-03-20",
+   "published": "2018-03-27",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/488",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07552": {
+   "label": "Lei nº 7.552, de 17 de fevereiro de 2018",
+   "title": "INSTITUI A SEMANA DO PORTADOR DE DEFICIÊNCIA VISUAL NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-02-17",
+   "published": "2018-02-26",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/486",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07553": {
+   "label": "Lei nº 7.553, de 15 de fevereiro de 2018",
+   "title": "DENOMINA ESCADARIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES(ESCADARIA GERCY PEREIRA QUE INICIA APÓS O IMÓVEL Nº 36 E TERMINA APÓS O IMÓVEL Nº 14 NA RUA CARIACICA, BAIRRO ZUMBI.",
+   "kind": "law",
+   "enacted": "2018-02-15",
+   "published": "2018-02-26",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/487",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07551": {
+   "label": "Lei nº 7.551, de 15 de fevereiro de 2018",
+   "title": "DECLARA DE UTILIDADE PÚBLICA O GRÊMIO SANTO AGOSTINHO FUTEBOL CLUBE E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-02-15",
+   "published": "2018-02-26",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/485",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07550": {
+   "label": "Lei nº 7.550, de 15 de fevereiro de 2018",
+   "title": "DISPÕE SOBRE A OBRIGATORIEDADE DE INSTALAÇÃO DE BRINQUEDOS ADAPTADOS PARA CRIANÇAS COM DEFICIÊNCIA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E/S E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "2018-02-15",
+   "published": "2018-02-26",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/484",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07544": {
+   "label": "Lei nº 7.544, de 15 de fevereiro de 2018",
+   "title": "DENOMINA LOGRADOURO PÚBLICO COMO RUA ALVILINO JOSÉ FALCÃO,QUE SE INICIA NA RUA JUSCELINO KUBSTCHECK E TERMINA NA RUA GETÚLIO VARGAS NO BAIRRO VILLAGE DA LUZ, CONF O MAPA EM ANEXO.",
+   "kind": "law",
+   "enacted": "2018-02-15",
+   "published": "2018-02-26",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/478",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07542": {
+   "label": "Lei nº 7.542, de 28 de dezembro de 2017",
+   "title": "ALTERA E ACRESCENTA DISPOSITIVOS À LEI Nº 7516, DE 04 DE DEZEMBRO DE 2017.",
+   "kind": "law",
+   "enacted": "2017-12-28",
+   "published": "2017-12-29",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/470",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07554": {
+   "label": "Lei nº 7.554, de 19 de dezembro de 2017",
+   "title": "DISPÕE SOBRE A UTILIZAÇÃO DOS EQUIPAMENTOS PÚBLICOS NA PROTEÇÃO DA CRIANÇA E DO ADOLESCENTE, E VEDA O APOIO E USO DE RECURSO PÚBLICO EM PRÁTICAS QUE IMPORTEM INDUZIMENTO OU INSTIGAÇÃO DE TERCEIROS AO USO INDEVIDO DE DROGAS OU À PRÁTICA DE CRIMES CONTRA A DIGNIDADE SEXUAL E/OU QUE TENHAM MENSAGENS NOCIVAS OU ATENTATÓRIAS À MORAL PÚBLICA, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2017-12-19",
+   "published": "2018-03-27",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/656",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07553": {
+   "label": "Lei nº 7.553, de 19 de dezembro de 2017",
+   "title": "DENOMINA ESCADARIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES(ESCADARIA GERCY PEREIRA QUE INICIA APÓS O IMÓVEL Nº 36 E TERMINA APÓS O IMÓVEL Nº 14 NA RUA CARIACICA, BAIRRO ZUMBI.",
+   "kind": "law",
+   "enacted": "2017-12-19",
+   "published": "2018-02-26",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/652",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07552": {
+   "label": "Lei nº 7.552, de 19 de dezembro de 2017",
+   "title": "INSTITUI A SEMANA DO PORTADOR DE DEFICIÊNCIA VISUAL NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2017-12-19",
+   "published": "2018-12-26",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/651",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07551": {
+   "label": "Lei nº 7.551, de 19 de dezembro de 2017",
+   "title": "DECLARA DE UTILIDADE PÚBLICA O GRÊMIO SANTO AGOSTINHO FUTEBOL CLUBE E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2017-12-19",
+   "published": "2018-02-26",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/649",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07550": {
+   "label": "Lei nº 7.550, de 19 de dezembro de 2017",
+   "title": "DISPÕE SOBRE A OBRIGATORIEDADE DE INSTALAÇÃO DE BRINQUEDOS ADAPTADOS PARA CRIANÇAS COM DEFICIÊNCIA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E/S E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "2017-12-19",
+   "published": "2018-02-26",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/650",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07541": {
+   "label": "Lei nº 7.541, de 19 de dezembro de 2017",
+   "title": "ALTERA A LEI Nº 7358, DE 30 DE DEZEMBRO DE 2015, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2017-12-19",
+   "published": "2017-12-29",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/643",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07520": {
+   "label": "Lei nº 7.520, de 13 de dezembro de 2017",
+   "title": "DENOMINA LOGRADOURO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS.(RUA MILTON PEREIRA MARTINS, O BECO PÚBLICO 02. INICIA-SE NA RUA ALEXS RANGEL, COM SEU TÉRMINO SEM SAÍDA, NO BAIRRO DR. LUIZ TINOCO DA FONSECA, BNH DE CIMA).",
+   "kind": "law",
+   "enacted": "2017-12-13",
+   "published": "2017-12-20",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/554",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2018-07569",
+   "short": "Lei 7569/2018",
+   "title": "Lei nº 7.569, de 24 de maio de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/530",
+   "first_law": "lei-2018-07569",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-06-04",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/530/530_texto_integral.pdf",
+     "sha256": "371bf91a90405d0925837ab741f25fbdb9ed080edc33297e8536ace7dae6a1ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7569/2018 INSTITUI O DIA MUNICIPAL DO NOTÁRIO E REGISTRADOR NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído o \"DIA MUNICIPAL DO NOTÁRIO E REGISTRADOR\" no Município de Cachoeiro de Itapemirim, a ser comemorado na data de 18 de novembro de cada ano.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 24 de maio de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente PORTARIA Nº 170/2018.\nRETIFICA O ANEXO I DA PORTARIA Nº 111/2018.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS;\nConsiderando a necessidade de alteração do quantitativo de vagas por curso em virtude da demanda do Poder Legislativo Municipal;\ne Considerando a necessidade de regulamentar o Processo Seletivo.\nRESOLVE:\nArt. 1º - O anexo I da Portaria nº 111/2018 passa a ter a seguinte redação.\nArt. 2º - Publique-se para que produza todos os efeitos legais e administrativos, revogando as disposições em contrário.\nCachoeiro de Itapemirim-ES, 29 de maio de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.569, de 24 de maio de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07568",
+   "short": "Lei 7568/2018",
+   "title": "Lei nº 7.568, de 23 de maio de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/531",
+   "first_law": "lei-2018-07568",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-05-28",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/531/531_texto_integral.pdf",
+     "sha256": "edcce211af3f5744e5c83334c667615a986e56dfe9fef1177f359cd4c9a8db3a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7568/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada Rua OLINTO PEREIRA DA SILVA, a Rua Projetada, que inicia na Rua Paulina Simonato (Lei 1813/1975) e termina sem saída. Localizada no Bairro (037) - Agostinho Simonato em Cachoeiro de Itapemirim.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 23 de maio de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente PORTARIA Nº 169/2018.\nDISPÕE SOBRE CONCESSÃO DE LICENÇA A SERVIDOR COMISSIONADO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS, RESOLVE:\nArt. 1º - Conceder Licença para Tratamento de Saúde, nos termos do art. 79, I, da Lei 4009/94, à Servidora Comissionada, mencionada abaixo, conforme atestado médico anexado ao requerimento, protocolado nesta Casa sob o nº 70105/2018:\nNome Cargo Total Dias Data Início Data Fim Data Retorno BRUNA B. SILVA SARTÓRIO Consultor Interno Contab.\n23/05/2018 29/05/2018 30/05/20218\nArt. 2º - Publique-se para que produza todos os efeitos legais e administrativos.\nCachoeiro de Itapemirim-ES, 25 de maio de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.568, de 23 de maio de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07567",
+   "short": "Lei 7567/2018",
+   "title": "Lei nº 7.567, de 23 de maio de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/532",
+   "first_law": "lei-2018-07567",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-05-28",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/532/532_texto_integral.pdf",
+     "sha256": "3448d1c666c4e38dfafc92f815647965b02c1aab7dafd32b1c9190857ef8c833",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7567/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada Rua CECILIA SIMONATO, a Rua Projetada Sequencial 3248, que inicia na Rua Valter Silva (Lei 3841/1993) e termina sem saída, no Bairro (037) - Agostinho Simonato em Cachoeiro de Itapemirim.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 23 de maio de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7568/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada Rua OLINTO PEREIRA DA SILVA, a Rua Projetada, que inicia na Rua Paulina Simonato (Lei 1813/1975) e termina sem saída. Localizada no Bairro (037) - Agostinho Simonato em Cachoeiro de Itapemirim.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 23 de maio de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente PORTARIA Nº 169/2018.\nDISPÕE SOBRE CONCESSÃO DE LICENÇA A SERVIDOR COMISSIONADO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS, RESOLVE:\nArt. 1º - Conceder Licença para Tratamento de Saúde, nos termos do art. 79, I, da Lei 4009/94, à Servidora Comissionada, mencionada abaixo, conforme atestado médico anexado ao requerimento, protocolado nesta Casa sob o nº 70105/2018:\nNome Cargo Total Dias Data Início Data Fim Data Retorno BRUNA B. SILVA SARTÓRIO Consultor Interno Contab.\n23/05/2018 29/05/2018 30/05/20218\nArt. 2º - Publique-se para que produza todos os efeitos legais e administrativos.\nCachoeiro de Itapemirim-ES, 25 de maio de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.567, de 23 de maio de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07559",
+   "short": "Lei 7559/2018",
+   "title": "Lei nº 7.559, de 25 de abril de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/535",
+   "first_law": "lei-2018-07559",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-04-26",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/535/535_texto_integral.pdf",
+     "sha256": "4cc5721d8455319c1d4358445a9eb099c082fb7f33544f4fef61db667b2dc9fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7559 DISPÕE SOBRE O FORNECIMENTO DE FRALDAS DESCARTÁVEIS PARA PESSOAS QUE NECESSITAM, MAS NÃO TÊM RECURSOS PARA ADQUIRI-LAS, E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Poder Executivo, através da Secretaria Municipal de Saúde - SEMUS, autorizado a fornecer, gratuitamente, fraldas descartáveis, por meio do PROGRAMA MUNICIPAL DE FORNECIMENTO DE FRALDAS DESCARTÁVEIS - PMFD, para as pessoas enfermas que demonstrem a necessidade de uso contínuo ou temporário, mas que não possuem condições financeiras suficientes para adquiri-las, desde que residentes no Município de Cachoeiro de Itapemirim.\nParágrafo único. O beneficiário da presente Lei terá direito a determinada quantidade de fraldas descartáveis, quando atestado e considerado necessário o uso, pelo serviço médico municipal, limitado em até 120 (cento e vinte) fraldas por mês para cada pessoa, suficientes para 4 (quatro) trocas diárias.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Será incluído no Programa Municipal de Fornecimento de Fraldas Descartáveis (PMFD) o usuário com domicílio em Cachoeiro de Itapemirim e diagnosticado como:\nI - portador de doenças crônico-degenerativas agudizadas;\nII - portador de incapacidade funcional, provisória ou permanente, sem indicação de outras sondas coletoras;\nIII - incapacitado de locomover-se, parcial ou completamente.\nParágrafo único. Para inclusão no programa deverá o enfermo comprovar sua adesão ao CadÚnico.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° As fraldas descartáveis não poderão ser negociadas pelo beneficiário, por sua família ou por seus responsáveis, a qualquer título, sendo que a infração desta proibição importará em cancelamento do benefício e adoção de medidas pertinentes administrativas, civis e penais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° O pedido para a concessão do benefício será dirigido à Secretaria Municipal de Saúde - SEMUS, órgão responsável pela aplicação do disposto nesta Lei, na forma de seu regulamento, e será necessário apresentar os seguintes documentos:\nI - original e cópia de documento oficial com foto e número do CPF ou documento de identidade que conste o número do CPF;\nII - prescrição médica, laudo e atestado devidamente preenchidos;\nIII - original e cópia do comprovante de residência atualizado, no máximo dos últimos três meses;\nIV - receita médica na qual conste o nome do paciente e a indicação da real necessidade do uso de fraldas descartáveis, com especificação do tamanho e da quantidade adequada à situação;\nV - o compromisso do beneficiário ou de seu responsável de uso das fraldas descartáveis exclusivamente para os fins estabelecidos nesta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° A Secretaria Municipal de Saúde - SEMUS poderá firmar convênios e parcerias com outras esferas do Governo, com empresas privadas e entidades não governamentais para a consecução dos objetivos estabelecidos nesta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° As despesas decorrentes da aplicação desta Lei correrão por conta de dotações orçamentárias próprias, no programa de atividade 1602.1030316352.123 - Manutenção da Assistência Farmacêutica, Natureza de Despesa 3.3.90.32.05 - Mercadoria para Doação, da Secretaria Municipal de Saúde- SEMUS.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° Fica o Poder Executivo autorizado a regulamentar a presente lei, no que couber.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, ES, 25 de abril de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.559, de 25 de abril de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07558",
+   "short": "Lei 7558/2018",
+   "title": "Lei nº 7.558, de 16 de abril de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/526",
+   "first_law": "lei-2018-07558",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-04-24",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/526/526_texto_integral.pdf",
+     "sha256": "51f8bf577798f13a8e52421afc1b84b9b7f8db08c69f7c63740868691614e0de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7558/2018 DISPÕE, EM CONFORMIDADE COM A LEI FEDERAL N° 11.788/2008, SOBRE SISTEMA DE ESTÁGIO NA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Ficam criadas, na Estrutura Administrativa Básica da CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, até 20 (vinte) vagas destinadas a estágio curricular, para alunos regularmente vinculados a instituições de ensino públicas e privadas, em nível médio, técnico e superior, estabelecidas no Município de Cachoeiro de Itapemirim.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O estágio a que se refere a presente Lei dar-se-á na forma e condições estabelecidas na Lei Federal n° 11.788, de 25 de setembro de 2008, e demais disposições regulamentares, não gerando vínculo de emprego, seja de que natureza for.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. As vagas para estágio de que trata o artigo 1° serão dispostas conforme abaixo:\na) máximo de 17 (dezessete) vagas para ensino superior e/ou tecnológico, a serem ocupadas por alunos oriundos de Faculdades situadas no Município de Cachoeiro de Itapemirim;\nb) máximo de 03 (três) vagas para ensino médio, a serem ocupadas por alunos oriundos de escolas públicas situadas no Município de Cachoeiro de Itapemirim com bom aproveitamento escolar e curso de informática, de no mínimo 100 (cem) horas, conforme regulamento próprio;\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O aluno admitido como estagiário, nos termos da presente Lei, poderá receber bolsa ou outra forma de contraprestação que venha a ser acordada, sendo compulsória a sua concessão, na hipótese de estágio não obrigatório, além do seguro contra acidentes pessoais:\na) O estagiário fará jus à bolsa no valor de 39 (trinta e nove) UFCI - Unidade Fiscal de Cachoeiro de Itapemirim.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. É assegurado ao estagiário, sempre que o estágio tenha duração igual ou superior a 01 (um) ano, período de recesso de 30 (trinta) dias, a ser gozado preferencialmente, durante suas férias escolares.\n§ 1°. O recesso de que trata este artigo deverá ser remunerado quando o estagiário receber bolsa ou outra forma de contraprestação.\n§ 2°. Os dias de recesso previstos neste artigo serão concedidos de maneira proporcional, nos casos de o estágio ter duração inferior a 01 (um) ano.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Aplica-se ao estagiário a legislação relacionada à saúde e segurança no trabalho, sendo sua implementação de responsabilidade da parte concedente do estágio.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. A Câmara Municipal, através de Portaria, regulamentará as regras para preenchimento, distribuição das vagas e definir critérios de seleção dos interessados, relação de documentos a serem apresentados e período de duração do estágio.\n§ 1º. Fica assegurado às pessoas portadoras de deficiência, o percentual de 5% (cinco por cento) das vagas fornecidas pela Câmara Municipal para estágio.\n§ 2º. Fica assegurado aos afrodescendentes, na forma da Lei Nº 12.288/10, o percentual de 5% (cinco por cento) das vagas fornecidas pala Câmara Municipal para estágio.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. As despesas decorrentes da presente Lei correrão a conta de dotações previstas no orçamento vigente, ficando o Presidente autorizado, se necessário, a proceder à suplementação de recursos e à abertura de crédito especial.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. O Presidente da Câmara Municipal regulamentará esta Lei através de Decreto Legislativo.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 16 de abril de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente PORTARIA Nº 108/2018.\nDISPÕE SOBRE FISCALIZAÇÃO DE CONTRATOS DO PODER LEGISLATIVO MUNICIPAL.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS, RESOLVE:\nArt. 1º - Designar o servidor efetivo REGINALDO TADDEI FIÓRIO ocupante do cargo de Motorista, para acompanhamento e fiscalização do Contrato Administrativo nº 10/2018, advindo do Processo Administrativo nº 64.602/2017, a partir da assinatura, de acordo com o Artigo 67 da Lei n° 8.666/1993.\nArt. 2º - Publique-se para todos os efeitos legais e administrativos.\nCachoeiro de Itapemirim-ES, 23 de Abril de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.558, de 16 de abril de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07554",
+   "short": "Lei 7554/2018",
+   "title": "Lei nº 7.554, de 20 de março de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/488",
+   "first_law": "lei-2018-07554",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-03-27",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/488/488_texto_integral.pdf",
+     "sha256": "a59889bc343645fca64af3e5b1089a4819bb6fdb6f97a8e7b4f51156dd595302",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7554/2018 Dispõe sobre a utilização dos equipamentos públicos na proteção da criança e do adolescente, e veda o apoio e uso de recurso público em práticas que importem induzimento ou instigação de terceiros ao uso indevido de drogas ou à prática de crimes contra a dignidade sexual e/ou que tenham mensagens nocivas ou atentatórias à moral pública, e dá outras providências.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. O poder público, através do órgão competente, regulará as diversões, espetáculos públicos, exibições ou apresentações ao vivo, abertas ao público, tais como as circenses, teatrais e shows musicais, informando sobre a natureza deles, as faixas etárias a que não se recomendem, locais e horários em que sua apresentação se mostre inadequada.\nParágrafo único: Fica vedado o incentivo fiscal e uso de recurso público em práticas que importem induzimento ou instigação de terceiros ao uso indevido de drogas ou à prática de crimes contra a dignidade sexual e/ou que tenham mensagens nocivas ou atentatórias à moral pública, e dá outras providências.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Os responsáveis pelas diversões, espetáculos públicos, exibições ou apresentações ao vivo, abertas ao público, deverão afixar, em lugar visível e de fácil acesso, à entrada do local de exibição, informação destacada sobre a natureza do espetáculo e a faixa etária especificada no certificado de classificação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Não será permitido em exibições ou apresentações ao vivo, abertas ao público a utilização de imagens e símbolos sagrados com os fins que configure profanação.\nParágrafo único. A exibição de cenas com imagens sexuais, ou de cunho da mesma, pornográficas que incluam a participação de crianças ou adolescentes constitui crime, sendo punida nos termos dos artigos 240 e 241 da Lei 8.069 de 13 de julho de 1990.\n(Estatuto da Criança e Adolescente).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Fica a Secretaria Municipal de Cultura - SEMCULT responsável pela fiscalização do cumprimento da presente Lei.\nParágrafo único. A fiscalização também poderá ser feita pelo Poder Judiciário e pelo Ministério Público, que após fragrante descumprimento encaminhará ofício à SEMCULT para subsidiar na fiscalização e possível aplicação de sanção aos responsáveis.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. As despesas decorrentes da fiscalização desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 20 de março de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.554, de 20 de março de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07552",
+   "short": "Lei 7552/2018",
+   "title": "Lei nº 7.552, de 17 de fevereiro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/486",
+   "first_law": "lei-2018-07552",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-02-26",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/486/486_texto_integral.pdf",
+     "sha256": "948b094a3a783ec62b76ca9a2808b5f9329a688edd28ac9b1313039c619a9369",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7552/2018 INSTITUI A SEMANA DO PORTADOR DE DEFICIÊNCIA VISUAL NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído no Município de Cachoeiro de Itapemirim, a \"SEMANA DO PORTADOR DE DEFICIÊNCIA VISUAL\", a ser comemorado na semana que comportar o dia 13 de dezembro de cada ano.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim/ES, 17 de fevereiro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7553/2018 DENOMINA ESCADARIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Escadaria \"GERCY PEREIRA\", a Escadaria com início na Rua Cariacica, após o imóvel de nº 36, sendo seu término também na Rua Cariacica, após o imóvel de nº 14, no Bairro Zumbi, conforme mapa em anexo do logradouro, no Município de Cachoeiro de Itapemirim.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 15 de fevereiro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.552, de 17 de fevereiro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07553",
+   "short": "Lei 7553/2018",
+   "title": "Lei nº 7.553, de 15 de fevereiro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/487",
+   "first_law": "lei-2018-07553",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-02-26",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/487/487_texto_integral.pdf",
+     "sha256": "9965b55712cd5a3c1deeacc6d873c1399e7a235fc69fb8100780489b1905e92d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7553/2018 DENOMINA ESCADARIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Escadaria \"GERCY PEREIRA\", a Escadaria com início na Rua Cariacica, após o imóvel de nº 36, sendo seu término também na Rua Cariacica, após o imóvel de nº 14, no Bairro Zumbi, conforme mapa em anexo do logradouro, no Município de Cachoeiro de Itapemirim.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 15 de fevereiro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.553, de 15 de fevereiro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07551",
+   "short": "Lei 7551/2018",
+   "title": "Lei nº 7.551, de 15 de fevereiro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/485",
+   "first_law": "lei-2018-07551",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-02-26",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/485/485_texto_integral.pdf",
+     "sha256": "e9d9ff2e2245355482a2a3ed18ff08fa7581bb0be91d3d281c313bf8ae186173",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7551/2018 DECLARA DE UTILIDADE PÚBLICA MUNICIPAL O \"GRÊMIO SANTO AGOSTINHO FUTEBOL CLUBE\", E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - É declarada de utilidade pública municipal, nos termos da Lei Municipal nº 6.014/2007, de 26 de setembro de 2007, alterada pela Lei nº 6.596/2012, de 10 de janeiro de 2012, a \"Escolinha de Futebol do Grêmio Santo Agostinho\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A referida entidade apresentou os requisitos necessários contidos nos Incisos I, II e III do Art.1º da Lei nº 6.014/2007 que testificam suas atividades e fins, conforme cópias em anexo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Cessarão, a qualquer tempo, os efeitos de declaração de utilidade pública caso a entidade descumpra as exigências previstas em lei, conforme prevê o Art. 4º da Lei nº 6.014/2007.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Fica o Poder Executivo autorizado a regulamentar por Decreto a presente Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCachoeiro de Itapemirim, ES, 15 de fevereiro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.551, de 15 de fevereiro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07550",
+   "short": "Lei 7550/2018",
+   "title": "Lei nº 7.550, de 15 de fevereiro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/484",
+   "first_law": "lei-2018-07550",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-02-26",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/484/484_texto_integral.pdf",
+     "sha256": "d0aa7e184b9eee4b41a42e4b3c69feb5417bc6d07d0948ff0ae83f6c5d4690a3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7550/2018 DISPÕE SOBRE A OBRIGATORIEDADE DE INSTALAÇÃO DE BRINQUEDOS ADAPTADOS PARA CRIANÇAS COM DEFICIÊNCIA NO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Os playgrounds instalados em jardins, parques, clubes, áreas de lazer e áreas abertas ao público em geral, ainda que localizados em propriedade privada de uso público, deverão conter brinquedos adaptados para crianças com deficiência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - As praças, parques, clubes e locais afins deverão, ainda ter em suas estruturas acessibilidade para atender às pessoas com deficiência, dentro dos padrões da Associação Brasileira de Normas Técnicas - ABNT.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigorna data de sua publicação.\nCachoeiro de Itapemirim/ES, 15 de fevereiro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7551/2018 DECLARA DE UTILIDADE PÚBLICA MUNICIPAL O \"GRÊMIO SANTO AGOSTINHO FUTEBOL CLUBE\", E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - É declarada de utilidade pública municipal, nos termos da Lei Municipal nº 6.014/2007, de 26 de setembro de 2007, alterada pela Lei nº 6.596/2012, de 10 de janeiro de 2012, a \"Escolinha de Futebol do Grêmio Santo Agostinho\".\nArt. 2º - A referida entidade apresentou os requisitos necessários contidos nos Incisos I, II e III do Art.1º da Lei nº 6.014/2007 que testificam suas atividades e fins, conforme cópias em anexo.\nArt. 3º - Cessarão, a qualquer tempo, os efeitos de declaração de utilidade pública caso a entidade descumpra as exigências previstas em lei, conforme prevê o Art. 4º da Lei nº 6.014/2007.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Fica o Poder Executivo autorizado a regulamentar por Decreto a presente Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCachoeiro de Itapemirim, ES, 15 de fevereiro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.550, de 15 de fevereiro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07544",
+   "short": "Lei 7544/2018",
+   "title": "Lei nº 7.544, de 15 de fevereiro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/478",
+   "first_law": "lei-2018-07544",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-02-26",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/478/478_texto_integral.pdf",
+     "sha256": "fd3454eb4c47c4280a87d60cc137533b252a83b3ad21a6d95aed8b7101f3101e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7544/2018 DENOMINA LOGRADOURO PÚBLICO E DA OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"ALVINO JOSÉ FALCÃO\", que se inicia na Rua Presidente Juscelino Kubitschek e termina na Rua Presidente Getúlio Vargas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 15 de fevereiro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.544, de 15 de fevereiro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07542",
+   "short": "Lei 7542/2017",
+   "title": "Lei nº 7.542, de 28 de dezembro de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/470",
+   "first_law": "lei-2017-07542",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-29",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/470/470_texto_integral.pdf",
+     "sha256": "1c2e93fc79317b0dffcdbbd68fe0355ad1776ac6d851129bb52f7bd4ab296af5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7542 ALTERA E ACRESCENTA DISPOSITIVOS À LEI N° 7516, DE 04 DE DEZEMBRO DE 2017, E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O parágrafo único do artigo 28, da Lei n° 7516, de 04 de dezembro de 2017, passa a vigorar com as seguintes modificações:\n\"Art. 28 (...)\nParágrafo único. (...) (...)\nX - Gerência de Direitos Humanos e Cidadania;\n(...)\nXXXIV - Gerência de Política para Mulheres;\nXXXV - Coordenação de Restaurante Popular e Cozinha Comunitária.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° A distribuição do quantitativo de cargos em comissão referente à Secretaria Municipal de Desenvolvimento Social - SEMDES, constante do ANEXO IV da Lei n° 7516, de 04 de dezembro de 2017, fica alterado, passando a vigorar o cargo \"Gerente de Política para Mulheres\" em substituição ao cargo \"Gerente de Política de Gêneros\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° O organograma da Secretaria Municipal de Desenvolvimento Social - SEMDES, constante do ANEXO VIII da Lei n° 7516, de 04 de dezembro de 2017, fica alterado, passando a vigorar a unidade administrativa \"Gerência de Política para Mulheres\" em substituição à unidade \"Gerência de Política de Gêneros\".\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 28 de dezembro de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.542, de 28 de dezembro de 2017; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07554",
+   "short": "Lei 7554/2017",
+   "title": "Lei nº 7.554, de 19 de dezembro de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/656",
+   "first_law": "lei-2017-07554",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-03-27",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/656/lei_7554.pdf",
+     "sha256": "c1396298c718af0bdb1f9c722f1afb08d748d4621f5c101bec489372aacbd7a5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7554/2018 Dispõe sobre a utilização dos equipamentos públicos na proteção da criança e do adolescente, e veda o apoio e uso de recurso público em práticas que importem induzimento ou instigação de terceiros ao uso indevido de drogas ou à prática de crimes contra a dignidade sexual e/ou que tenham mensagens nocivas ou atentatórias à moral pública, e dá outras providências.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. O poder público, através do órgão competente, regulará as diversões, espetáculos públicos, exibições ou apresentações ao vivo, abertas ao público, tais como as circenses, teatrais e shows musicais, informando sobre a natureza deles, as faixas etárias a que não se recomendem, locais e horários em que sua apresentação se mostre inadequada.\nParágrafo único: Fica vedado o incentivo fiscal e uso de recurso público em práticas que importem induzimento ou instigação de terceiros ao uso indevido de drogas ou à prática de crimes contra a dignidade sexual e/ou que tenham mensagens nocivas ou atentatórias à moral pública, e dá outras providências.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Os responsáveis pelas diversões, espetáculos públicos, exibições ou apresentações ao vivo, abertas ao público, deverão afixar, em lugar visível e de fácil acesso, à entrada do local de exibição, informação destacada sobre a natureza do espetáculo e a faixa etária especificada no certificado de classificação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Não será permitido em exibições ou apresentações ao vivo, abertas ao público a utilização de imagens e símbolos sagrados com os fins que configure profanação.\nParágrafo único. A exibição de cenas com imagens sexuais, ou de cunho da mesma, pornográficas que incluam a participação de crianças ou adolescentes constitui crime, sendo punida nos termos dos artigos 240 e 241 da Lei 8.069 de 13 de julho de 1990.\n(Estatuto da Criança e Adolescente).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Fica a Secretaria Municipal de Cultura - SEMCULT responsável pela fiscalização do cumprimento da presente Lei.\nParágrafo único. A fiscalização também poderá ser feita pelo Poder Judiciário e pelo Ministério Público, que após fragrante descumprimento encaminhará ofício à SEMCULT para subsidiar na fiscalização e possível aplicação de sanção aos responsáveis.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. As despesas decorrentes da fiscalização desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 20 de março de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.554, de 19 de dezembro de 2017; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07553",
+   "short": "Lei 7553/2017",
+   "title": "Lei nº 7.553, de 19 de dezembro de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/652",
+   "first_law": "lei-2017-07553",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-02-26",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/652/lei_7553.pdf",
+     "sha256": "c180d0add0edc70f391b46a8812bb3f085481d2ea1c168aaeeb200e3568d6a26",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7553/2018 DENOMINA ESCADARIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Escadaria \"GERCY PEREIRA\", a Escadaria com início na Rua Cariacica, após o imóvel de nº 36, sendo seu término também na Rua Cariacica, após o imóvel de nº 14, no Bairro Zumbi, conforme mapa em anexo do logradouro, no Município de Cachoeiro de Itapemirim.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 15 de fevereiro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.553, de 19 de dezembro de 2017; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07552",
+   "short": "Lei 7552/2017",
+   "title": "Lei nº 7.552, de 19 de dezembro de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/651",
+   "first_law": "lei-2017-07552",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-26",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/651/lei_7552.pdf",
+     "sha256": "ad441b7e278ab0fda1a1bb00d539cc570ea4577bfbf50a472910172417fc0923",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7552/2018 INSTITUI A SEMANA DO PORTADOR DE DEFICIÊNCIA VISUAL NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído no Município de Cachoeiro de Itapemirim, a \"SEMANA DO PORTADOR DE DEFICIÊNCIA VISUAL\", a ser comemorado na semana que comportar o dia 13 de dezembro de cada ano.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim/ES, 17 de fevereiro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7553/2018 DENOMINA ESCADARIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Escadaria \"GERCY PEREIRA\", a Escadaria com início na Rua Cariacica, após o imóvel de nº 36, sendo seu término também na Rua Cariacica, após o imóvel de nº 14, no Bairro Zumbi, conforme mapa em anexo do logradouro, no Município de Cachoeiro de Itapemirim.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 15 de fevereiro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.552, de 19 de dezembro de 2017; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07551",
+   "short": "Lei 7551/2017",
+   "title": "Lei nº 7.551, de 19 de dezembro de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/649",
+   "first_law": "lei-2017-07551",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-02-26",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/649/lei_7551.pdf",
+     "sha256": "e1b39af435f033c06f8a1dfbc804976453d10a26992014cf415b68a16259977e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7551/2018 DECLARA DE UTILIDADE PÚBLICA MUNICIPAL O \"GRÊMIO SANTO AGOSTINHO FUTEBOL CLUBE\", E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - É declarada de utilidade pública municipal, nos termos da Lei Municipal nº 6.014/2007, de 26 de setembro de 2007, alterada pela Lei nº 6.596/2012, de 10 de janeiro de 2012, a \"Escolinha de Futebol do Grêmio Santo Agostinho\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A referida entidade apresentou os requisitos necessários contidos nos Incisos I, II e III do Art.1º da Lei nº 6.014/2007 que testificam suas atividades e fins, conforme cópias em anexo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Cessarão, a qualquer tempo, os efeitos de declaração de utilidade pública caso a entidade descumpra as exigências previstas em lei, conforme prevê o Art. 4º da Lei nº 6.014/2007.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Fica o Poder Executivo autorizado a regulamentar por Decreto a presente Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCachoeiro de Itapemirim, ES, 15 de fevereiro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.551, de 19 de dezembro de 2017; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07550",
+   "short": "Lei 7550/2017",
+   "title": "Lei nº 7.550, de 19 de dezembro de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/650",
+   "first_law": "lei-2017-07550",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-02-26",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/650/lei_7550.pdf",
+     "sha256": "6d04a976bcc9dc29308b5c75ee2deba4ed33ad9ce3fcd123915f735c32e0c587",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7550/2018 DISPÕE SOBRE A OBRIGATORIEDADE DE INSTALAÇÃO DE BRINQUEDOS ADAPTADOS PARA CRIANÇAS COM DEFICIÊNCIA NO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Os playgrounds instalados em jardins, parques, clubes, áreas de lazer e áreas abertas ao público em geral, ainda que localizados em propriedade privada de uso público, deverão conter brinquedos adaptados para crianças com deficiência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - As praças, parques, clubes e locais afins deverão, ainda ter em suas estruturas acessibilidade para atender às pessoas com deficiência, dentro dos padrões da Associação Brasileira de Normas Técnicas - ABNT.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigorna data de sua publicação.\nCachoeiro de Itapemirim/ES, 15 de fevereiro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7551/2018 DECLARA DE UTILIDADE PÚBLICA MUNICIPAL O \"GRÊMIO SANTO AGOSTINHO FUTEBOL CLUBE\", E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - É declarada de utilidade pública municipal, nos termos da Lei Municipal nº 6.014/2007, de 26 de setembro de 2007, alterada pela Lei nº 6.596/2012, de 10 de janeiro de 2012, a \"Escolinha de Futebol do Grêmio Santo Agostinho\".\nArt. 2º - A referida entidade apresentou os requisitos necessários contidos nos Incisos I, II e III do Art.1º da Lei nº 6.014/2007 que testificam suas atividades e fins, conforme cópias em anexo.\nArt. 3º - Cessarão, a qualquer tempo, os efeitos de declaração de utilidade pública caso a entidade descumpra as exigências previstas em lei, conforme prevê o Art. 4º da Lei nº 6.014/2007.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Fica o Poder Executivo autorizado a regulamentar por Decreto a presente Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCachoeiro de Itapemirim, ES, 15 de fevereiro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.550, de 19 de dezembro de 2017; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07541",
+   "short": "Lei 7541/2017",
+   "title": "Lei nº 7.541, de 19 de dezembro de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/643",
+   "first_law": "lei-2017-07541",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-29",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/643/7541.pdf",
+     "sha256": "6984fcfdd5c1f31a252d786df4de8f778c7431d87790620a7c5fc75af61db952",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7541 ALTERA A LEI N° 7358, DE 30 DE DEZEMBRO DE 2015, E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O artigo 7º da Lei n° 7358, de 30 de dezembro de 2015, passa a vigorar com a seguinte redação:\n\"Art. 7º Cada estabelecimento gerador de resíduos sólidos de serviços de saúde - EGRS receberá uma classificação específica, conforme o porte do estabelecimento gerador e a quantidade de geração potencial de resíduos sólidos, de acordo com as seguintes faixas:\nPequenos Geradores de Resíduos sólidos de serviço faixa EGRS especial 1 Estabelecimentos com quantidade de geração potencial de até 10 quilogramas de resíduos por mês EGRS especial 2 Estabelecimentos com quantidade de geração potencial de mais de 10 e até 20 quilogramas de resíduos por mês.\nGrandes geradores de Resíduos sólidos de serviço de saúde faixa de mais de 20 e até 50 quilogramas de resíduos por mês;\nde mais de 50 e até 100 quilogramas de resíduos por mês;\nde mais de 100 e até 200 quilogramas de resíduos por mês;\nde mais de 200 e até 500 quilogramas de resíduos por mês;\nde mais de 500 e até 1000 quilogramas de resíduos por mês.\nde mais de 1000 e até 5000 quilogramas de resíduos por mês.\nde mais de 5000 quilogramas de resíduos por mês.\nParágrafo único. Para cada faixa de EGRS prevista no \"caput\" deste artigo corresponderão os seguintes valores da TRSS:\nPequenos Geradores de Resíduos sólidos de serviço de saúde valor por mês EGRS especial 1 - 01 (uma) UFCI Pequenos Geradores de Resíduos sólidos de serviço de saúde valor por mês EGR especial 2 - 03 (três) UFCI Grandes Geradores de Resíduos sólidos de serviços de saúde valor por mês EGRS 1 UFCI 07 (sete) EGRS 2 UFCI 20 (vinte) EGRS 3 UFCI 40 (quarenta) EGRS 4 UFCI 70 (setenta) EGRS 5 UFCI 100 (cem) EGRS 6 UFCI 300 (trezentos) EGRS 7 UFCI 400 (quatrocentos)\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim - ES, 28 de dezembro de 2017.\nVICTOR DA SILVA COELHO Prefeito Municipal LEI Nº 7542 ALTERA E ACRESCENTA DISPOSITIVOS À LEI N° 7516, DE 04 DE DEZEMBRO DE 2017, E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\nArt. 1º O parágrafo único do artigo 28, da Lei n° 7516, de 04 de dezembro de 2017, passa a vigorar com as seguintes modificações:\n\"Art. 28 (...)\nParágrafo único. (...) (...)\nX - Gerência de Direitos Humanos e Cidadania;\n(...)\nXXXIV - Gerência de Política para Mulheres;\nXXXV - Coordenação de Restaurante Popular e Cozinha Comunitária.\"\nArt. 2° A distribuição do quantitativo de cargos em comissão referente à Secretaria Municipal de Desenvolvimento Social - SEMDES, constante do ANEXO IV da Lei n° 7516, de 04 de dezembro de 2017, fica alterado, passando a vigorar o cargo \"Gerente de Política para Mulheres\" em substituição ao cargo \"Gerente de Política de Gêneros\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° O organograma da Secretaria Municipal de Desenvolvimento Social - SEMDES, constante do ANEXO VIII da Lei n° 7516, de 04 de dezembro de 2017, fica alterado, passando a vigorar a unidade administrativa \"Gerência de Política para Mulheres\" em substituição à unidade \"Gerência de Política de Gêneros\".\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 28 de dezembro de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.541, de 19 de dezembro de 2017; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07520",
+   "short": "Lei 7520/2017",
+   "title": "Lei nº 7.520, de 13 de dezembro de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/554",
+   "first_law": "lei-2017-07520",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-12-20",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/554/554_texto_integral.pdf",
+     "sha256": "611d13faed71964ab3323d5ea3531a43398a60d95cc554b4a1cff7f93f66ee45",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7520/2017 DENOMINA LOGRADOURO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado como Beco MILTON PEREIRA MARTINS, o Beco Público 02, que inicia-se na Rua Alexs Rangel, com seu término sem saída, no Bairro Dr. Luiz Tinoco da Fonseca (BNH de Cima), (conforme croqui em anexo), no Município de Cachoeiro de Itapemirim, Estado do Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 13 de dezembro de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.520, de 13 de dezembro de 2017; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
