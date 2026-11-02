@@ -22,7 +22,7 @@
    "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/pesquisar",
    "retrieved": "2026-11-02",
    "licence": "Texts: Câmara Municipal de Cachoeiro de Itapemirim, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cachoeirodeitapemirim.es.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
-   "notes": "19 acts in this part."
+   "notes": "17 acts in this part."
   }
  ],
  "laws": {
@@ -33,28 +33,6 @@
    "enacted": "2018-05-24",
    "published": "2018-06-04",
    "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/530",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2018-07568": {
-   "label": "Lei nº 7.568, de 23 de maio de 2018",
-   "title": "FICA DENOMINADO RUA OLINTO PEREIRA DA SILVA. A RUA PROJETADA QUE INICIA NA RUA PAULINA SIMONATO ( 1813/1975) E TERMINA SEM SAÍDA. LOCALIZADA NO BAIRRO (037) AGOSTINHO SIMONATO EM CACHOEIRO DE ITAP E/S",
-   "kind": "law",
-   "enacted": "2018-05-23",
-   "published": "2018-05-28",
-   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/531",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2018-07567": {
-   "label": "Lei nº 7.567, de 23 de maio de 2018",
-   "title": "FICA DENOMINADO RUA CECÍLIA SIMONATO A RUA PROJETADA SEQUENCIAL 3248, QUE INICIA A RUA VALTER SILVA ( LEI 3841/1993) E TERMINA SEM SAÍDA NO BAIRRO (037) - AGOSTINHO SIMONATO EM CACHOEIRO DEITAPEMIRIM E/S",
-   "kind": "law",
-   "enacted": "2018-05-23",
-   "published": "2018-05-28",
-   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/532",
    "temporary_until": null,
    "restores": null,
    "note": null
@@ -267,72 +245,6 @@
       }
      },
      "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.569, de 24 de maio de 2018; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2018-07568",
-   "short": "Lei 7568/2018",
-   "title": "Lei nº 7.568, de 23 de maio de 2018",
-   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/531",
-   "first_law": "lei-2018-07568",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2018-05-28",
-     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/531/531_texto_integral.pdf",
-     "sha256": "edcce211af3f5744e5c83334c667615a986e56dfe9fef1177f359cd4c9a8db3a",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI Nº 7568/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º - Fica denominada Rua OLINTO PEREIRA DA SILVA, a Rua Projetada, que inicia na Rua Paulina Simonato (Lei 1813/1975) e termina sem saída. Localizada no Bairro (037) - Agostinho Simonato em Cachoeiro de Itapemirim.\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 23 de maio de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente PORTARIA Nº 169/2018.\nDISPÕE SOBRE CONCESSÃO DE LICENÇA A SERVIDOR COMISSIONADO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS, RESOLVE:\nArt. 1º - Conceder Licença para Tratamento de Saúde, nos termos do art. 79, I, da Lei 4009/94, à Servidora Comissionada, mencionada abaixo, conforme atestado médico anexado ao requerimento, protocolado nesta Casa sob o nº 70105/2018:\nNome Cargo Total Dias Data Início Data Fim Data Retorno BRUNA B. SILVA SARTÓRIO Consultor Interno Contab.\n23/05/2018 29/05/2018 30/05/20218\nArt. 2º - Publique-se para que produza todos os efeitos legais e administrativos.\nCachoeiro de Itapemirim-ES, 25 de maio de 2018.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.568, de 23 de maio de 2018; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2018-07567",
-   "short": "Lei 7567/2018",
-   "title": "Lei nº 7.567, de 23 de maio de 2018",
-   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/532",
-   "first_law": "lei-2018-07567",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2018-05-28",
-     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/532/532_texto_integral.pdf",
-     "sha256": "3448d1c666c4e38dfafc92f815647965b02c1aab7dafd32b1c9190857ef8c833",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI Nº 7567/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º - Fica denominada Rua CECILIA SIMONATO, a Rua Projetada Sequencial 3248, que inicia na Rua Valter Silva (Lei 3841/1993) e termina sem saída, no Bairro (037) - Agostinho Simonato em Cachoeiro de Itapemirim.\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 23 de maio de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7568/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada Rua OLINTO PEREIRA DA SILVA, a Rua Projetada, que inicia na Rua Paulina Simonato (Lei 1813/1975) e termina sem saída. Localizada no Bairro (037) - Agostinho Simonato em Cachoeiro de Itapemirim.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 23 de maio de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente PORTARIA Nº 169/2018.\nDISPÕE SOBRE CONCESSÃO DE LICENÇA A SERVIDOR COMISSIONADO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS, RESOLVE:\nArt. 1º - Conceder Licença para Tratamento de Saúde, nos termos do art. 79, I, da Lei 4009/94, à Servidora Comissionada, mencionada abaixo, conforme atestado médico anexado ao requerimento, protocolado nesta Casa sob o nº 70105/2018:\nNome Cargo Total Dias Data Início Data Fim Data Retorno BRUNA B. SILVA SARTÓRIO Consultor Interno Contab.\n23/05/2018 29/05/2018 30/05/20218\nArt. 2º - Publique-se para que produza todos os efeitos legais e administrativos.\nCachoeiro de Itapemirim-ES, 25 de maio de 2018.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.567, de 23 de maio de 2018; dated by its publication date in SAPL."
     }
    ]
   },

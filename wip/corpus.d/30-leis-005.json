@@ -22,7 +22,7 @@
    "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/pesquisar",
    "retrieved": "2026-11-02",
    "licence": "Texts: Câmara Municipal de Cachoeiro de Itapemirim, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cachoeirodeitapemirim.es.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
-   "notes": "24 acts in this part."
+   "notes": "23 acts in this part."
   }
  ],
  "laws": {
@@ -121,17 +121,6 @@
    "enacted": "2018-11-22",
    "published": "2018-11-22",
    "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/583",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2018-07605": {
-   "label": "Lei nº 7.605, de 16 de novembro de 2018",
-   "title": "AUTORIZA O PODER EXECUTIVO MUNICIPAL A CRIAR PROGRAMAS, CRIAR AÇÕES E TRANSFERIR AÇÃO DE PROGRAMA DO PLANO PLURIANUAL PARA O EXERCÍCIO DE 2019 E DÁ OUTRAS PROVIDÊNCIAS.",
-   "kind": "law",
-   "enacted": "2018-11-16",
-   "published": "2018-11-16",
-   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/580",
    "temporary_until": null,
    "restores": null,
    "note": null
@@ -641,59 +630,6 @@
       }
      },
      "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.609, de 22 de novembro de 2018; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2018-07605",
-   "short": "Lei 7605/2018",
-   "title": "Lei nº 7.605, de 16 de novembro de 2018",
-   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/580",
-   "first_law": "lei-2018-07605",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2018-11-16",
-     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/580/lei_7605.pdf",
-     "sha256": "a1e7bc38f6db480b88292635fa411ff74e3cf665df2380ed0a2599df50c2f7f3",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI Nº 7605 AUTORIZA O PODER EXECUTIVO MUNICIPAL A CRIAR PROGRAMAS, CRIAR AÇÕES E TRANSFERIR AÇÃO DE PROGRAMA DO PLANO PLURIANUAL PARA O EXERCÍCIO DE 2019 DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a transferir a Ação 2-117 Manutenção do Centro de Especialidades Odontológicas - CEO do Programa 1633 - ATENÇÃO ESPECIALIZADA EM SAÚDE, para o Programa 1632 - ATENÇÃO PRIMÁRIA A SAÚDE, ambos da Secretaria Municipal de Saúde no exercício de 2019, constante do Plano Plurianual do Município de Cachoeiro de Itapemirim para o quadriênio 2018 a 2021, aprovado pela Lei Municipal n° 7.510, de 28 de novembro de 2017.\n"
-      },
-      "art-0002": {
-       "label": "Art. 2º",
-       "kind": "article",
-       "text": "Art. 2º Fica o Poder Executivo Municipal autorizado a efetuar a mudança no descritivo do Projeto 1.036 - BIENAL DO REI ROBERTO CARLOS para 1.036 - SEMANA DO REI ROBERTO CARLOS, constante do Plano Plurianual do Município de Cachoeiro de Itapemirim para o quadriênio 2018 a 2021, aprovado pela Lei Municipal 7.510, de 28 de novembro de 2017.\n"
-      },
-      "art-0003": {
-       "label": "Art. 3º",
-       "kind": "article",
-       "text": "Art. 3º Fica o Poder Executivo Municipal autorizado a incluir o PROGRAMA 0752 - AVANCAR CIDADE CACHOEIRO e suas ações no Plano Plurianual do Município de Cachoeiro de Itapemirim para o quadriênio 2018 a 2021, aprovado pela Lei Municipal 7.510, de 28 de novembro de 2017, conforme disposto em seu art. 3º.\nPROGRAMA:\n0752 - AVANCAR CIDADES CACHOEIRO ÓRGÃO RESPONSÁVEL 07 - SEC MUNIC DE DESENV URBANO Tipo de Programa:\nFinalístico PÚBLICO ALVO:\nPopulação BASE ESTRATÉGICA:\n3 - Desenvolvimento Urbano, Meio Ambiente e Agricultura Tipo de Execução:\nSetorial SECRETARIA (AS) EXECUTORA (AS) 07 - SEMDURB INDICADOR (ES) Nome do Indicador Unidade de Medida Índice Recente Índice Futuro Taxa de Execução Financeira % AÇÃO (ES) Código Tipo Esfera Orçamento Nome da Ação Produto da Ação Metas do Período Unidade de Medida Valor de Referência 1- Projeto Fiscal PAVIMENTACAO NOVA OBRA REALIZADA Física unidade % Financeira Valor em R$ 18.852.100,00 1 - Projeto Fiscal MICRODRENAGEM OBRA REALIZADA Física unidade % Financeira Valor em R$ 1.800.000,00 1 - Projeto Fiscal S I N A L I Z A C A O VIARIA OBRA REALIZADA Física unidade % Financeira Valor em R$ 346.900,00 1 - Projeto Fiscal CALCADA COM ACESSIBILIDADE OBRA REALIZADA Física unidade % Financeira Valor em R$ 4.443.000,00 1 - Projeto Fiscal CICLOFAIXA OBRA REALIZADA Física unidade % Financeira Valor em R$ 420.000,00 1 - Projeto Fiscal BICICLETARIO OBRA REALIZADA Física unidade % Financeira Valor em R$ 5.000,00 1 - Projeto Fiscal ABRIGO DE ÔNIBUS OBRA REALIZADA Física unidade % Financeira Valor em R$ 970.000,00 1 - Projeto Fiscal REVEGETACAO, ARBORIZACAO E IMPLEMENTACAO DE ÁREAS VERDES OBRA REALIZADA Física unidade % Financeira Valor em R$ 91.000,00 1 - Projeto Fiscal CONTENCAO DE ENCOSTAS OBRA REALIZADA Física unidade % Financeira Valor em R$ 2.000.000,00 1 - Projeto Fiscal I L U M I N A C A O PÚBLICA OBRA REALIZADA Física unidade % Financeira Valor em R$ 72.000,00 1 - Projeto Fiscal A Ç Õ E S MITIGADORAS OBRA REALIZADA Física unidade % Financeira Valor em R$ 1.000.000,00 Resumo por Categoria Valor Previsto Resumo por Fonte Valor Previsto Despesas Correntes 3.072.000,00 Tesouro Municipal 0,00 Despesas de Capital 2.928.000,00 Convênios Estado 0,00 Valor Previsto Total 30.000.000,00 Convênios União 0,00 Operações de Crédito 30.000.000,00 Parcerias 0,00\n"
-      },
-      "art-0004": {
-       "label": "Art. 4º",
-       "kind": "article",
-       "text": "Art. 4º Fica o Poder Executivo Municipal autorizado a incluir o PROGRAMA 1251 - TURISMO CACHOEIRO e suas ações no Plano Plurianual do Município de Cachoeiro de Itapemirim para o quadriênio 2018 a 2021, aprovado pela Lei Municipal 7.510, de 28 de novembro de 2017, conforme disposto em seu art. 3º.\nPROGRAMA:\n1251 - TURISMO CACHOEIRO ÓRGÃO RESPONSÁVEL 12 - SEC MUNIC DE CULTURA E TURISMO Tipo de Programa:\nFinalístico PÚBLICO ALVO:\nPopulação BASE ESTRATÉGICA:\n2 - Desenvolvimento Social Tipo de Execução:\nSetorial SECRETARIA (AS) EXECUTORA (AS) 12 - SEMCULT Cachoeiro de Itapemirim (ES), sexta-feira, 16 de novembro de 2018 DOM nº 5703 Página 10 INDICADOR (ES) Nome do Indicador Unidade de Medida Índice Recente Índice Futuro Taxa de Execução Financeira % AÇÃO (ES) Código Tipo Esfera Orçamento Nome da Ação Produto da Ação Metas do Período Unidade de Medida Valor de Referência 2 - Atividade Fiscal E V E N T O S TURÍSTICOS E V E N T O REALIZADO Física unidade % Financeira Valor em R$ 55.000,00 2 - Atividade Fiscal GESTAO DE TURISMO A T I V I D A D E MANTIDA Física unidade % Financeira Valor em R$ 641.000,00 Resumo por Categoria Valor Previsto Resumo por Fonte Valor Previsto Despesas Correntes 667.000,00 Tesouro Municipal 696.000,00 Despesas de Capital 29.000,00 Convênios Estado 0,00 Valor Previsto Total 696.000,00 Convênios União 0,00 Operações de Crédito 0,00 Parcerias 0,00\n"
-      },
-      "art-0005": {
-       "label": "Art. 5º",
-       "kind": "article",
-       "text": "Art. 5º Fica o Poder Executivo Municipal autorizado a incluir o PROGRAMA 1953 - FINISA e suas ações no Plano Plurianual do Município de Cachoeiro de Itapemirim para o quadriênio 2018 a 2021, aprovado pela Lei Municipal 7.510, de 28 de novembro de 2017, conforme disposto em seu art. 3º.\nPROGRAMA:\n1953 - FINISA ÓRGÃO RESPONSÁVEL 19 - SEC MUNIC OBRAS Tipo de Programa:\nFinalístico PÚBLICO ALVO:\nPopulação BASE ESTRATÉGICA:\n4 - Infraestrutura Tipo de Execução:\nSetorial SECRETARIA (AS) EXECUTORA (AS) 19 - SEMO INDICADOR (ES) Nome do Indicador Unidade de Medida Índice Recente Índice Futuro Taxa de Execução Financeira % AÇÃO (ES) Código Tipo Esfera Orçamento Nome da Ação Produto da Ação Metas do Período Unidade de Medida Valor de Referência 1- Projeto Fiscal FINISA DRENAGEM E/OU PAVIMENTACAO E/OU ESCADARIA OBRA REALIZADA Física unidade % Financeira Valor em R$ 15.000.000,00 1 - Projeto Fiscal FINISA CONTENÇÃO DE ENCOSTAS OBRA REALIZADA Física unidade % Financeira Valor em R$ 5.000.000,00 1 - Projeto Fiscal FINISA AVENIDA UNIVERSITARIA OBRA REALIZADA Física unidade % Financeira Valor em R$ 24.000.000,00 1 - Projeto Fiscal FINISA MACRODRENAGEM OBRA REALIZADA Física unidade % Financeira Valor em R$ 20.000.000,00 1 - Projeto Fiscal FINISA AV BEIRA RIO OBRA REALIZADA Física unidade % Financeira Valor em R$ 10.000.000,00 1 - Projeto Fiscal FINISA PONTE OBRA REALIZADA Física unidade % Financeira Valor em R$ 11.000.000,00 Resumo por Categoria Valor Previsto Resumo por Fonte Valor Previsto Despesas Correntes 0,00 Tesouro Municipal 0,00 Despesas de Capital 85.000.000,00 Convênios Estado 0,00 Valor Previsto Total 85.000.000,00 Convênios União 0,00 Operações de Crédito 85.000.000,00 Parcerias 0,00\n"
-      },
-      "art-0006": {
-       "label": "Art. 6º",
-       "kind": "article",
-       "text": "Art. 6º Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim, ES, 14 de novembro de 2018.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.605, de 16 de novembro de 2018; dated by its publication date in SAPL."
     }
    ]
   },
