@@ -1,0 +1,11 @@
+{
+ "folder": "brazil-cachoeiro-de-itapemirim-city-law",
+ "host": "sapl.cachoeirodeitapemirim.es.leg.br",
+ "city": "Cachoeiro de Itapemirim",
+ "uf": "ES",
+ "code": "BR-ES-CACHOEIRO-DE-ITAPEMIRIM",
+ "slug": "brazil-cachoeiro-de-itapemirim-city",
+ "tz": "America/Sao_Paulo",
+ "email_domain": "cachoeirodeitapemirim.es.leg.br",
+ "laws": true
+}

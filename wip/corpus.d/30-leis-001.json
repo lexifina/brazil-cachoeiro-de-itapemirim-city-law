@@ -1,0 +1,1301 @@
+{
+ "country": {
+  "code": "BR-ES-CACHOEIRO-DE-ITAPEMIRIM",
+  "name": "Cachoeiro de Itapemirim",
+  "slug": "brazil-cachoeiro-de-itapemirim-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cachoeiro de Itapemirim (SAPL)",
+   "email": "sapl@cachoeirodeitapemirim.es.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cachoeiro de Itapemirim, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cachoeirodeitapemirim.es.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cachoeiro de Itapemirim, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Cachoeiro de Itapemirim, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cachoeirodeitapemirim.es.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "20 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2020-07826": {
+   "label": "Lei nº 7.826, de 19 de maio de 2020",
+   "title": "ALTERA DENOMINAÇÃO DE VIA PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS. (BECO MARIA DA CONCEIÇÃO MAGEFESTE PASSA A DENOMINAR-SE BECO BENÍCIO FLORÊNCIO, BAIRRO NOSSA SENHORA DE FÁTIMA)",
+   "kind": "law",
+   "enacted": "2020-05-19",
+   "published": "2020-06-23",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1135",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-07819": {
+   "label": "Lei nº 7.819, de 19 de março de 2020",
+   "title": "PRORROGA PRAZO PARA PAGAMENTO DO IMPOSTO PREDIAL E TERRITORIAL URBANO - IPTU DO EXERCÍCIO FISCAL DE 2020 COM BASE NO ART. 41 E 42 DO CTM, ART. 97 E 152 DO CTN COM INCIDÊNCIA SORE IMÓVEL EDIFICADO ATINGIDO PELA ENCHENTE E ALAGAMENTO DO RIO ITAPEMIRIM DOS DIAS 24 E 25/01/2020",
+   "kind": "law",
+   "enacted": "2020-03-19",
+   "published": "2020-03-19",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1107",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-07796": {
+   "label": "Lei nº 7.796, de 23 de janeiro de 2020",
+   "title": "ALTERA E ACRESCENTA DISPOSITIVOS À LEI MUNICIPAL Nº 4009 DE 20 DE DEZEMBRO DE 1994 E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2020-01-23",
+   "published": "2020-01-23",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1069",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-07792": {
+   "label": "Lei nº 7.792, de 23 de janeiro de 2020",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DE INDENIZAÇÃO PARA AQUISIÇÃO DE UNIFORME DA GUARDA CIVIL MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2020-01-23",
+   "published": "2020-01-23",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1068",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-07814": {
+   "label": "Lei nº 7.814, de 7 de janeiro de 2020",
+   "title": "INSTITUI A SEMANA DO LIVRO, LEITURA E LITERATURA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM A SER COMEMORADO NA SEMANA QUE COMPORTAR O DIA 29 DE OUTUBRO (DIA NACIONAL DO LIVRO).",
+   "kind": "law",
+   "enacted": "2020-01-07",
+   "published": "2020-01-09",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1085",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-07813": {
+   "label": "Lei nº 7.813, de 7 de janeiro de 2020",
+   "title": "DISPÕE SOBRE A INCLUSÃO NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM O DIA DO RIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2020-01-07",
+   "published": "2020-01-09",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1084",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-07812": {
+   "label": "Lei nº 7.812, de 7 de janeiro de 2020",
+   "title": "DENOMINA PRAÇA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM. (WOLGHANO MIRANDA BARBOSA, NA RUA ETELVINA VIVACQUA, BAIRRO NOVA BRASÍLIA, EM FRENTE AO Nº 201).",
+   "kind": "law",
+   "enacted": "2020-01-07",
+   "published": "2020-01-09",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1083",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-07811": {
+   "label": "Lei nº 7.811, de 7 de janeiro de 2020",
+   "title": "DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES E DÁ OUTRAS PROVIDÊNCIAS (BECO DORALINO SOUZA - BAIRRO VILLAGE DA LUZ).",
+   "kind": "law",
+   "enacted": "2020-01-07",
+   "published": "2020-01-09",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1082",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-07810": {
+   "label": "Lei nº 7.810, de 7 de janeiro de 2020",
+   "title": "DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES E DÁ OUTRAS PROVIDÊNCIAS (BECO EDITH SILVÉRIO LOPES - BAIRRO NOSSA SENHORA DA PENHA).",
+   "kind": "law",
+   "enacted": "2020-01-07",
+   "published": "2020-01-09",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1081",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-07809": {
+   "label": "Lei nº 7.809, de 7 de janeiro de 2020",
+   "title": "INSTITUI O DIA DA CONFRATERNIZAÇÃO ESPÍRITA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM A SER COMEMORADO NO DIA 17 DE MARÇO.",
+   "kind": "law",
+   "enacted": "2020-01-07",
+   "published": "2020-01-09",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1080",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-07808": {
+   "label": "Lei nº 7.808, de 7 de janeiro de 2020",
+   "title": "DISPÕE SOBRES A DENOMINAÇÃO DE VIA PÚBLICA \" RUA ALBERTO FERREIRA LEITÃO , A RUA PROJETADA DE SEQUENCIAL 5093, QUE INICIA-SE NA RUA CESAR DE BRITO PORTAS FILHOS E TERMINA NA RUA ZENILDA MACHADO GREGGIO, ANTIGA RUA PROJETADA 01, NO BAIRRO WALDIR FURTADO AMORIM.",
+   "kind": "law",
+   "enacted": "2020-01-07",
+   "published": "2020-01-09",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1079",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07803": {
+   "label": "Lei nº 7.803, de 30 de dezembro de 2019",
+   "title": "ACRESCENTA DISPOSITIVO NA LEI Nº 5394, DE 27 DE DEZEMBRO DE 2002 - CÓDIGO TRIBUTÁRIO MUNICIPAL, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-12-30",
+   "published": "2019-12-30",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1074",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07798": {
+   "label": "Lei nº 7.798, de 19 de dezembro de 2019",
+   "title": "DENOMINA LOGRADOURO PÚBLICO NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM. (PRAÇA JACI LOUZADA, DISTRITO DE CONDURU)",
+   "kind": "law",
+   "enacted": "2019-12-19",
+   "published": "2019-12-23",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1071",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07795": {
+   "label": "Lei nº 7.795, de 19 de dezembro de 2019",
+   "title": "DISPÕE SOBRE A REESTRUTURAÇÃO DO ÓRGÃO MUNICIPAL EXECUTIVO E RODOVIÁRIO DE TRÂNSITO NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-12-19",
+   "published": "2019-12-20",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1065",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07788": {
+   "label": "Lei nº 7.788, de 18 de dezembro de 2019",
+   "title": "DISPÕE SOBRE AS DIRETRIZES PARA ELABORAÇÃO DA LEI ORÇAMENTÁRIA PARA O EXERCÍCIO FINANCEIRO DE 2020 E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "2019-12-18",
+   "published": "2019-12-19",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1061",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07785": {
+   "label": "Lei nº 7.785, de 18 de dezembro de 2019",
+   "title": "AUTORIZA O PODER EXECUTIVO A CONCEDER BOLSA DE FORMAÇÃO AOS PROFISSIONAIS DA SECRETARIA MUNICIPAL DE SAÚDE, VINCULADOS AO PROGRAMA DE QUALIFICAÇÃO DA ATENÇÃO PRIMÁRIA À SAÚDE.",
+   "kind": "law",
+   "enacted": "2019-12-18",
+   "published": "2019-12-18",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1058",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07784": {
+   "label": "Lei nº 7.784, de 18 de dezembro de 2019",
+   "title": "CRIA A FUNÇÃO DE GESTOR DE ATENÇÃO BÁSICA PARA ATUAÇÃO NAS UNIDADES DE SAÚDE DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2019-12-18",
+   "published": null,
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1057",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07782": {
+   "label": "Lei nº 7.782, de 18 de dezembro de 2019",
+   "title": "AUTORIZA O PODER EXECUTIVO MUNICIPAL A DOAR IMÓVEIS DE SUA PROPRIEDADE AO GOVERNO DO ESTADO ESPÍRITO SANTO.",
+   "kind": "law",
+   "enacted": "2019-12-18",
+   "published": null,
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1055",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07781": {
+   "label": "Lei nº 7.781, de 3 de dezembro de 2019",
+   "title": "DENOMINA VIA PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS. (RUA ERMÍNIO CHRISPINIANO, BAIRRO BOA VISTA)",
+   "kind": "law",
+   "enacted": "2019-12-03",
+   "published": "2019-12-18",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1054",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07780": {
+   "label": "Lei nº 7.780, de 19 de novembro de 2019",
+   "title": "DENOMINA LOGRADOURO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS. (ESCADARIA ELEIR FERREIRA DE MATOS). INICIA-SE NA RUA MANOEL DOMINGUES MONTEIRO E TERMINA NA AV. JOSÉ FÉLIX CHEIM (LINHA VERMELHA), BAIRRO NOVA BRASÍLIA.",
+   "kind": "law",
+   "enacted": "2019-11-19",
+   "published": "2019-12-18",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1053",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2020-07826",
+   "short": "Lei 7826/2020",
+   "title": "Lei nº 7.826, de 19 de maio de 2020",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1135",
+   "first_law": "lei-2020-07826",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-06-23",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2020/1135/lei_7826-2020.pdf",
+     "sha256": "177da575d84d0fb7c5a73be0d1a5274e62dc631fc03d51d6a8bb7250a6fa2e10",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7.826/2020 ALTERAÇÃO DA DENOMINAÇÃO DE VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara APROVOU e ele, em seu nome, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica alterado o nome BECO \"MARIA DA CONCEIÇÃO MAGEFESTE\", sendo este sem saída e iniciando na Rua Artur Prata, no Bairro Nossa Senhora de Fátima em Cachoeiro de Itapemirim - ES, que passa a denominar-se BECO \"BENÍCIO FLORENCIO\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim-ES, 17 de junho de 2020.\nALEXON SOARES CIPRIANO Vereador-Presidente LEI Nº 7.827/2020 DISPÕE SOBRE A ALTERAÇÃO DO ARTIGO 2º, CAPUT, DA LEI MUNICIPAL Nº 5.986, DE 19 DE JULHO DE 2007, PARA FINS DE ADEQUAÇÃO AO ARTIGO 100, §4º, DA CONSTITUIÇÃO FEDERAL.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara APROVOU e ele, em seu nome, PROMULGA a seguinte Lei:\nArt. 1º. Fica alterada a redação do artigo 2º, caput, da Lei Municipal nº 5.986, de 19 de julho de 2007, que passam a vigorar com o seguinte texto:\n\"Art. 2º Consideram-se de pequeno valor as obrigações até o limite de R$ 6.101,05 (seis mil cento e um reais e cinco centavos).\n.........................................................................................\"\nArt. 2º. Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário, não se aplicando aos processos em tramitação até a data de sua publicação.\nCachoeiro de Itapemirim-ES, 17 de junho de 2020.\nALEXON SOARES CIPRIANO Vereador-Presidente PORTARIA Nº 170/2020.\nDISPÕE SOBRE CONCESSÃO DE FÉRIAS A SERVIDORES EFETIVOS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM-ES, NO USO DE SUAS ATRIBUIÇÕES LEGAIS, RESOLVE:\nArt. 1º - Conceder trinta dias de férias regulamentares, a que têm direito, aos servidores efetivos deste Poder Legislativo Municipal, conforme quadro abaixo, nos termos do art. 70, da Lei 4009/94:\nServidor Período Aquisitivo Período de Usufruto Retorno ARLETE MARIA ANJOS CARVALHO 11/01/2019 a 01/07/2020 a CAMILA DOS REIS PENHA M. DUSSONI 01/04/2019 a 01/07/2020 a CARLA OLIVEIRA DE ANDRADE 04/01/2019 a 16/07/2020 a DILENA CLAUDIA T.M.\nLUCAS 01/06/2019 a 01/07/2020 a GILZIANE FARIA F.M.\nCORREA 12/01/2019 a 01/07/2020 a JANEMAR CHIEREG B.\nLEMOS 01/04/2019 a 01/07/2020 a JOÃO ORIDES MARQUES MARTINS 12/01/2019 a 01/07/2020 a Cachoeiro de Itapemirim (ES), terça-feira, 23 de junho de 2020 DOM nº 6093 Página 8 Secretaria Municipal de Administração - SEMAD LAIS DO ROSARIO DECOTHE 07/02/2019 a 01/07/2020 a LIVIA MARCHEZI BORGES 01/04/2019 a 01/07/2020 a OZANI GOMES DE MATOS 03/06/2018 a 01/07/2020 a PABLO LORDES DIAS 15/06/2018 a 01/07/2020 a PAULA TEIXEIRA GARRUTH 08/04/2019 a 01/07/2020 a PAULO ROBERTO R.\nNASCIMENTO 07/02/2019 a 01/07/2020 a SILVA CARLA T. DOS SANTOS MORAES 04/03/2019 a 01/07/2020 a\nArt. 2º - Publique-se para que produza todos os efeitos legais e administrativos.\nCachoeiro de Itapemirim-ES, 22 de junho de 2020.\nALEXON SOARES CIPRIANO Presidente PORTARIA Nº 171/2020.\nDISPÕE SOBRE CONCESSÃO DE FÉRIAS A SERVIDOR COMISSIONADO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM-ES, NO USO DE SUAS ATRIBUIÇÕES LEGAIS E REGIMENTAIS, RESOLVE:\nArt. 1º - Conceder trinta dias de férias regulamentares, a que têm direito, aos Servidores Comissionados, mencionados abaixo, nos termos do art. 70, da Lei 4009/94:\nServidor Período Aquisitivo Período de Usufruto Retorno ADRIANA PINTO FERNANDES DIAS 02/01/2019 a 01/01/2020 01/07/2020 a ALINE FAVERO FELIPE 02/04/2019 a 01/04/2020 16/07/2020 a AMANDA FACINE CECON 16/04/2019 a 15/04/2020 01/07/2020 a BERALDO RABI 01/02/2019 a 01/01/2020 01/07/2020 a CLEBERT SILVEIRA 19/11/2018 a 18/11/2019 01/07/2020 a DANUSA BLASCO BOMFIM SILVERIO 09/04/2019 a 08/04/2020 01/07/2020 a EDSON LOURENÇO 01/02/2019 a 31/01/2020 01/07/2020 a EMERSON DA SILVA COSTA 02/01/2019 a 01/01/2020 01/07/2020 a ERENILDO PEREIRA DA SILVA 02/01/2019 a 01/01/2020 01/07/2020 a GEILSON GONÇALVES MEIRELES 02/01/2019 a 01/01/2020 01/07/2020 a GEOVANE VICENTE 02/07/2019 a 01/07/2020 02/07/2020 a GERALDO ANTONIO FERNANDES 16/04/2019 a 15/04/2020 01/07/2020 a HELDER GONÇALVES PIRES 02/01/2019 a 01/01/2020 01/07/2020 a IZAIAS LAURINDO DE SOUZA 02/05/2019 a 01/05/2020 01/07/2020 a JOAQUIM DE OLIVEIRA SOARES 01/02/2019 a 31/01/2020 01/07/2020 a JULIANA ALVES DA SILVA PAULO 09/01/2019 a 08/01/2020 01/07/2020 a KARLA BELONE 20/03/2019 a 19/03/2020 01/07/2020 a KARLA DENISE HORA FIORIO 01/04/2019 a 01/04/2020 01/07/2020 a LENILCE ROCHA PONTINI 02/02/2019 a 01/02/2020 01/07/2020 a LUCINEIA PERTELE CARVALHO SILVA 02/04/2019 a 01/04/2020 01/07/2020 a MARCO JOAO ANDRADE MORAES 09/03/2019 a 08/03/2020 01/07/2020 a MARINELSON MARTINS 02/02/2019 a 01/02/2020 01/07/2020 a NATANAEL VIEIRA DA SILVA 15/05/2018 a 14/05/2020 01/07/2020 a OSEAS GRIPP SILVEIRA 03/04/2019 a 02/04/2020 01/07/2020 a PEDRO MATTEINI 02/02/2019 a 01/02/2020 01/07/2020 a REGINA MAMEDE GOMES 02/01/2019 a 01/01/2020 01/07/2020 a ROBERTA KELLEN GOMES 04/04/2019 a 03/04/2020 01/07/2020 a ROBERTINO BATISTA DA SILVA JUNIOR 12/03/2019 a 11/03/2020 01/07/2020 a RODRIGO DE BRUIM MATOS 01/02/2019 a 31/01/2020 01/07/2020 a RUDSON ESPOLADOR DE ALMEIDA 01/10/2018 a 30/09/2020 01/07/2020 a SAULO BATISTA CALASANS SANTOS 08/02/2019 a 07/02/2020 01/07/2020 a\nArt. 2º - Publique-se para que produza todos os efeitos legais e administrativos.\nCachoeiro de Itapemirim-ES, 22 de junho de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.826, de 19 de maio de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-07819",
+   "short": "Lei 7819/2020",
+   "title": "Lei nº 7.819, de 19 de março de 2020",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1107",
+   "first_law": "lei-2020-07819",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-19",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2020/1107/lei_7819-2020.pdf",
+     "sha256": "6641c93ed93a3c7a0713a09e4a8a9f5dc45f174310d80687d74a2a1bf15d6176",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7819 PRORROGA PRAZO PARA PAGAMENTO DO IMPOSTO PREDIAL E TERRITORIAL URBANO - IPTU DO EXERCÍCIO FISCAL DE 2020 COM BASE NO ART. 41 E 42 DO CTM, ART. 97 E 152 DO CTN COM INCIDÊNCIA SOBRE IMÓVEL EDIFICADO ATINGIDO PELA ENCHENTE E ALAGAMENTO DO RIO ITAPEMIRIM DOS DIAS 24 E 25/01/2020.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica prorrogado o prazo para pagamento do Imposto Territorial Urbano - ITU do exercício fiscal de 2020 com base no art. 41 e 42 do CTM, art. 97 e 152 do CTM, exclusivamente para os imóveis edificados situados em área atingida pela cheia e transbordo do Rio Itapemirim ocorrida nos dias 24 e 25/01/2020.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O IPTU relativo ao exercício fiscal de 2020, objeto do\nArt. 1º desta Lei, terá seu vencimento prorrogado e o número de parcelas ampliadas conforme cronograma abaixo:\nParcela Data vencimento Desconto (%) Cota única 1ª opção 15 de julho de 2020 15% Cota única 2ª opção 17 de agosto de 2020 10% Cota única 3ª opção 15 de setembro de 2020 05% 1ª parcela 15 de julho de 2020 Sem desconto 2ª parcela 17 de agosto de 2020 Sem desconto 3ª parcela 15 de setembro de 2020 Sem desconto 4ª parcela 15 de outubro de 2020 Sem desconto 5ª parcela 15 de novembro de 2020 Sem desconto 6ª parcela 15 de dezembro de 2020 Sem desconto\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para efeito de concessão dos benefícios de que trata esta lei, serão elaborados relatórios pela Secretaria de Defesa Civil com relação dos imóveis edificados afetados por enchentes e alagamentos.\n§ 1º. Consideram-se imóveis afetados por enchente ou alagamento, aqueles que sofreram danos físicos ou nas instalações elétricas ou hidráulicas, decorrentes da violenta invasão das águas.\n§ 2º. Serão considerados também, para os efeitos desta lei, os danos ocorridos com a destruição de móveis ou eletrodomésticos.\n§ 3º. A listagem das áreas a serem contempladas com o benefício objeto desta Lei será publicada posteriormente através de Decreto Municipal, após identificação pela Defesa Civil do município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O contribuinte que se enquadrar nas condições estabelecidas deverá protocolar requerimento específico para este fim até o dia 30/04/2020, para ter o benefício da prorrogação.\nParágrafo único. Estão dispensados do pagamento do preço público os protocolos previstos no caput deste Artigo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Deferido o requerimento, os Documentos de Arrecadação Municipal - DAMs de IPTU com os novos vencimentos estarão disponíveis no site da PMCI ou na Secretaria Municipal de Fazenda.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os contribuintes que já realizaram o pagamento parcial ou total do IPTU referente ao ano de 2020 não terão direito a prorrogação nos termos desta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entrará em vigor na data de sua publicação, mantendo-se as demais normas estabelecidas no Decreto nº 29.036, de 22 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.819, de 19 de março de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-07796",
+   "short": "Lei 7796/2020",
+   "title": "Lei nº 7.796, de 23 de janeiro de 2020",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1069",
+   "first_law": "lei-2020-07796",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-01-23",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1069/diario_5974-23-_lei_7796.pdf",
+     "sha256": "d847fa5bfd60633dc99fd66b03ed4a7fd9bbe5d174375e837d7b7176fea7bddf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7796 ALTERA E ACRESCENTA DISPOSITIVOS À LEI MUNICIPAL Nº 4.009, DE 20 DE DEZEMBRO DE 1994 E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O artigo 70 da Lei nº 4.009, de 20 de dezembro de 1994, passa a vigorar com alterações no caput e nos §§ 2°, 9° e 10, e acrescido dos §§ 11 e 12, conforme a seguir:\n\"Art. 70 O servidor somente fará jus ao gozo de 30 (trinta) dias de férias, após cada período de 12 (doze) meses de efetivo exercício, devendo sua concessão ocorrer nos 12 (doze) meses subsequentes ao término do período aquisitivo, respeitado o interesse público.\n(...)\n§ 2º. Elaborada a escala de férias de todos os servidores, dar-se-á sua publicação por ato baixado pela Secretaria Municipal de Administração, para o fiel cumprimento do que nela se contém, admitida sua alteração, devidamente justificada pelo interesse público.\n(...)\n§ 9º. Os membros de uma mesma família terão direito a gozar férias no mesmo período, se assim o desejarem e se disso não resultar prejuízo para o serviço na Administração Direta e Indireta municipal em que trabalharem, e caso exista discordância quanto à definição do período em que serão usufruídas, caberá à Administração fixar o seu período de gozo, fundamentando a decisão e dando ciência, por escrito, aos interessados.\n§ 10. Para o cumprimento do disposto no § 9º deste artigo, os servidores deverão comprovar a opção de concessão de férias do outro ente familiar empregado\n§ 11. Em casos excepcionais, a critério da Administração, poderão as férias serem concedidas em dois períodos de 15 (quinze) dias cada.\n§ 12. Em caso de parcelamento conforme disposto no parágrafo anterior, o servidor receberá o valor adicional previsto no inciso XVII do art. 7º da Constituição Federal de 1988, quando entrar em gozo relativo ao primeiro período.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O artigo 117 da Lei nº 4.009, de 20 de dezembro de 1994, passa vigorar com a seguinte redação:\n\"Art. 117. As reposições e indenizações ao erário, serão previamente comunicadas ao servidor público municipal ativo, aposentado ou ao pensionista, para pagamento, no prazo máximo de sessenta dias, podendo ser parceladas, a pedido do interessado.\n§ 1º. O valor de cada parcela não poderá ser inferior ao correspondente a dez por cento da remuneração, provento ou pensão.\n§ 2º. Quando o pagamento indevido houver ocorrido, exclusivamente, no mês anterior ao do processamento da folha, a reposição será feita imediatamente, através de desconto, em uma única parcela.\n§ 3º. Na hipótese de valores recebidos em decorrência de cumprimento a decisão liminar, a tutela antecipada ou a sentença que venha a ser revogada ou rescindida, serão eles atualizados até a data da reposição.\n§ 4º. A não quitação do débito no prazo previsto implicará sua inscrição em dívida ativa.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As alíneas a e b, do inciso I e o inciso II, do § 4º, do artigo 150 da Lei nº 4.009, de 20 de dezembro de 1994, passa a vigorar com a seguinte redação:\n\"Art. 150 (...) (...)\n§ 4º. (...)\nI - (...)\na) Compreende-se por integral o vencimento-padrão e as vantagens permanentes do servidor ou subsídio;\nb) As demais parcelas que compuserem a remuneração do servidor integrarão a gratificação de Natal, pela média aritmética simples do ano em curso e será quitada no mês de dezembro.\nII - Em duas parcelas anuais, aos celetistas, aos contratados temporariamente e comissionados, a primeira até 30 de novembro e a segunda até 20 de dezembro do corrente ano de pagamento, sendo que, sobre a primeira parcela incidirá apenas o imposto de renda, ficando os descontos previdenciários a serem efetuados na segunda parcela.\na) Os descontos por força de decisão judicial serão efetuados de acordo com a sentença proferida pelo Poder Judiciário.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica o Município autorizado a aplicar as alterações dispostas no artigo 4º desta Lei a partir do exercício financeiro de 2020.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 19 de dezembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.796, de 23 de janeiro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-07792",
+   "short": "Lei 7792/2020",
+   "title": "Lei nº 7.792, de 23 de janeiro de 2020",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1068",
+   "first_law": "lei-2020-07792",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-01-23",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1068/diario_5974-23-_lei_7792.pdf",
+     "sha256": "dd7dea0e3b88bf273d5e282443469b238e0ad2298e71889b9bd4aba371815f7a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7792 DISPÕE SOBRE A CRIAÇÃO DE INDENIZAÇÃO PARA AQUISIÇÃO DE UNIFORME DA GUARDA CIVIL MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e este sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada a indenização para aquisição de uniforme, a ser paga ao Guarda Civil Municipal em efetivo exercício do cargo, no âmbito da Prefeitura de Cachoeiro de Itapemirim.\nParágrafo único. Mediante a percepção da indenização prevista no caput deste artigo, fica o Guarda Civil Municipal obrigado a adquirir, as peças do uniforme dentro dos padrões do regulamento, conforme Tabela do Anexo I.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A indenização prevista no Art. 1º corresponde a 80 UFCI (Unidade Fiscal de Cachoeiro de Itapemirim) e será paga anualmente, em parcela única, na folha de pagamento do mês de março.\nParágrafo único. O aluno Guarda Civil Municipal, fará jus a indenização prevista no caput, a ser paga no segundo mês da formação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Indenização criada por esta Lei não tem natureza remuneratória, não se incorpora aos proventos de aposentadoria e não sofre incidência de contribuições previdenciárias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Considera-se uniforme, para efeito desta Lei, e suas respectivas quantidades, os contidos nas descrições na Tabela do Anexo I, indispensáveis ao exercício da atividade operacional do Guarda Civil Municipal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Guarda Civil Municipal deverá guardar as notas fiscais de compra do uniforme previsto nesta Lei pelo prazo de 05 (cinco) anos, a partir do recebimento da indenização, permitindo assim a constituição de prova acerca da regularidade da aquisição por ocasião de eventuais apurações administrativas e penais.\n§ 1º. Para efeito de comprovação de regularidade da aquisição do uniforme, em caso de processo administrativo ou qualquer instrumento apuratório, o Guarda Civil Municipal deverá realizar compras em empresas credenciadas junto a Secretaria de Segurança.\n§ 2º Fica o Guarda Civil Municipal, obrigado à apresentar as peças do uniforme juntamente com as notas fiscais, quando convocado pelo Superintendente da Guarda Civil Municipal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A Secretaria de Segurança efetuará o credenciamento das pessoas jurídicas interessadas na atividade de confecção, distribuição e comercialização de uniformes.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Guarda Civil Municipal ao fazer a aquisição individual de peças do uniforme, deverá cumprir as disposições contidas no regulamento de uniformes.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 19 de dezembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.792, de 23 de janeiro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-07814",
+   "short": "Lei 7814/2020",
+   "title": "Lei nº 7.814, de 7 de janeiro de 2020",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1085",
+   "first_law": "lei-2020-07814",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-01-09",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1085/diario5983-09-7814.pdf",
+     "sha256": "08268c6c301d173d905b2a81a3646ac32c24d45810345430913e1251e4244eb0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7814/2020 INSTITUI A SEMANA DO LIVRO, LEITURA E LITERATURA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM .\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no Município de Cachoeiro de Itapemirim, a \"SEMANA DO LIVRO, LEITURA E LITERATURA\", a ser comemorado na semana que comportar o dia 29 de Outubro (Dia Nacional do Livro) de cada ano.\nParágrafo único Fica de livre iniciativa das Instituições Públicas ou não, que se interessarem, a realização e acompanhamento da Semana Municipal do Livro, Leitura e Literatura.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A \"Semana Municipal do Livro, Leitura e Literatura\" tem como objetivo estimular, fomentar e reconhecer as melhores experiências que promovam a leitura no âmbito municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 07 de janeiro de 2020.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7815/2020 DISPÕE SOBRE LICENÇA DO SERVIDOR PÚBLICO CONTRATADO EM REGIME DE DESIGNAÇÃO TEMPORÁRIA E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Esta Lei dispõe sobre afastamento temporário para o servidor público contratado em regime de designação temporária.\nArt. 2º O servidor publico contratado em regime de designação temporária poderá ausentar-se do serviço, sem prejuízo em sua remuneração:\n§ 1º Por 01 (um) dia por ano, para acompanhar dependentes legais em consulta médica. Para obter a licença, o servidor deverá preencher requerimento padrão, anexando atestado médico que comprove ser indispensável a sua assistência pessoal. São dependentes legais os pais, cônjuge, companheiro em regime de união estável e filhos.\n§ 2º Por 01 (um) dia, na data de seu aniversário.\nArt. 3º Em qualquer das hipóteses previstas no artigo anterior caberá ao servidor público designado comprovar, perante a chefia imediata, o motivo da ausência.\nCachoeiro de Itapemirim, 07 de janeiro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.814, de 7 de janeiro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-07813",
+   "short": "Lei 7813/2020",
+   "title": "Lei nº 7.813, de 7 de janeiro de 2020",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1084",
+   "first_law": "lei-2020-07813",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-01-09",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1084/diario5983-09-_lei_7813.pdf",
+     "sha256": "635e7f24b7591d96d1e30e2cacaeaa7d7e67dd1cacca9812f42f95819df4efc4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7813/2020 DISPÕE SOBRE A INCLUSÃO NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM O DIA DO RIM E DÁ OUTRAS PROVIDÊNCIAS .\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluído no calendário oficial de eventos do Município de Cachoeiro de Itapemirim o dia do rim, a ser celebrado na segunda quinta-feira do mês de março, data idealizada pela Sociedade Internacional de Nefrologia (ISN) como o dia mundial do rim.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A celebração será realizada anualmente e terá como objetivo aumentar a conscientização sobre a crescente presença de doenças renais em todo o mundo e a necessidade de estratégias para a prevenção e o gerenciamento dessas doenças.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 07 de janeiro de 2020.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7814/2020 INSTITUI A SEMANA DO LIVRO, LEITURA E LITERATURA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM .\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica instituído no Município de Cachoeiro de Itapemirim, a \"SEMANA DO LIVRO, LEITURA E LITERATURA\", a ser comemorado na semana que comportar o dia 29 de Outubro (Dia Nacional do Livro) de cada ano.\nParágrafo único Fica de livre iniciativa das Instituições Públicas ou não, que se interessarem, a realização e acompanhamento da Semana Municipal do Livro, Leitura e Literatura.\nArt. 2º A \"Semana Municipal do Livro, Leitura e Literatura\" tem como objetivo estimular, fomentar e reconhecer as melhores experiências que promovam a leitura no âmbito municipal.\nArt. 3º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 07 de janeiro de 2020.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7815/2020 DISPÕE SOBRE LICENÇA DO SERVIDOR PÚBLICO CONTRATADO EM REGIME DE DESIGNAÇÃO TEMPORÁRIA E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Esta Lei dispõe sobre afastamento temporário para o servidor público contratado em regime de designação temporária.\nArt. 2º O servidor publico contratado em regime de designação temporária poderá ausentar-se do serviço, sem prejuízo em sua remuneração:\n§ 1º Por 01 (um) dia por ano, para acompanhar dependentes legais em consulta médica. Para obter a licença, o servidor deverá preencher requerimento padrão, anexando atestado médico que comprove ser indispensável a sua assistência pessoal. São dependentes legais os pais, cônjuge, companheiro em regime de união estável e filhos.\n§ 2º Por 01 (um) dia, na data de seu aniversário.\nArt. 3º Em qualquer das hipóteses previstas no artigo anterior caberá ao servidor público designado comprovar, perante a chefia imediata, o motivo da ausência.\nCachoeiro de Itapemirim, 07 de janeiro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.813, de 7 de janeiro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-07812",
+   "short": "Lei 7812/2020",
+   "title": "Lei nº 7.812, de 7 de janeiro de 2020",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1083",
+   "first_law": "lei-2020-07812",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-01-09",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1083/diario5983-09-_lei_7812.pdf",
+     "sha256": "55ecc3b4c52866257be3e0d17fd47c2ac0ab3ae5da5aa45721eaed46689c5661",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7812/2020 DENOMINA PRAÇA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES .\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada como Wolghano Miranda Barbosa a praça localizada na Rua Etelvina Vivacqua, Bairro Nova Brasília, em frente ao nº 201.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 07 de janeiro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.812, de 7 de janeiro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-07811",
+   "short": "Lei 7811/2020",
+   "title": "Lei nº 7.811, de 7 de janeiro de 2020",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1082",
+   "first_law": "lei-2020-07811",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-01-09",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1082/diario5983-09-_lei_7811.pdf",
+     "sha256": "61c8792b92f3847e96572e66c8c6845f8f508dc8c3b735528c1c305e19389bc9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7811/2020 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM - ES E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado como Beco: \"DORALINO SOUZA\", o beco público 02 (sequencial 5428), que se inicia na rua Juscelino Kubitschek e termina na rua Getúlio Vargas, no bairro Village da Luz, no município de Cachoeiro de Itapemirim, ES.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 07 de janeiro de 2020.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7812/2020 DENOMINA PRAÇA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES .\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica denominada como Wolghano Miranda Barbosa a praça localizada na Rua Etelvina Vivacqua, Bairro Nova Brasília, em frente ao nº 201.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 07 de janeiro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.811, de 7 de janeiro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-07810",
+   "short": "Lei 7810/2020",
+   "title": "Lei nº 7.810, de 7 de janeiro de 2020",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1081",
+   "first_law": "lei-2020-07810",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-01-09",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1081/diario5983-09-_lei_7810.pdf",
+     "sha256": "0b2818340f49e322afde75231e07a1b17c96f55327cc036014fd87971ebd21c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7810/2020.\nDENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM - ES E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado como Beco: \"EDITH SILVÉRIO LOPES\", o beco público (sequencial 7200), que se inicia na rua Florentino Resende e termina sem saída, no bairro Nossa Senhora da Penha, no município de Cachoeiro de Itapemirim, ES.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 07 de janeiro de 2020.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7811/2020 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM - ES E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º - Fica denominado como Beco: \"DORALINO SOUZA\", o beco público 02 (sequencial 5428), que se inicia na rua Juscelino Kubitschek e termina na rua Getúlio Vargas, no bairro Village da Luz, no município de Cachoeiro de Itapemirim, ES.\nArt. 2º - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 07 de janeiro de 2020.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7812/2020 DENOMINA PRAÇA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES .\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica denominada como Wolghano Miranda Barbosa a praça localizada na Rua Etelvina Vivacqua, Bairro Nova Brasília, em frente ao nº 201.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 07 de janeiro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.810, de 7 de janeiro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-07809",
+   "short": "Lei 7809/2020",
+   "title": "Lei nº 7.809, de 7 de janeiro de 2020",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1080",
+   "first_law": "lei-2020-07809",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-01-09",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1080/diario5983-09-_lei_7809.pdf",
+     "sha256": "6c6f30a3906e033730774b3d00967257d0658050e3a07d414d224fdc21fb1ac7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7809/2020 INSTITUI O DIA DA CONFRATERNIZAÇÃO ESPÍRITA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM A SER COMEMORADO NO DIA 17 DE MARÇO.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituído no Município de Cachoeiro de Itapemirim o DIA DA CONFRATERNIZAÇÃO ESPÍRITA, A SER COMEMORADO NO DIA 17 DE MARÇO, tendo em vista, ser esta data, o aniversário de JERONYMO RIBEIRO.\nParágrafo Único A confraternização espírita compreende as ações que convirjam para o respeito de todos os deveres dos homens, uns para com os outros, significando devotamento, abnegação, tolerância benevolência e indulgência, representando a caridade evangélica e a aplicação da máxima: \"Proceder para com os outros, como quereríamos que os outros procedessem para conosco. \"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim (ES) 07 de janeiro de 2020.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7810/2020.\nDENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM - ES E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º - Fica denominado como Beco: \"EDITH SILVÉRIO LOPES\", o beco público (sequencial 7200), que se inicia na rua Florentino Resende e termina sem saída, no bairro Nossa Senhora da Penha, no município de Cachoeiro de Itapemirim, ES.\nArt. 2º - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 07 de janeiro de 2020.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7811/2020 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM - ES E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º - Fica denominado como Beco: \"DORALINO SOUZA\", o beco público 02 (sequencial 5428), que se inicia na rua Juscelino Kubitschek e termina na rua Getúlio Vargas, no bairro Village da Luz, no município de Cachoeiro de Itapemirim, ES.\nArt. 2º - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 07 de janeiro de 2020.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7812/2020 DENOMINA PRAÇA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES .\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica denominada como Wolghano Miranda Barbosa a praça localizada na Rua Etelvina Vivacqua, Bairro Nova Brasília, em frente ao nº 201.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 07 de janeiro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.809, de 7 de janeiro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-07808",
+   "short": "Lei 7808/2020",
+   "title": "Lei nº 7.808, de 7 de janeiro de 2020",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1079",
+   "first_law": "lei-2020-07808",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-01-09",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1079/diario5983-09-_lei_7808.pdf",
+     "sha256": "8f43b1387cbbc018f4d8111dd3ba896c39ca5521d1da18bfe75eb54b898ea515",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7808/2020 DISPÕE SOBRE DENOMINAÇÃO DE VIA PÚBLICA.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado como \"Rua ALBERTO FERREIRA LEITÃO\", a Rua Projetada de Sequencial 5093, que inicia-se na Rua Cesar de Brito Portas Filho e termina na Rua Zenilda Machado Greggio, antiga Rua Projetada 01, no Bairro Waldir Furtado Amorim.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições contrárias.\nCachoeiro de Itapemirim/ES, 07 de janeiro de 2020.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7809/2020 INSTITUI O DIA DA CONFRATERNIZAÇÃO ESPÍRITA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM A SER COMEMORADO NO DIA 17 DE MARÇO.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1° Fica instituído no Município de Cachoeiro de Itapemirim o DIA DA CONFRATERNIZAÇÃO ESPÍRITA, A SER COMEMORADO NO DIA 17 DE MARÇO, tendo em vista, ser esta data, o aniversário de JERONYMO RIBEIRO.\nParágrafo Único A confraternização espírita compreende as ações que convirjam para o respeito de todos os deveres dos homens, uns para com os outros, significando devotamento, abnegação, tolerância benevolência e indulgência, representando a caridade evangélica e a aplicação da máxima: \"Proceder para com os outros, como quereríamos que os outros procedessem para conosco. \"\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim (ES) 07 de janeiro de 2020.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7810/2020.\nDENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM - ES E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º - Fica denominado como Beco: \"EDITH SILVÉRIO LOPES\", o beco público (sequencial 7200), que se inicia na rua Florentino Resende e termina sem saída, no bairro Nossa Senhora da Penha, no município de Cachoeiro de Itapemirim, ES.\nArt. 2º - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 07 de janeiro de 2020.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7811/2020 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM - ES E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º - Fica denominado como Beco: \"DORALINO SOUZA\", o beco público 02 (sequencial 5428), que se inicia na rua Juscelino Kubitschek e termina na rua Getúlio Vargas, no bairro Village da Luz, no município de Cachoeiro de Itapemirim, ES.\nArt. 2º - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 07 de janeiro de 2020.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7812/2020 DENOMINA PRAÇA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES .\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica denominada como Wolghano Miranda Barbosa a praça localizada na Rua Etelvina Vivacqua, Bairro Nova Brasília, em frente ao nº 201.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 07 de janeiro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.808, de 7 de janeiro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07803",
+   "short": "Lei 7803/2019",
+   "title": "Lei nº 7.803, de 30 de dezembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1074",
+   "first_law": "lei-2019-07803",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-12-30",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1074/diario5977-30aedicaoextraordinaria-_lei_7803.pdf",
+     "sha256": "5ecd348e0e8164e2908891cd84ff3c2d0a1aff523aab66cbb56ac3df942b2c5f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7803 ACRESCENTA DISPOSITIVO NA LEI Nº 5.394, DE 27 DE DEZEMBRO DE 2002 - CÓDIGO TRIBUTÁRIO MUNICIPAL, E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O artigo 85 da Lei nº 5.394, de 27 de dezembro de 2002 - CTM, passa a vigorar acrescido do § 11, com a seguinte redação:\n\"Art. 85. (...) (...)\n§ 11. Na prestação dos serviços a que se referem os subitens 4.22 e 4.23 da lista de serviços, constantes no § 5° do artigo 74, o imposto será calculado sobre os valores cobrados, inclusive aqueles decorrentes de coparticipação, de intercâmbio e de outros serviços, sendo excluídos os valores referentes a seguro-saúde e permitidas deduções de valores repassados em decorrência desses planos a hospitais, clínicas, laboratórios e a outros prestadores de serviços e profissionais autônomos que prestem serviços descritos nos subitens 4.01 a 4.21 da lista de serviços, bem como dedução de atos cooperados, quando se tratar de cooperativa de trabalho, e de despesas de intercâmbio, observando o disposto na norma regulamentar.\"\n......................................................................................................\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 30 de dezembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.803, de 30 de dezembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07798",
+   "short": "Lei 7798/2019",
+   "title": "Lei nº 7.798, de 19 de dezembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1071",
+   "first_law": "lei-2019-07798",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-12-23",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1071/diario_5974-23-_lei_no_7798.pdf",
+     "sha256": "b0f681307aa9d36d61a983df56d23de94d3cb3c4810f062b6307708d80ac9ff9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7798/2019 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM .\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado PRAÇA JACI LOUZADA, situado ao lado da Rodovia Fued Nemer, em frente ao Ginásio Poliesportivo Newton Elias Paiva, no distrito de Conduru, Cachoeiro de Itapemirim.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 19 de dezembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.798, de 19 de dezembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07795",
+   "short": "Lei 7795/2019",
+   "title": "Lei nº 7.795, de 19 de dezembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1065",
+   "first_law": "lei-2019-07795",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-12-20",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1065/diario5973-20-_lei_7795.pdf",
+     "sha256": "4892ff7b812c32a1f89e96466219b1088e5b5abd6ac27a0c728617de204fed90",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7795 DISPÕE SOBRE A REESTRUTURAÇÃO DO ÓRGÃO MUNICIPAL EXECUTIVO E RODOVIÁRIO DE TRÂNSITO E DA JUNTA ADMINISTRATIVA DE RECURSOS DE INFRAÇÃO - JARI DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim APROVA e o Prefeito Municipal de Cachoeiro de Itapemirim, Estado do Espírito santo, no uso de suas atribuições legais, SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam reestruturados o Órgão Municipal Executivo e Rodoviário de Trânsito e a Junta Administrativa de Recursos de Infração - JARI na estrutura administrativa da Prefeitura Municipal de Cachoeiro de Itapemirim, vinculado a Secretaria Municipal de Desenvolvimento Urbano - SEMDURB.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Compete ao Órgão Municipal Executivo e Rodoviário de Trânsito do Município de Cachoeiro de Itapemirim:\nI. cumprir e fazer cumprir a legislação e as normas de trânsito, no âmbito de suas atribuições;\nII. planejar, projetar, regulamentar e operar o trânsito de veículos, de pedestres e de animais, e promover o desenvolvimento da circulação e da segurança de ciclistas;\nIII. implantar, manter e operar o sistema de sinalização, os dispositivos e os equipamentos de controle viário;\nIV. coletar dados estatísticos e elaborar estudos sobre os acidentes de trânsito e suas causas;\nV. estabelecer, em conjunto com os órgãos de polícia ostensiva de trânsito, as diretrizes para o policiamento ostensivo de trânsito;\nVI. executar a fiscalização de trânsito, autuar e aplicar as medidas administrativas cabíveis, por infrações de circulação, estacionamento e parada previstas na legislação, no exercício regular do Poder de Polícia de Trânsito;\nVII. aplicar as penalidades de advertência por escrito e multa, por infrações de circulação, estacionamento e parada previstas na legislação, notificando os infratores e arrecadando as multas que aplicar;\nVIII. fiscalizar, autuar e aplicar as penalidades e medidas administrativas cabíveis relativas a infrações por excesso de peso, dimensões e lotação dos veículos, bem como notificar e arrecadar as multas que aplicar;\nIX. fiscalizar o cumprimento da norma contida no art. 95, aplicando as penalidades e arrecadando as multas nele previstas;\nX. implantar, manter e operar sistema de estacionamento rotativo pago nas vias;\nXI. arrecadar valores provenientes de estada e remoção de veículos e objetos e escolta de veículos de cargas superdimensionadas ou perigosas;\nXII. credenciar os serviços de escolta, fiscalizar e adotar medidas de segurança relativas aos serviços de remoção de veículos, escolta e transporte de carga indivisível;\nXIII. integrar-se a outros órgãos e entidades do Sistema Nacional de Trânsito para fins de arrecadação e compensação de multas impostas na área de sua competência, com vistas à unificação do licenciamento, à simplificação e à celeridade das transferências de veículos e de prontuários dos condutores de uma para outra unidade da Federação;\nXIV. implantar as medidas da Política Nacional de Trânsito e do Programa Nacional de Trânsito;\nXV. promover e participar de projetos e programas de educação e segurança de trânsito de acordo com as diretrizes estabelecidas pelo CONTRAN;\nXVI. planejar e implantar medidas para redução da circulação de veículos e reorientação do tráfego, com o objetivo de diminuir a emissão global de poluentes;\nXVII. registrar e licenciar, na forma da legislação, ciclomotores, veículos de tração e propulsão humana e de tração animal, fiscalizando, autuando, aplicando penalidades e arrecadando multas decorrentes de infrações;\nXVIII. conceder autorização para conduzir veículos de propulsão humana e de tração animal;\nXIX. articular-se com os demais órgãos do Sistema Nacional de Trânsito no Estado, sob a coordenação do respectivo CETRAN;\nXX. fiscalizar o nível de emissão de poluentes e ruído produzidos pelos veículos automotores ou pela sua carga, de acordo com o estabelecido no art. 66, além de dar apoio às ações específicas de órgão ambiental local, quando solicitado;\nXXI. vistoriar veículos que necessitem de autorização especial para transitar e estabelecer os requisitos técnicos a serem observados para a circulação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Órgão Municipal Executivo e Rodoviário de Trânsito do Município de Cachoeiro de Itapemirim, vinculado a Secretaria Municipal de Desenvolvimento Urbano - SEMDURB, organizado na Subsecretaria de Trânsito terá a seguinte estrutura:\nI. Gerência de Tráfego;\nII. Gerência de Fiscalização e Operação de Trânsito;\nIII. Gerência de Educação de Trânsito;\nIV. Gerência de Análise, Estatística e de Processamento de Autos de Infração;\nV. Junta Administrativa de Recurso de Infração - JARI.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ao Secretário Municipal de Desenvolvimento Urbano compete:\nI. a administração e gestão do Órgão Municipal Executivo e Rodoviário de Trânsito do Município de Cachoeiro de Itapemirim, implementando planos, programas e projetos;\nII. o planejamento, projeto, regulamentação, educação e operação do trânsito dos usuários das vias públicas nos limites do município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º À Gerência de Tráfego compete:\nI. executar projetos, bem como auxiliar a execução de estratégias e estudos relacionados ao sistema viários;\nII. executar melhorias no sistema de circulação viária do município;\nIII. prestar apoio aos estudos de viabilidade técnica para a implantação do projetos de trânsito;\nIV. integrar-se com os diferentes órgãos públicos para estudos sobre o impacto no sistema viário para aprovação de novos projetos;\nV. acompanhar a implantação dos projetos, bem como avaliar seus resultados;\nVI. controlar a implantação, manutenção e durabilidade da sinalização;\nVII. Exercer outras atividades que lhe sejam oportunas, pertinentes e adequadas à área de tráfego em toda a circunscrição municipal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º À Gerência de Fiscalização e Operação de Trânsito compete:\nI. gerenciar a operação do trânsito de veículos, de pedestres e de animais, promovendo o desenvolvimento da circulação e da segurança de ciclistas;\nII. gerenciar diretamente os agentes de trânsito no fiel cumprimento à legislação de trânsito, especificamente o art. 24 da Lei Federal 9.503/97 no que lhe cabe, quanto aos procedimentos a serem adotados pela fiscalização e operação de trânsito nas vias públicas em sua respectiva circunscrição;\nIII. gerenciar a execução da fiscalização de trânsito, na autuação e aplicação das medidas administrativas cabíveis, por infrações de circulação, estacionamento e parada, excesso de peso, dimensões e lotação de veículos previstas na legislação, no exercício regular do Poder de Polícia de Trânsito;\nIV. gerenciar a fiscalização e a operação do sistema de estacionamento rotativo pago nas vias;\nV. controlar as áreas de operação de campo, fiscalização e administração do pátio e veículos;\nVI. operar em segurança nas escolas;\nVII. operar em rotas alternativas;\nVIII. operar em travessia de pedestres e locais de emergência sem a devida sinalização;\nIX. operar a sinalização (verificação ou deficiências na sinalização);\nX. exercer outras atividades que lhe sejam oportunas, pertinentes e adequadas à área de gerenciamento de fiscalização e operação de trânsito em toda a circunscrição municipal.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º À Gerência de Educação de Trânsito compete:\nI. promover a Educação de Trânsito junto a Rede Municipal de Ensino, por meio de planejamento e ações coordenadas entre os órgãos e entidades do Sistema Nacional de Trânsito;\nII. promover campanhas educativas e o funcionamento de escolas públicas de trânsito nos moldes e padrões estabelecidos pelo CONTRAN;\nIII. exercer outras atividades que lhe sejam oportunas, pertinentes e adequadas à área de educação de trânsito em toda a circunscrição municipal.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º À Gerência de Análise, Estatística e de Processamento de Autos de Infração compete:\nI. administrar o controle de utilização dos talões de multa, processamentos dos autos de infração e cobranças das respectivas multas;\nII. administrar as multas aplicadas por equipamentos eletrônicos;\nIII. coletar dados estatísticos para elaboração de estudos sobre acidentes de trânsito e suas causas;\nIV. controlar os dados estatísticos da frota circulante do município;\nV. controlar os veículos registrados e licenciados no município;\nVI. elaborar estudos sobre eventos e obras que possam perturbar ou interromper a livre circulação dos usuários do sistema viário.\nVII. exercer outras atividades que lhe sejam oportunas, pertinentes e adequadas à área de análise, estatística e processamento de autos de infração em toda a circunscrição municipal.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Poder Executivo fica autorizado a repassar o correspondente a 5% (cinco por cento) da arrecadação das multas de trânsito para o fundo de âmbito nacional destinado à segurança e educação de trânsito, nos termos do § 1°, do art. 320, da Lei Federal nº 9.503, de 23 de setembro de 1997.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Fica criado no Município de Cachoeiro de Itapemirim uma ou mais Juntas Administrativas de Recursos de Infrações - JARI, responsável pelo julgamento de recursos interpostos contra a penalidade imposta pelo Órgão Municipal Executivo e Rodoviário de Trânsito do Município de Cachoeiro de Itapemirim criado nos termos desta lei, e na esfera de sua competência.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A(s) JARI(s) serão compostas por três membros titulares e respectivos suplentes, que possuam notório conhecimento em trânsito, Código de Trânsito Brasileiro, especialmente, em recursos a autos de infrações, sendo:\nI. 1 (um) integrante com conhecimento na área de trânsito com, no mínimo, nível médio de escolaridade;\nII. 1 (um) representante servidor do órgão ou entidade que impôs a penalidade;\nIII. 1 (um) representante de entidade representativa da sociedade ligada à área de trânsito.\n§ 1º. O presidente poderá ser qualquer um dos integrantes do colegiado, a critério da autoridade competente para designá-los;\n§ 2º. É facultada à suplência;\n§ 3º. É vedado ao integrante das JARI compor o Conselho Estadual de Trânsito - CETRAN ou o Conselho de Trânsito do Distrito Federal - CONTRANDIFE.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. A nomeação dos integrantes das JARI que funcionam junto aos órgãos e entidades executivos de trânsito e/ou rodoviários estaduais e municipais será feita pelo respectivo chefe do Poder Executivo, facultada a delegação.\nParágrafo único. O mandato será, no mínimo, de um ano e, no máximo, de dois anos. O Regimento Interno poderá prever a recondução dos integrantes da JARI por períodos sucessivos.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A JARI deverá informar ao Conselho Estadual de Trânsito (CETRAN) a sua composição e encaminhará o seu regimento interno, observada a Resolução CONTRAN 357/10, que estabelece as diretrizes para elaboração do regimento interno da JARI.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Fica o Poder Executivo autorizado a firmar convênios com a União, Estados, Municípios, órgãos e demais entidades públicas e privadas, objetivando a perfeita aplicação desta lei.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, em especial a Lei Municipal nº 4.664/1998.\nCachoeiro de Itapemirim, 19 de dezembro de 2019.\nVICTOR DA SILVA COELHO Prefeito Municipal PORTARIA Nº 1.655/2019 DISPÕE SOBRE A PUBLICAÇÃO DOS NOMES DOS ESCRITÓRIOS DE SERVIÇOS CONTÁBEIS E DOS PROFISSIONAIS AUTÔNOMOS DE CONTABILIDADE QUE FIRMARAM CONVÊNIO COM O MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM - ES, E DÁ OUTRAS PROVIDÊNCIAS.\nO SECRETÁRIO MUNICIPAL DA FAZENDA do Município de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais e considerando o disposto nos §§ 22-a e 22-b do artigo 18 na Lei complementar de nº 123, de 14 de dezembro de 2006 e disposto no inciso VI e §§ 2º e 5º do artigo 86 da Lei nº 5394/2002, que dispõem sobre o recolhimento do Imposto sobre Serviços - ISS na forma de valor fixo; resolve:\nArt. 1º Faz jus ao recolhimento do ISS Fixo mensal, o escritório de serviços contábeis e o profissional autônomo de contabilidade equiparado e relacionado abaixo, em virtude de celebração de convênio individual firmado com o Município na forma disposto no inciso VI e §§ 2º e 5º do artigo 86 da Lei nº 5394/2002.\nInscrição Municipal Escritório de Serviços Contábeis e Profissional autônomo conveniado CNPJ/CPF Nº Processo PMCI 53904-2 BARBARA ASEVEDO SERVIÇOS CONTABEIS 22.714.696/0001-50 44. 166/2019\nArt. 2º Na hipótese de inobservância das obrigações pactuadas no convênio firmado, os escritórios de serviços contábeis ou os profissionais autônomos de contabilidade equiparados, perderão o benefício do recolhimento do ISS na forma fixa.\nArt. 3º A Gerência de Fiscalização Tributária da Secretaria Municipal de Fazenda será responsável de verificar a regularidade e cumprimento das Cláusulas pactuadas nos convênios firmados.\nArt. 4º Esta Portaria entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 16 de dezembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.795, de 19 de dezembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07788",
+   "short": "Lei 7788/2019",
+   "title": "Lei nº 7.788, de 18 de dezembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1061",
+   "first_law": "lei-2019-07788",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-12-19",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1061/diario5973-20-_lei_7788.pdf",
+     "sha256": "489a1e1009574ef759dfe7f664fef71a43144795bd5de83697f4d159b6e552bf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7788 DISPÕE SOBRE AS DIRETRIZES PARA ELABORAÇÃO DA LEI ORÇAMENTÁRIA PARA O EXERCÍCIO FINANCEIRO DE 2020 E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## DISPOSIÇÕES PRELIMINARES\nArt. 1º O Orçamento do Município de Cachoeiro de Itapemirim, relativo ao exercício de 2020, será elaborado e executado segundo as diretrizes gerais estabelecidas nos termos da presente Lei, em cumprimento ao disposto nos artigos 165, § 2º, da Constituição Federal, 103, § 2º, da Lei Orgânica Municipal e 4º da Lei Complementar nº 101, de 04 de maio de 2000, compreendendo:\nI - as prioridades e metas da Administração Pública Municipal;\nII - a organização e estrutura dos orçamentos;\nIII - as diretrizes gerais para a elaboração da Lei Orçamentária Anual e suas alterações;\nIV - as diretrizes para a execução da Lei Orçamentária Anual;\nV - as disposições relativas às despesas com pessoal e encargos sociais;\nVI - as disposições sobre as alterações na Legislação Tributária do Município; e\nVII - as disposições finais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS PRIORIDADES E METAS DA ADMINISTRAÇÃO MUNICIPAL\nArt. 2º As prioridades e as metas para o exercício financeiro de 2020 são as estabelecidas no Anexo de Metas e Prioridades, de acordo com o planejamento da ação governamental instituído pelo Plano Plurianual 2018-2021.\nParágrafo único. As prioridades e metas especificadas no Anexo de Metas e Prioridades terão precedência na alocação de recursos no Orçamento 2020, não se constituindo, todavia, em limite à programação das despesas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA ORGANIZAÇÃO E ESTRUTURA DOS ORÇAMENTOS\nArt. 3º Os Orçamentos Fiscal e da Seguridade Social obedecerão à estrutura organizacional em vigor e discriminarão a despesa por Unidade Orçamentária, segundo a classificação funcional e a programática, especificando para cada projeto, atividade ou operação especial, suas respectivas dotações e indicarão a categoria econômica, os grupos de natureza de despesa, as modalidades de aplicação, os elementos de despesa e as fontes de recursos.\n§ 1º. A classificação funcional-programática seguirá o disposto na Portaria nº 42, de 14 de abril de 1999, e alterações, do Ministério de Orçamento e Gestão.\n§ 2º. Os programas, classificadores da ação governamental, integrantes da estrutura programática, são os definidos pelo Plano Plurianual 2018-2021.\n§ 3º. Na indicação do grupo de natureza da despesa a que se refere o caput deste artigo, será obedecida a seguinte classificação, de acordo com a Portaria Interministerial nº 163, de 04 de maio de 2001, da Secretaria do Tesouro Nacional e da Secretaria de Orçamento Federal, e suas alterações:\na) pessoal e encargos sociais (1);\nb) juros e encargos da dívida (2);\nc) outras despesas correntes (3);\nd) investimentos (4);\ne) inversões financeiras (5); e\nf) amortização da dívida (6).\n§ 4º. A Reserva de Contingência, prevista no Art. 20 desta Lei, será identificada pelo dígito 9, no que se refere ao grupo de natureza de despesa.\n§ 5º. A classificação por fontes de recursos seguirá o disposto na Resolução TC Nº 247, de 18 de setembro de 2012 do Tribunal de Contas do Estado do Espírito Santo e respectivas atualizações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para efeito desta Lei entende-se por:\nPODER EXECUTIVO MUNICIPAL VICTOR DA SILVA COELHO Prefeito Municipal JONAS NOGUEIRA DIAS JUNIOR Vice - Prefeito DIÁRIO OFICIAL DO MUNICÍPIO Prefeitura Municipal de Cachoeiro de Itapemirim Secretaria Municipal de Administração Rua Brahim Antônio Seder, 34 - 3° Andar - Centro Cachoeiro de Itapemirim - ES E-mail: pmci.diario.oficial@gmail.com Diário Oficial (28) 3522-4708 Cachoeiro de Itapemirim (ES), sexta-feira, 20 de dezembro de 2019 DOM nº 5973 Página 9\nI - Programa - o instrumento de organização da ação governamental visando à concretização dos objetivos pretendidos, sendo mensurado por indicadores estabelecidos no Plano Plurianual;\nII - Atividade - um instrumento de programação para alcançar o objetivo de um programa, envolvendo um conjunto de operações que se realizam de modo contínuo e permanente, das quais resulta um produto necessário à manutenção da ação de governo;\nIII - Projeto - um instrumento de programação para alcançar o objetivo de um programa, envolvendo um conjunto de operações, limitadas no tempo, das quais resulta um produto que concorre para a expansão ou aperfeiçoamento da ação de governo;\nIV - Operação Especial - as despesas que não contribuem para a manutenção das ações de governo, das quais não resulte um produto, e não geram contraprestação direta sob a forma de bens ou serviços; e\nV - Unidade Orçamentária - o menor nível da classificação institucional, agrupada em órgãos orçamentários, entendidos estes como os de maior nível da classificação institucional.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Cada programa identificará as ações necessárias para atingir os seus objetivos, sob a forma de atividades, projetos e operações especiais, especificando os respectivos valores e metas, bem como as unidades orçamentárias responsáveis pela realização da ação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As metas serão indicadas em nível de projetos e atividades.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Cada atividade, projeto e operação especial identificarão a função, subfunção, programa, a unidade e o órgão orçamentário aos quais se vinculam.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º As categorias de programação de que trata esta Lei serão identificadas no Projeto de Lei Orçamentária por programas, atividades, projetos ou operações especiais.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DAS DIRETRIZES GERAIS PARA A ELABORAÇÃO DA LEI ORÇAMENTÁRIA ANUAL E SUAS ALTERAÇÕES\nArt. 9º O Orçamento Anual do Município abrangerá os Poderes Executivo e Legislativo, seus Fundos Especiais e os Órgãos da Administração Direta e Indireta e será elaborado e executado visando garantir o equilíbrio entre receitas e despesas e a manutenção da capacidade própria de investimento.\n§ 1º. Os orçamentos dos Fundos Especiais serão vinculados às secretarias afins e executados conforme seus planos de aplicação, obedecendo à classificação por categorias econômicas instituída pela Lei Federal nº 4.320, de 17 de março de 1964;\n§ 2º. Os orçamentos de investimentos das Empresas Públicas Municipais compreenderão os programas de investimentos das empresas em que o Município detenha a maioria do capital social com direito a voto e serão incluídos na Lei Orçamentária Anual pelos seus totais.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Os Órgãos da Administração Indireta terão seus orçamentos para o exercício de 2020 incorporados à Proposta Orçamentária do Município caso, sob qualquer forma ou instrumento legal, recebam recursos do tesouro municipal ou administrem recursos e patrimônio do Município.\nParágrafo único. Os orçamentos das Autarquias Municipais serão incluídos na Lei Orçamentária Anual, sendo atendidos demais ditames da Resolução TC Nº 247, de 18 de setembro de 2012 do Tribunal de Contas do Estado do Espírito Santo e atualizações.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. No Projeto de Lei Orçamentária Anual, as receitas e as despesas serão orçadas a preços correntes, estimados para o exercício de 2020.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Na programação da despesa, serão observadas restrições no sentido de que:\nI - nenhuma despesa poderá ser fixada sem que estejam definidas as respectivas fontes de recursos.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A inclusão, na Lei Orçamentária Anual, de transferências de recursos para o custeio de despesas de outros entes da Federação somente poderá ocorrer em situações que envolvam claramente o atendimento de interesses locais, atendidos os dispositivos constantes do art. 62 da Lei Complementar nº 101, de 2000.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. A Proposta Orçamentária Anual poderá conter previsões para ingresso de recursos oriundos de operações de crédito contratadas, autorizadas ou que tenham sido objeto de solicitação de autorização para contratação em Projeto de Lei específico proposto ao Poder Legislativo até a data de encaminhamento do Projeto de Lei Orçamentária para aprovação, conforme termos da LC 101, de 2000, Art. 32, § 1º, I.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Somente serão incluídas na Lei Orçamentária Anual, dotações para o pagamento de juros, encargos e amortização das dívidas decorrentes das operações de crédito contratadas ou autorizadas até a data do encaminhamento do Projeto de Lei do Orçamento à Câmara Municipal.\nParágrafo único. Excetuam-se do disposto neste artigo o parcelamento do débito com o INSS, IPACI, FGTS, PASEP, PMAT, PRÓ TRANSPORTE, AVANÇAR CIDADES, PROEFICIÊNCIA e FINISA.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Na programação de investimentos, serão observados os seguintes princípios:\nI - novos projetos somente serão incluídos na Lei Orçamentária Anual após atendidos os em andamento, contempladas as despesas de conservação do patrimônio público e assegurada a contrapartida de operações de crédito e convênios;\nII - somente serão incluídos na Lei Orçamentária Anual investimentos para os quais ações que assegurem sua manutenção tenham sido previstas no Plano Plurianual 2018-2021.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Projeto de Lei Orçamentária poderá incluir despesas com Programas de Governo, constantes de propostas de alterações do Plano Plurianual 2018-2021, que tenham sido objeto de projetos de leis.\nParágrafo único. Os projetos de leis a que se refere o \"caput\" deste artigo são os remetidos à Câmara Municipal até a data de encaminhamento do Projeto de Lei Orçamentária Anual.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. A estimativa de receita de operações de crédito para o exercício de 2020 terá como limite máximo a disponibilidade resultante da combinação das Resoluções 40, de 20 de dezembro de 2001 e 43, de 21 de dezembro de 2001 do Senado Federal e respectivas alterações.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Além de observar as demais diretrizes estabelecidas nesta Lei, a alocação de recursos na Lei Orçamentária e em seus créditos adicionais será feita de forma a propiciar o controle dos custos das ações e a avaliação dos resultados dos programas de governo.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. As Reservas de Contingência da Administração Direta e do RPPS serão fixadas em valor de até 4,00% (quatro por cento) da receita corrente líquida consolidada e serão destinadas ao atendimento de passivos contingentes e outros riscos e eventos fiscais imprevistos.\nParágrafo único. Atendido os passivos contingentes e outros riscos fiscais, o saldo remanescente poderá ser utilizado como fonte de recursos para abertura de créditos adicionais, prioritariamente para despesas de pessoal, outras despesas correntes e de capital.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. As alterações do Quadro de Detalhamento da Despesa - QDD, nos níveis de modalidade de aplicação, elemento de despesa e fonte de recurso, observados os mesmos grupos de natureza da despesa, categoria econômica, projeto/atividade/operação especial e unidade orçamentária poderão ser realizadas para atender às necessidades de execução, mediante publicação de Portaria.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Não será admitido aumento do valor global do Projeto de Lei Orçamentária e de seus Créditos Adicionais, em observância ao inciso II, do artigo 106, da Lei Orgânica Municipal, combinado com o § 3º, do artigo 166, da Constituição Federal.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23.\nA Receita Corrente Líquida será destinada, prioritariamente, aos custeios administrativo e operacional, inclusive pessoal e encargos sociais, bem como ao pagamento de precatórios judiciais, amortização, juros e encargos da dívida pública, à contrapartida de convênios e operações de crédito e às vinculações aos Fundos Municipais, observados os limites impostos pela Lei Complementar nº 101, de 2000.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. As alterações decorrentes da abertura e reabertura de Créditos Adicionais, efetuados através de ato do Chefe do Poder Executivo, integrarão os Quadros de Detalhamento de Despesas, os quais serão modificados independentemente de nova publicação.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS DIRETRIZES PARA A EXECUÇÃO DA LEI ORÇAMENTÁRIA\nArt. 25. Ficam as seguintes despesas sujeitas à limitação de empenho e movimentação financeira, a serem efetivadas nas hipóteses previstas nos arts. 9º e 31, inciso II, § 1º, da Lei Complementar nº 101, de 2000, na respectiva ordem:\nI - elaboração de projetos, obras e instalações e aquisição de imóveis, que contribuírem para a expansão da ação governamental;\nII - compra de equipamentos e material permanente;\nIII - despesas classificadas como outras despesas correntes cujos recursos fixados no Orçamento de 2020 excedam os valores realizados no exercício antecedente; e\nIV - hora extra.\nParágrafo único. O procedimento estabelecido no caput deste artigo aplica-se aos Poderes Executivo e Legislativo de forma proporcional à participação de seus orçamentos, excluídas as duplicidades, no valor total da Lei Orçamentária de 2020, repercutindo, inclusive, no repasse financeiro a que se refere o art.168 da Constituição Federal.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Fica excluída da proibição prevista no inciso IV, do artigo 25, da Lei Complementar 101, de 2000, a contratação de hora extra para pessoal em exercício nas secretarias municipais de saúde e de educação, ou em outras secretarias quando se tratar de relevante interesse público.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "## CAPÍTULO V DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS COM PESSOAL E ENCARGOS SOCIAIS\nArt. 27. Os Poderes Executivo e Legislativo terão como limites na elaboração de suas propostas orçamentárias para pessoal e encargos sociais, considerando os eventuais acréscimos legais inclusive alterações de planos de carreira e admissões para preenchimento de cargos, a despesa da folha de pagamento realizada no mês de junho de 2019 projetada e ajustada para o exercício de 2020 observados os arts. 18, 19 e 20 da Lei Complementar nº 101, de 2000.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. A concessão de qualquer vantagem ou aumento de remuneração, a criação de cargos, empregos e funções ou alteração de estrutura de carreiras, bem como a admissão ou contratação de pessoal, a qualquer título, pelos Poderes Executivo e Legislativo, somente serão admitidos:\nI - se houver prévia dotação orçamentária suficiente para atender às projeções de despesas de pessoal e aos acréscimos dela decorrentes;\nII - se observado o limite estabelecido na Lei Complementar nº 101, de 2000; e\nIII - se observada a margem de expansão das despesas obrigatórias de caráter continuado.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DAS DISPOSIÇÕES SOBRE ALTERAÇÕES NA LEGISLAÇÃO TRIBUTÁRIA\nArt. 29. Na estimativa das receitas constante do Projeto de Lei Orçamentária Anual serão considerados os efeitos das propostas de alterações na Legislação Tributária.\n§ 1º. As alterações na Legislação Tributária Municipal dispondo, especialmente, sobre IPTU, ISS, ITBI, Taxas Pelo Exercício do Poder de Polícia e Pela Prestação de Serviços, deverão constituir objetos de projetos de lei a serem enviados à Câmara Municipal, visando promover a justiça fiscal e aumentar a capacidade de investimento do Município.\n§ 2º. Quaisquer projetos de lei que resultem em redução de encargos tributários para setores da atividade econômica ou regiões da cidade deverão obedecer aos seguintes requisitos:\nI - atendimento ao art. 14, da Lei Complementar nº 101, de 2000; e\nII - demonstrativo dos benefícios de natureza econômica ou social.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DAS DISPOSIÇÕES FINAIS\nArt. 30. São vedados quaisquer procedimentos pelos ordenadores de despesas que impliquem em execução de despesas sem comprovada e suficiente disponibilidade de dotação orçamentária e sem adequação às cotas financeiras de desembolso.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. Os recursos a serem transferidos às entidades públicas e privadas para atendimento ao que dispõe o artigo 26, da Lei Complementar nº 101, de 2000, serão destinados, prioritariamente, às áreas de educação, saúde, assistência social, cultura, esporte, preservação ambiental, programas de geração de emprego e renda, turismo, participação em constituição ou aumento de capital.\n§ 1º. As entidades beneficiadas terão que apresentar plano de metas de atendimento à população e destinação dos recursos.\n§ 2º. As entidades beneficiadas com recursos públicos municipais, a qualquer título, submeter-se-ão à fiscalização do Poder Público com a finalidade de verificar o cumprimento de metas e objetivos para os quais receberam os recursos.\n§ 3º. A transferência de recursos de que trata este artigo deverá observar o instituído pela Lei nº 13.019, de 31 de julho de 2014 no que couber.\n§ 4º. À participação em constituição ou aumento de capital a que se refere o caput deste artigo, não se aplica o disposto no parágrafo anterior.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Caso o Projeto de Lei Orçamentária de 2020 não seja sancionado até 31 de dezembro de 2019, a programação dele constante poderá ser executada em cada mês, até o limite de 1/12 (um doze avos) do total de cada dotação, na forma da proposta remetida à Câmara Municipal, enquanto a respectiva lei não for sancionada.\n§ 1º. Considerar-se-á antecipação de crédito à conta da Lei Orçamentária a utilização dos recursos autorizada neste artigo.\n§ 2º. Não se incluem no limite previsto no caput deste artigo, podendo ser movimentadas em sua totalidade, as dotações para atender despesas com:\nI - pessoal e encargos sociais;\nII - benefícios previdenciários a cargo do IPACI;\nIII - serviço da dívida;\nIV - pagamento de compromissos correntes nas áreas de saúde, educação e assistência social;\nV - categorias de programação cujos recursos sejam provenientes de operações de crédito ou de transferências da União e do Estado;\nVI - categorias de programação cujos recursos correspondam à contrapartida do Município em relação àqueles recursos previstos no inciso anterior; e\nVII - conclusão de obras iniciadas em exercícios anteriores a 2019 e cujo cronograma físico estabelecido em instrumento contratual não se estenda além do primeiro semestre de 2020.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. O Poder Executivo disponibilizará, no prazo de trinta dias após a publicação da Lei Orçamentária Anual, o Quadro de Detalhamento da Despesa - QDD, discriminando a despesa por elementos, conforme a Unidade Orçamentária e respectivas categorias de programação.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. Os Créditos Especiais e Extraordinários, autorizados nos últimos quatro meses do exercício financeiro de 2019, poderão ser reabertos, no limite de seus saldos, os quais serão incorporados ao orçamento do exercício financeiro de 2020, conforme o disposto no § 2º, do artigo 167, da Constituição Federal.\nParágrafo único. Na reabertura dos créditos a que se refere este artigo, a origem de recurso deverá ser identificada como saldos de exercícios anteriores, independentemente da origem de recurso à conta da qual os créditos foram abertos.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. Cabe à Secretaria Municipal da Fazenda a instrumentação e coordenação da elaboração orçamentária de que trata esta Lei.\nParágrafo único. A Secretaria Municipal da Fazenda deliberará sobre:\nI - calendário de atividades para elaboração dos orçamentos;\nII - elaboração e distribuição dos quadros que compõem as propostas setoriais do Orçamento Anual da Administração Direta, Autarquias, Fundos, Fundações e Empresas; e\nIII - instruções para o devido preenchimento das propostas setoriais dos orçamentos de que trata esta Lei.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36. O Poder Executivo, através da Secretaria Municipal da Fazenda, estabelecerá a programação financeira, por órgãos e o cronograma anual de desembolso mensal, por grupo de natureza da despesa, bem como as metas bimestrais de arrecadação até trinta dias após a publicação da Lei Orçamentária Anual.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. Entende-se, para efeito do § 3º, do artigo 16, da Lei Complementar nº 101, de 2000, como despesas irrelevantes, aquelas cujo valor não ultrapasse, para bens e serviços, os limites dos incisos I e II do artigo 24 da Lei nº 8.666, de 21 de junho de 1993.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38. Esta lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 19 de dezembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.788, de 18 de dezembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07785",
+   "short": "Lei 7785/2019",
+   "title": "Lei nº 7.785, de 18 de dezembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1058",
+   "first_law": "lei-2019-07785",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-12-18",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1058/diario5972-19-_lei_7785.pdf",
+     "sha256": "011862fc0c9f1c0b69053c6334a2eb7cf266785af058e5b0722174afed48b663",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7785 AUTORIZA O PODER EXECUTIVO A CONCEDER BOLSA DE FORMAÇÃO AOS PROFISSIONAIS DA SECRETARIA MUNICIPAL DE SAÚDE, VINCULADOS AO PROGRAMA DE QUALIFICAÇÃO DA ATENÇÃO PRIMÁRIA À SAÚDE.\nO Prefeito Municipal de Cachoeiro de Itapemirim, no uso de suas atribuições, faz saber que a Câmara Municipal APROVOU e SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a conceder bolsa de formação aos profissionais da Secretaria Municipal de Saúde, vinculados ao Programa de Qualificação da Atenção Primária à Saúde, de acordo com a Lei Complementar Estadual nº 099/2019.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas decorrentes da presente Lei correrão à conta dos recursos da Unidade Orçamentária 16.02 - Fundo Municipal de Saúde, Programa de Trabalho 1632 - Atenção Primária à Saúde, Projeto/Atividade 2.113 - Manutenção da Atenção Básica, devendo o Chefe do Poder Executivo submeter ao Legislativo Municipal a apreciação de suplementação de recurso, se necessário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A presente Lei será regulamentada no prazo de até 90 (noventa) dias, a partir da data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, em 18 de dezembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.785, de 18 de dezembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07784",
+   "short": "Lei 7784/2019",
+   "title": "Lei nº 7.784, de 18 de dezembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1057",
+   "first_law": "lei-2019-07784",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-12-18",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1057/diario5972-19-_lei_7784.pdf",
+     "sha256": "b8f546367abf62a38e075b9ae9af6f9eda750c89a67454872c34365fc6d238ce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7784 CRIA A FUNÇÃO DE GESTOR DE ATENÇÃO BÁSICA PARA ATUAÇÃO NAS UNIDADES DE SAUDE DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada a função gratificada de Gestor de Atenção Básica, provida por ato livre de nomeação e exoneração do Prefeito, a ser exercidas por servidores ou empregados públicos municipais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Entende-se por Gestor de Atenção Básica um profissional qualificado, com nível superior, com o papel de garantir o planejamento em saúde, de acordo com as necessidades do território e comunidade, a organização do processo de trabalho, coordenação e integração das ações.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Compete ao Gestor de Atenção Básica:\nI - Conhecer e divulgar, junto aos demais profissionais, as diretrizes e normas que incidem sobre a Atenção Básica em âmbito nacional, estadual, municipal e Distrito Federal, com ênfase na Política Nacional de Atenção Básica, de modo a orientar a organização do processo de trabalho na UBS;\nII - Participar e orientar o processo de territorialização, diagnóstico situacional, planejamento e programação das equipes, avaliando resultados e propondo estratégias para o alcance de metas de saúde, junto aos demais profissionais;\nIII - Acompanhar, orientar e monitorar os processos de trabalho das equipes que atuam na Atenção Básica sob sua gerência, contribuindo para implementação de políticas, estratégias e programas de saúde, bem como para a mediação de conflitos e resolução de problemas;\nIV - Mitigar a cultura na qual as equipes, incluindo profissionais envolvidos no cuidado e gestores assumem responsabilidades pela sua própria segurança de seus colegas, pacientes e familiares, encorajando a identificação, a notificação e a resolução dos problemas relacionados à segurança;\nV - Assegurar a adequada alimentação de dados nos sistemas de informação da Atenção Básica vigente, por parte dos profissionais, verificando sua consistência, estimulando a utilização para análise e planejamento das ações, e divulgando os resultados obtidos;\nVI - Estimular o vínculo entre os profissionais favorecendo o trabalho em equipe;\nVII - Potencializar a utilização de recursos físicos, tecnológicos e equipamentos existentes na UBS, apoiando os processos de cuidado a partir da orientação à equipe sobre a correta utilização desses recursos;\nVIII - Qualificar a gestão da infraestrutura e dos insumos (manutenção, logística dos materiais, ambiência da UBS), zelando pelo bom uso dos recursos e evitando o desabastecimento;\nIX - Representar o serviço sob sua gerência em todas as instâncias necessárias e articular com demais atores da gestão e do território com vistas à qualificação do trabalho e da atenção à saúde realizada na UBS;\nX - Conhecer a RAS, participar e fomentar a participação dos profissionais na organização dos fluxos de usuários, com base em protocolos, diretrizes clínicas e terapêuticas, apoiando a Cachoeiro de Itapemirim (ES), quinta-feira, 19 de dezembro de 2019 DOM nº 5972 Página 9 Secretaria Municipal de Administração - SEMAD referência e contrarreferência entre equipes que atuam na Atenção Básica e nos diferentes pontos de atenção, com garantia de encaminhamentos responsáveis;\nXI - Conhecer a rede de serviços e equipamentos sociais do território, e estimular a atuação intersetorial, com atenção diferenciada para as vulnerabilidades existentes no território;\nXII - Identificar as necessidades de formação/qualificação dos profissionais em conjunto com a equipe, visando melhorias no processo de trabalho, na qualidade e resolutividade da atenção, e promover a Educação Permanente, seja mobilizando saberes na própria UBS, ou com parceiros;\nXIII - Desenvolver gestão participativa e estimular a participação dos profissionais e usuários em instâncias de controle social;\nXIV - Tomar as providências cabíveis no menor prazo possível quanto a ocorrências que interfiram no funcionamento da unidade;\ne\nXV - Exercer outras atribuições que lhe sejam designadas pelo gestor municipal ou do Distrito Federal, de acordo com suas competências.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Gestor de Atenção Básica fará jus à gratificação, de caráter provisório, correspondente ao incentivo financeiro dado pelo Ministério da Saúde para este fim, equivalente ao concedido à função de Gerente de Atenção Básica de que trata o art. 85-B da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, ou outra que vier substituí-la.\nParágrafo único. O pagamento da gratificação mencionada no caput fica condicionado a manutenção do repasse pelo Ministério da Saúde e caso extinto esse incentivo financeiro, cessará o direito à gratificação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A jornada prevista para o servidor ou empregado público municipal que vier a exercer a função de Gestor de Atenção Básica será de 40 (quarenta) horas semanais.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Ficam criadas 14 (quatorze) vagas da função de Gestor de Atenção Básica que atuarão as Unidades Básicas de Saúde do Município de Cachoeiro de Itapemirim, conforme a seguir:\nI - Unidade Básica de Saúde da Família do Bairro Aeroporto;\nII - Unidade Básica de Saúde da Família do Bairro Jardim Itapemirim;\nIII - Unidade Básica de Saúde da Família do Bairro Zumbi;\nIV - Unidade Básica de Saúde da Família do Bairro Paraíso;\nV - Unidade Básica de Saúde da Família \"Roberto Valiate Amaral\";\nVI - Unidade Básica de Saúde da Família \"Edna Paschoal do Nascimento\";\nVII - Unidade Básica de Saúde da Família do Distrito de Pacotuba;\nVIII - Unidade Básica de Saúde da Família do Bairro BNH;\nIX - Unidade Básica de Saúde da Família do Bairro Otto Marins;\nX - Unidade Básica de Saúde da Família \"Dr. Luiz Carlos Santana\";\nXI - Unidade Básica de Saúde da Família do Bairro Aquidaban;\nXII - Unidade Básica de Saúde da Família \"Dr. Mozart Sant'Anna Junior\";\nXIII - Unidade Básica de Saúde da Família \"Marinho Salviano da Costa\";\nXIV - Unidade Básica de Saúde da Família do Bairro União.\nParágrafo único. Caso haja a necessidade de ampliação do quadro de gestores de Unidades Básica de Saúde da Família no Município de Cachoeiro de Itapemirim, fica o Poder Executivo Municipal autorizado a criar as vagas de Gestor de Atenção Básica visando atender ao dimensionamento da Atenção Primária da Secretaria Municipal de Saúde, nos termos desta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes da presente Lei correrão à conta dos recursos da Unidade Orçamentária 16.02 - Fundo Municipal de Saúde até o limite do excesso de arrecadação e/ou superávit financeiro na fonte 1212.0000.1002 - Atenção Básica Saúde da Família.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 18 de dezembro de 2019.\nVICTOR DA SILVA COELHO Prefeito Municipal LEI Nº 7785 AUTORIZA O PODER EXECUTIVO A CONCEDER BOLSA DE FORMAÇÃO AOS PROFISSIONAIS DA SECRETARIA MUNICIPAL DE SAÚDE, VINCULADOS AO PROGRAMA DE QUALIFICAÇÃO DA ATENÇÃO PRIMÁRIA À SAÚDE.\nO Prefeito Municipal de Cachoeiro de Itapemirim, no uso de suas atribuições, faz saber que a Câmara Municipal APROVOU e SANCIONA a seguinte Lei:\nArt. 1º Fica o Poder Executivo autorizado a conceder bolsa de formação aos profissionais da Secretaria Municipal de Saúde, vinculados ao Programa de Qualificação da Atenção Primária à Saúde, de acordo com a Lei Complementar Estadual nº 099/2019.\nArt. 2º As despesas decorrentes da presente Lei correrão à conta dos recursos da Unidade Orçamentária 16.02 - Fundo Municipal de Saúde, Programa de Trabalho 1632 - Atenção Primária à Saúde, Projeto/Atividade 2.113 - Manutenção da Atenção Básica, devendo o Chefe do Poder Executivo submeter ao Legislativo Municipal a apreciação de suplementação de recurso, se necessário.\nArt. 3º A presente Lei será regulamentada no prazo de até 90 (noventa) dias, a partir da data de sua publicação.\nArt. 4° Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, em 18 de dezembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.784, de 18 de dezembro de 2019; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07782",
+   "short": "Lei 7782/2019",
+   "title": "Lei nº 7.782, de 18 de dezembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1055",
+   "first_law": "lei-2019-07782",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-12-18",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1055/diario5972-19-_lei_7782.pdf",
+     "sha256": "8ee616557bfc060e322f7d32f4017f7304a7a8fe5e2c63481c4a58581304ac6e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7782 AUTORIZA O PODER EXECUTIVO MUNICIPAL A DOAR IMÓVEIS DE SUA PROPRIEDADE AO GOVERNO DO ESTADO DO ESPÍRITO SANTO.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal, no uso de suas atribuições legais, SANCIONA e PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a doar ao GOVERNO DO ESTADO DO ESPÍRITO SANTO, para fins de ampliação das instalações físicas da Escola Estadual de Ensino Médio e Fundamental \"Maria Angélica Marangoni Santana\", 06 (seis) imóveis abaixo descritos, localizados no Bairro Alto Eucalípto, nesta cidade, nos termos desta Lei.\nLOTE 1: um lote de terreno urbano sob o n° 01 (um), da quadra \"G\", Gleba \"A\", com área de 223,00 m² (duzentos e vinte e três metros quadrados), medindo 19,00 m (dezenove metros) de frente;\n7,50 m (sete metro e cinquenta centímentros) de fundos; 14,00 m (quatorze metros) do lado direito e 20,00 (vinte metros) do lado esquerdo, situado na Rua 22, confrontando pela frente com a referida rua, fundos com o lote n° 02, lado direito com uma rua Projetada e lado esquerdo com o lote n° 03, Registrado no CRI desta Comarca sob o n° 29.940 de ordem, Livro n° 2, ficha 01.\nLOTE 2: um lote de terreno sob o n° 04 (quatro), da Quadra \"G\", Gleba \"A\", com área de 230,00 m² (duzentos e trinta metros quadrados), medindo 11,50 m (onze metros e cinquenta centímetros) de frente, confrontando-se com a Rua Projetada 23; por 11,50 m (onze metros e cinqunta centímetros) de fundos, confrontando-se com os lotes 03 e 05; lado direito com 20,00 m (vinte metros), confrontando-se com o lote 06, e lado esquerdo com 20,00 m (vinte metros), confrontando-se com o lote 02.\nRegistrado no CRI desta Comarca sob o n° 2965 de ordem, Livro n° 2-O, fls. 165.\nLOTE 3: um lote de terreno sob o n° 05 (cinco), da Quadra \"G\", Gleba \"A\", com área de 240,00 m² (duzentos e quarenta metros quadrados), medindo 12,00 m (doze metros) de frente e de fundos, por 20,00 m (vinte metros) em cada uma das laterais, situado na Rua n° 22, confrontando pela frente com a referida Rua n° 22, fundos com os lotes 04 e 06, lado direito com o lote n° 03 e lado esquerdo com o lote n° 07, Registrado no CRI desta Comarca sob o n° 30138 de ordem, Livro n° 2, ficha 01.\nLOTE 4: um lote de terreno sob o n° 06 (seis), da Quadra \"G\", Gleba \"A\", com área de 240,00 m² (duzentos e quarenta metros quadrados), medindo 12,00 m (doze metros) de frente, confrontando-se com a Rua Projetada 23; por 12,00 m (doze metros) de fundos, confrontando-se com os lotes 05 e 07; lado direito com 20,00 m (vinte metros), confrontando-se com o lote 08, e lado esquerdo com 20,00 m (vinte metros), confrontando-se com o lote 04. Registrado no CRI desta Comarca sob o n° 2966 de ordem, Livro n° 2-O, fls. 167.\nLOTE 5: um lote de terreno sob o n° 07 (sete), da Quadra \"G\", Gleba \"A\", com área de 340,00 m² (trezentos e quarenta metros quadrados), medindo 15,50 m (quinze metros e cinquenta centímetros) de frente; 18,50 m (dezoito metros e cinquenta centímetros) de fundos, por 20,00 m (vinte metros) em cada uma das linhas laterais, situado na Rua n° 22, confrontando pela frente com a referida Rua n° 22, fundos com os lotes 06 e 08, lado direito com o lote n° 05 e lado esquerdo com o Abel Santana, Registrado no CRI desta Comarca sob o n° 30139 de ordem, Livro n° 2, ficha 01.\nLOTE 6: um lote de terreno sob o n° 08 (oito), da Quadra \"G\", Gleba \"A\", com área de 305,00 m² (trezentos e cinco metros quadrados), medindo 16,50 m (dezesseis metros e cinquenta centímetros) de frente; 14,00 m (quatorze metros) de fundos, por 20,00 m (vinte metros) em cada uma das linhas laterais, situado na Rua n° 23, confrontando pela frente com a referida Rua n° 23, fundos com o lote 07, lado direito com o Abel Santana e lado esquerdo com o lote n° 06, Registrado no CRI desta Comarca sob o n° 29.941 de ordem, Livro n° 2, ficha 01.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O GOVERNO DO ESTADO DO ESPÍRITO SANTO, por intermédio da Secretaria de Estado da Educação - SEDU tem o prazo máximo de 04 (quatro) anos, a partir da publicação desta Lei, para, nos imóveis doados, erigir as edificações de ampliação das instalações da Escola Estadual de trata o artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os imóveis doados reverterão ao doador se, em qualquer tempo, forem modificadas suas finalidades ou descumprido o artigo anterior, não ficando o doador obrigado ao pagamento de benfeitorias porventura existentes.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 18 de dezembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.782, de 18 de dezembro de 2019; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07781",
+   "short": "Lei 7781/2019",
+   "title": "Lei nº 7.781, de 3 de dezembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1054",
+   "first_law": "lei-2019-07781",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-12-18",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1054/lei_7781.pdf",
+     "sha256": "86bbf23461be10f3a1fc71b12a04fc951bb611ba21937fc13170370266a08351",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7781/2019 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado RUA \"ERMÍNIO CHRISPINIANO\", hoje reconhecida como Rua Projetada 15 (Seq. 2238), onde inicia-se na Rua Claudina Ribeiro de Almeida, termina na Rua Domingos Ervati Sequine e paralela as Ruas Projetada 14 e Albertina Pereira de Souza, no Bairro Boa Vista em Cachoeiro de Itapemirim - ES.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, ES 16 de dezembro de 2019\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.781, de 3 de dezembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07780",
+   "short": "Lei 7780/2019",
+   "title": "Lei nº 7.780, de 19 de novembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1053",
+   "first_law": "lei-2019-07780",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-12-18",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1053/lei_7780.pdf",
+     "sha256": "d11f648ecb3993f0fc93c90187a6e4abff3601fdb4e060ccf9a3ecdadcfcd19a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 7780/2019 DENOMINA LOGRADOURO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. - Fica denominada Escadaria Pública \"ELEIR FERREIRA DE MATOS\" a Escadaria Dois, que inicia-se na Rua Manoel Domingues Monteiro e termina na AVN José Felix Cheim (Linha Vermelha), conforme croqui em anexo, no Bairro Nova Brasília no Município de Cachoeiro de Itapemirim, Estado do Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. - Esta lei entrará em vigor na data de sua publicação, revogados as disposições em contrário.\nCachoeiro de Itapemirim, 16 de dezembro de 2019.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7781/2019 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica denominado RUA \"ERMÍNIO CHRISPINIANO\", hoje reconhecida como Rua Projetada 15 (Seq. 2238), onde inicia-se na Rua Claudina Ribeiro de Almeida, termina na Rua Domingos Ervati Sequine e paralela as Ruas Projetada 14 e Albertina Pereira de Souza, no Bairro Boa Vista em Cachoeiro de Itapemirim - ES.\nArt. 2º Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, ES 16 de dezembro de 2019\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.780, de 19 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

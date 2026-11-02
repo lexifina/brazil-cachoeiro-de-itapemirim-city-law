@@ -1,0 +1,1451 @@
+{
+ "country": {
+  "code": "BR-ES-CACHOEIRO-DE-ITAPEMIRIM",
+  "name": "Cachoeiro de Itapemirim",
+  "slug": "brazil-cachoeiro-de-itapemirim-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cachoeiro de Itapemirim (SAPL)",
+   "email": "sapl@cachoeirodeitapemirim.es.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cachoeiro de Itapemirim, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cachoeirodeitapemirim.es.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cachoeiro de Itapemirim, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Cachoeiro de Itapemirim, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cachoeirodeitapemirim.es.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "20 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2019-07766": {
+   "label": "Lei nº 7.766, de 19 de novembro de 2019",
+   "title": "DISPÕE SOBRE A CONCESSÃO DE GRATIFICAÇÃO POR ESCALA EXTRA DE TRABALHO PARA O CARGO DA GUARDA CIVIL MUNICIPAL.",
+   "kind": "law",
+   "enacted": "2019-11-19",
+   "published": "2019-11-27",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1007",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07765": {
+   "label": "Lei nº 7.765, de 19 de novembro de 2019",
+   "title": "CONCEDE ABONO PECUNIÁRIO, NO MÊS DE DEZEMBRO DE 2019, AO SERVIDORES PÚBLICOS DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM-ES.",
+   "kind": "law",
+   "enacted": "2019-11-19",
+   "published": "2019-11-21",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1002",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07779": {
+   "label": "Lei nº 7.779, de 12 de novembro de 2019",
+   "title": "DISPÕE SOBRE DENOMINAÇÃO DE BECO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS.(BECO ATAÍDES VICENTE DE SOUSA).",
+   "kind": "law",
+   "enacted": "2019-11-12",
+   "published": "2019-12-18",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1052",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07764": {
+   "label": "Lei nº 7.764, de 12 de novembro de 2019",
+   "title": "DISPÕE SOBRE A CONTRATAÇÃO POR TEMPO DETERMINADO PARA ATENDER A NECESSIDADE TEMPORÁRIA DE EXCEPCIONAL INTERESSE PÚBLICO, NOS TERMOS DO INCISO IX, DO ART. 37, DA CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DE 1988, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-11-12",
+   "published": "2019-11-19",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1019",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07758": {
+   "label": "Lei nº 7.758, de 5 de novembro de 2019",
+   "title": "REVOGA O INCISO II DO ARTIGO 1º DA LEI Nº 7534/2017, ALTERADO PELA LEI Nº 7574/2018, DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2019-11-05",
+   "published": "2019-11-11",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/992",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07732": {
+   "label": "Lei nº 7.732, de 18 de outubro de 2019",
+   "title": "DISPÕE SOBRE A FIXAÇÃO DO SUBSÍDIO DOS SECRETÁRIOS MUNICIPAIS PARA O MANDATO 2021/2024.",
+   "kind": "law",
+   "enacted": "2019-10-18",
+   "published": "2019-10-18",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/933",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07745": {
+   "label": "Lei nº 7.745, de 17 de outubro de 2019",
+   "title": "ALTERA O PARÁGRAFO 2º DO ARTIGO 2º E O ARTIGO 5º DA LEI 7534/2017, DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2019-10-17",
+   "published": "2019-10-18",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/957",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07747": {
+   "label": "Lei nº 7.747, de 15 de outubro de 2019",
+   "title": "AUTORIZA A TRANSFERÊNCIA DE RECURSOS FINANCEIROS DA AGERSA PARA A PREFEITURA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-10-15",
+   "published": "2019-10-21",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/958",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07746": {
+   "label": "Lei nº 7.746, de 15 de outubro de 2019",
+   "title": "INSTITUI O APADRINHAMENTO AFETIVO NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2019-10-15",
+   "published": "2019-10-21",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/959",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07738": {
+   "label": "Lei nº 7.738, de 3 de outubro de 2019",
+   "title": "DENOMINA LOGRADOURO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS. (RUA BECO HERMOGENES MARDEGAN).",
+   "kind": "law",
+   "enacted": "2019-10-03",
+   "published": "2019-10-07",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/946",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07737": {
+   "label": "Lei nº 7.737, de 3 de outubro de 2019",
+   "title": "DENOMINA \"ESPAÇO DE ARTE E CULTURA TONI MORENO\", O ESPAÇO INTERNO DA ESTAÇÃO RODOVIÁRIA \"FRANCISCO DE PAULA MATTOS\" NO DISTRITO DE CONDURU, NESTE MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-10-03",
+   "published": "2019-10-07",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/945",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07736": {
+   "label": "Lei nº 7.736, de 3 de outubro de 2019",
+   "title": "INSTITUI NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM - ES, O \"DIA MUNICIPAL DE DEFESA DAS PRERROGATIVAS DA ADVOCACIA\", E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-10-03",
+   "published": "2019-10-07",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/944",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07741": {
+   "label": "Lei nº 7.741, de 1 de outubro de 2019",
+   "title": "AUTORIZA A TRANSFERÊNCIA DE RECURSO FINANCEIRO DA AGERSA PARA A PREFEITURA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-10-01",
+   "published": "2019-10-04",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/937",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07740": {
+   "label": "Lei nº 7.740, de 1 de outubro de 2019",
+   "title": "AUTORIZA O PODER EXECUTIVO MUNICIPAL A FIRMAR CONTRATO DE CONCESSÃO DE USO DE ÁREA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2019-10-01",
+   "published": "2019-10-04",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/936",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07729": {
+   "label": "Lei nº 7.729, de 24 de setembro de 2019",
+   "title": "MODIFICA A LEI Nº 7078, DE 01 DE OUTUBRO DE 2014 E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-09-24",
+   "published": "2019-10-01",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/923",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07728": {
+   "label": "Lei nº 7.728, de 24 de setembro de 2019",
+   "title": "INSTITUI E REGULAMENTA O REGISTRO DO PATRIMÔNIO VIVO DE CACHOEIRO DE CACHOEIRO DE ITAPEMIRIM (RPV-CI) E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-09-24",
+   "published": "2019-10-01",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/922",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07757": {
+   "label": "Lei nº 7.757, de 10 de setembro de 2019",
+   "title": "ESTABELECE CONCESSÕES ESPECIAIS AOS SERVIDORES E EMPREGADOS PÚBLICOS MUNICIPAIS E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-09-10",
+   "published": "2019-11-11",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/991",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07739": {
+   "label": "Lei nº 7.739, de 10 de setembro de 2019",
+   "title": "DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, E DÁ OUTRAS PROVIDÊNCIAS. (BECO PÚBLICO ROBSON SANTOS GRACELI)",
+   "kind": "law",
+   "enacted": "2019-09-10",
+   "published": "2019-10-07",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/947",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07724": {
+   "label": "Lei nº 7.724, de 10 de setembro de 2019",
+   "title": "INSTITUI O PROGRAMA MUNICIPAL DE PARCERIAS PÚBLICO-PRIVADAS E CONCESSÕES DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-09-10",
+   "published": "2019-09-16",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/905",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07730": {
+   "label": "Lei nº 7.730, de 20 de agosto de 2019",
+   "title": "DISPÕE SOBRE A DENOMINAÇÃO DA FEIRA DA BONDADE DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-08-20",
+   "published": "2019-10-02",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/931",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2019-07766",
+   "short": "Lei 7766/2019",
+   "title": "Lei nº 7.766, de 19 de novembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1007",
+   "first_law": "lei-2019-07766",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-27",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1007/lei_7766_executivo.pdf",
+     "sha256": "6e1aa6bbfb35c7260755405f8a77db00960ef6f8cc55354c9019f2d222367509",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7766 DISPÕE SOBRE A CONCESSÃO DE GRATIFICAÇÃO POR ESCALA EXTRA DE TRABALHO PARA O CARGO DE GUARDA CIVIL MUNICIPAL.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei n° 7.465, de 9 de março de 2017, modificada pela Lei nº 7.507, de 23 de novembro de 2017, passa a vigorar com as seguintes alterações:\n\"Art. 1º Fica instituída a gratificação por escala extra de trabalho para os servidores ocupantes do cargo de Guarda Civil Municipal.\n(...)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Considera-se escala extra de trabalho, para efeito desta Lei, a atuação temporária do Guarda Civil Municipal em eventos previsíveis ou imprevisíveis, que exijam reforço às escalas ordinárias de serviços, tais como desordem pública e social, sinistros, eventos artísticos, culturais, desportivos, festivos e outros, bem como, de apoio as ações de fiscalização municipal e operacionais as demais atividades da Administração Municipal.\n(...)\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A gratificação por escala extra de trabalho será paga ao Guarda Civil Municipal que, por adesão, faça opção efetiva em concorrer às escalas extras, desde que preencha os seguintes requisitos:\n(...)\nII - tenha cumprido jornada semanal mínima equivalente à carga horária semanal do cargo de carreira ocupado, definida em lei;\n(...)\n§ 2º. As escalas extras de trabalho terão duração de 6 (seis) horas, podendo, a critério da administração e da necessidade do serviço, realizar até 2 (duas) escalas semanais, limitadas a 4 (quatro) escalas mensais.\n(...)\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A gratificação por escala extra de trabalho será de R$ 250,00 (duzentos e cinquenta reais), por escala cumprida.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º (...)\nParágrafo único. O Guarda Civil Municipal convocado na forma deste artigo, somente perceberá a gratificação por escala extra de trabalho após ter cumprido sua carga horária semanal de trabalho.\n(...)\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º As gratificações por escala extra de trabalho não se incorporam aos vencimentos de aposentadoria e não são extensivas aos Guardas Civis Municipais aposentados.\nParágrafo único. O desconto previdenciário sobre o valor da gratificação por escala extra de trabalho de que trata a presente lei será de caráter opcional, nos termos do § 1° do artigo 34 da Lei n° 6910/13.\n(...)\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O Guarda Civil Municipal designado para cumprir a escala extra de trabalho que não comparecer ao serviço, poderá incorrer na prática de infração disciplinar conforme disposições contidas no Estatuto do Servidor ou em seu Regimento Disciplinar.\"\nArt. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, ES, 26 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.766, de 19 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07765",
+   "short": "Lei 7765/2019",
+   "title": "Lei nº 7.765, de 19 de novembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1002",
+   "first_law": "lei-2019-07765",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-21",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1002/lei_7765.pdf",
+     "sha256": "34cfdc2c3c99fa3b41fd4f35a0fc81f026cd419a672fbab781dd453ff4aa7df7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7765/2019 CONCEDE ABONO PECUNIÁRIO, NO MÊS DE DEZEMBRO DE 2019, AOS SERVIDORES PÚBLICOS DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM-ES O Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saberque a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Concede-se abono pecuniário no valor de R$ 2.000,00 (dois mil reais) a todos os servidores públicos, efetivos e comissionados, da Câmara Municipal de Cachoeiro de Itapemirim, a ser pago em parcela única no mês de dezembro de 2019.\nParágrafo único. Não incidem descontos ou vantagens pessoais sobre o referido valor, exceto se a legislação em vigor assim o determinar.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As despesas decorrentes da execução desta Lei, correrão à conta de dotações orçamentárias próprias consignadas à Câmara Municipal de Cachoeiro de Itapemirim-ES.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim/ES, 21 de novembro de 2019\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.765, de 19 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07779",
+   "short": "Lei 7779/2019",
+   "title": "Lei nº 7.779, de 12 de novembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1052",
+   "first_law": "lei-2019-07779",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-12-18",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1052/lei_7779.pdf",
+     "sha256": "81dce37915efb3fbd4c7df41cc9abd9cf6b4dd91459085512ddc20d1ed787e1f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7779/2019 DISPÕE SOBRE DENOMINAÇÃO DE TRAVESSA PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Travessa \"Ataides Vicente de Sousa\", a travessa pública, que inicia-se na Rua Etelvina dos Santos Monteiro, e termina na Rua Eloy Martins Pereira, no bairro Monte Belo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições contrárias.\nCachoeiro de Itapemirim - ES, 16 de dezembro de 2019.\nALEXON SOARES CIPRIANO Presidente LEI Nº. 7780/2019 DENOMINA LOGRADOURO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º. - Fica denominada Escadaria Pública \"ELEIR FERREIRA DE MATOS\" a Escadaria Dois, que inicia-se na Rua Manoel Domingues Monteiro e termina na AVN José Felix Cheim (Linha Vermelha), conforme croqui em anexo, no Bairro Nova Brasília no Município de Cachoeiro de Itapemirim, Estado do Espírito Santo.\nArt. 2º. - Esta lei entrará em vigor na data de sua publicação, revogados as disposições em contrário.\nCachoeiro de Itapemirim, 16 de dezembro de 2019.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7781/2019 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica denominado RUA \"ERMÍNIO CHRISPINIANO\", hoje reconhecida como Rua Projetada 15 (Seq. 2238), onde inicia-se na Rua Claudina Ribeiro de Almeida, termina na Rua Domingos Ervati Sequine e paralela as Ruas Projetada 14 e Albertina Pereira de Souza, no Bairro Boa Vista em Cachoeiro de Itapemirim - ES.\nArt. 2º Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, ES 16 de dezembro de 2019\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.779, de 12 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07764",
+   "short": "Lei 7764/2019",
+   "title": "Lei nº 7.764, de 12 de novembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/1019",
+   "first_law": "lei-2019-07764",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-19",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/1019/lei_7764_executivo.pdf",
+     "sha256": "48d186bd632d6ab4235052a4af667d71903dbce7551d07b55ed4b94d33ab6062",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7764 DISPÕE SOBRE A CONTRATAÇÃO POR TEMPO DETERMINADO PARA ATENDER A NECESSIDADE TEMPORÁRIA DE EXCEPCIONAL INTERESSE PÚBLICO, NOS TERMOS DO INCISO IX, DO ART. 37, DA CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DE 1988, E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Para atender à necessidade temporária de excepcional interesse público, os órgãos da Administração Pública Municipal Direta, as autarquias e as empresas e fundações públicas poderão efetuar contratação de pessoal por tempo determinado, nas condições e prazos previstos nesta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Considera-se necessidade temporária de excepcional interesse público:\nI - a assistência a situações de calamidade pública;\nII - a assistência a emergências;\nIII - realização de recenseamentos;\nIV - atividades técnicas, para atuar exclusivamente no âmbito de projetos, com prazo de duração determinado, que resultem na expansão ou aperfeiçoamento da ação governamental, que não sejam classificadas como atividades permanentes da secretaria PODER EXECUTIVO MUNICIPAL VICTOR DA SILVA COELHO Prefeito Municipal JONAS NOGUEIRA DIAS JUNIOR Vice - Prefeito DIÁRIO OFICIAL DO MUNICÍPIO Prefeitura Municipal de Cachoeiro de Itapemirim Secretaria Municipal de Administração Rua Brahim Antônio Seder, 34 - 3° Andar - Centro Cachoeiro de Itapemirim - ES E-mail: pmci.diario.oficial@gmail.com Diário Oficial (28) 3522-4708 Cachoeiro de Itapemirim (ES), terça-feira, 19 de novembro de 2019 DOM nº 5950 Página 7 Secretaria Municipal de Administração - SEMAD contratante, inclusive aqueles resultantes de cooperação, implementados mediante acordo, ou convênio, ou contrato celebrado com organismos internacionais ou com órgãos do governo federal, estaduais ou municipais, mediante justificativa do titular da secretaria respectiva;\nV - técnicas especializadas necessárias à implantação de órgãos ou entidades ou de novas atribuições definidas para organizações existentes ou as decorrentes de aumento transitório no volume de trabalho, superior aquele suprido pela realização de horas extras;\nVI - Atividades didático-pedagógicas decorrentes de aumento transitório no volume de trabalho, devidamente justificado, e aquelas provenientes das ausências ou afastamentos dos profissionais em exercício;\nVII - admissão para suprir falta de profissional, até a conclusão de concurso público ou terceirização dos serviços.\nParágrafo único. A contratação dos profissionais de que tratam os inciso IV do presente artigo, poderá ocorrer para suprir a falta do profissional efetivo em razão de:\nI - vacância do cargo até o preenchimento do cargo no próximo concurso público;\nII - afastamentos ou licenças, na forma da lei;\nIII - nomeação para ocupar cargo de direção, cargo em comissão ou de acumulação incompatível.\nIV - vagas não preenchidas por concurso público;\nV - afastamento para mandato eletivo ou órgão de classe.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A contratação, nos termos desta Lei, será feita mediante processo seletivo simplificado, por meio de títulos, ou de provas, ou de provas e títulos e demais requisitos, obedecida rigorosamente a ordem de classificação, dispostos em edital.\n§ 1º. Os critérios de seleção serão definidos no edital próprio para o processo seletivo simplificado, obedecidos os princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência.\n§ 2º. A contratação para atender às necessidades decorrentes de calamidade pública prescindirá de Processo Seletivo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As contratações previstas nesta Lei serão feitas mediante contratos administrativos de prestação de serviços, por tempo determinado, pelo prazo de até 6 (seis) meses, prorrogável por igual período, excetuado os profissionais do magistério.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Em nenhuma hipótese, e sob quaisquer pretexto, poderá o contratado iniciar suas atividades enquanto não forem cumpridas todas as formalidades, inclusive, e principalmente, a assinatura do contrato, podendo o fato, caso venha a ocorrer, ser considerado irregularidade administrativa, de responsabilidade do Secretário da Pasta.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As contratações previstas nesta Lei serão feitas através de contrato administrativo de prestação de serviços, por tempo determinado, observados os seguintes prazos máximos:\nI - até seis meses, no caso do inciso I e II, do art. 2°, podendo ser prorrogado, por igual período.\nII - até doze meses, no caso do inciso III, do art. 2°;\nIII - até 24 (vinte quatro) meses, no caso do inciso IV, V e VI do artigo 2º desta lei, podendo ser prorrogado desde que o prazo total não exceda 04 (quatro) anos.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° O vencimento básico do pessoal contratado será fixado, conforme tabela de vencimentos constante no anexo I desta Lei.\n§ 1°. O vencimento dos profissionais do magistério, contratados nos moldes desta Lei, será fixado conforme tabela de subsídio do anexo II desta Lei, a partir da data da publicação desta Lei e do Anexo III a partir de 1º de janeiro de 2020.\n§ 2º. A carga horária obedecerá às previstas em Lei da Administração Municipal para cada cargo a ser contratado.\n§ 3°. A remuneração do contratado para funções do magistério poderá ser paga em valor correspondente a hora trabalhada calculada com base na carga horária do cargo de professor, no quantitativo e limites necessários.\n§ 4°. Para os efeitos deste artigo, não se consideram as vantagens de natureza individual dos servidores ocupantes de cargos tomados como paradigma.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O pessoal contratado nos termos desta Lei não poderá:\nI - receber atribuições, funções ou encargos não previstos no respectivo contrato;\nII - ser nomeado ou designado, ainda que a título precário ou em substituição, para o exercício de cargo em comissão ou função de confiança;\nIII - ser novamente contratado, antes de decorridos 6 (seis) meses do encerramento do prazo máximo do contrato como previsto na presente Lei, ressalvadas as atividades dispostas no inciso VI do art. 2º.\nCachoeiro de Itapemirim (ES), terça-feira, 19 de novembro de 2019 DOM nº 5950 Página 8 Secretaria Municipal de Administração - SEMAD\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O contratado em caráter temporário fará jus, ainda, de acordo com o enquadramento de cada função e local de trabalho:\nI - férias integrais ou proporcionais com acréscimo de um terço sobre as mesmas;\nII - ao gozo de 30 (trinta) dias de férias a cada período aquisitivo de 12 (doze) meses, quando da prorrogação do contrato, nos termos desta Lei;\nIII - ao adicional noturno;\nIV - ao adicional de periculosidade na forma da lei;\nV - adicional de insalubridade, para atividades insalubres, na forma da lei, definido por laudo de serviço;\nVI - ao vale-transporte ou o equivalente na forma da lei;\nVII - décimo terceiro salário proporcional ao tempo de serviço prestado na condição desta lei;\nVIII - salário-família, na forma da lei;\nIX - repouso semanal remunerado, preferencialmente aos domingos;\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O contrato firmado na forma desta Lei extinguirá sem direito a indenizações:\nI - por conveniência da Administração, desde que devidamente justificado;\nII - pelo término do prazo contratual;\nIII - por iniciativa do contratado;\nIV - Falta disciplinar cometida pelo contratado;\n§ 1º. Caso não seja comunicado por escrito ao contratado com antecedência mínima de 15 (quinze) dias, a extinção do contrato por conveniência da administração municipal, importará no pagamento ao contratado de indenização correspondente à metade do que lhe caberia a sua remuneração mensal.\n§ 2º. A extinção do contrato, na forma prevista do inciso III deste artigo, será comunicada por escrito à Administração com a antecedência mínima de 15 (quinze) dias.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Os contratados, na forma desta Lei, serão segurados do Regime Geral da Previdência Social, garantindo os benefícios e vantagens asseguradas pelas normas da Previdência Social.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Aplicam-se aos contratos administrativos temporários em vigor na data da publicação desta Lei as condições nela contida.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Ficam convalidados os contratos administrativos temporários firmados a partir de 1º de janeiro de 2017.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. As despesas decorrentes desta Lei correrão à conta de dotações consignadas no orçamento do Município.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Revogam-se todas as disposições em contrário, em especial a Lei n° 5.976, de 25 de junho de 2007, e os artigos 38 a 45 da Lei n° 3.995, de 24 de novembro de 1994.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.764, de 12 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07758",
+   "short": "Lei 7758/2019",
+   "title": "Lei nº 7.758, de 5 de novembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/992",
+   "first_law": "lei-2019-07758",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-11",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/992/lei_7758.pdf",
+     "sha256": "905f041c8f7774f15867af0a5905403864ed88350c6a23641ffbbefdc05b9fea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7758 REVOGA O INCISO II DO ARTIGO 1º DA LEI N° 7534/2017, ALTERADO PELA LEI N° 7574/2018, DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica revogado o inciso II do artigo 1º da Lei nº 7534, de 19 de dezembro de 2017, alterado pela Lei n° 7574, de 12 de julho de 2018.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, ES, 08 de novembro de 2019.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO Nº 29.002 DISPÕE SOBRE DESIGNAÇÃO TEMPORÁRIA DE PROFESSORES, NO EXERCÍCIO DE 2019.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, tendo em vista o que consta do Memorando de Seq. n° 2-21547/2019, da SEME, RESOLVE:\nArt. 1° Designar temporariamente as professoras abaixo relacionadas, vinculadas à Secretaria Municipal de Educação, para atuarem nas Unidades de Ensino deste Município, com as respectivas cargas horárias e disciplinas discriminadas, nos períodos mencionados, de acordo com o Artigo 38 da Lei n° 3.995/94, fixando-lhes os vencimentos mensais estabelecidos em Lei.\nNome Cargo\nC.H.\nLocal de Atuação Início Témino C R I S T I A N E APARECIDA FELIS PEB-A IV 25 h/s Emeb Maria das Victórias Oliveira Andrade 31/10/19 20/12/19 SUSIANE RODRIGUES LIMA PEB-A IV 25 h/s Emeb Mário Augusto Rocha 04/11/19 20/12/19 ROSANA MENDES DE LIRIO SANTOS PEB-B IV 25 h/s Emeb Padre Gino Zatelli 05/11/19 20/12/19 DANIELLE SILVA MOREIRA PEB-B IV 25 h/s Emeb Prof. David Alberto Lóss 05/11/19 20/12/19 JOSILANE GUERRA OLIVEIRA GABRIELLI PEB-A IV 25 h/s Emeb Carim Tanure 06/11/19 20/12/19 VIVIANE GOMES DE OLIVEIRA ALMEIDA PEB-B IV 25 h/s Emeb Prof. David Alberto Lóss 07/11/19 20/12/19\nArt. 2° Revogam-se as disposições em contrário.\nCachoeiro de Itapemirim, 08 de novembro de 2019.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO N° 29.003 ALTERA DISPOSITIVO DO DECRETO N° 28.711, DE 12 DE JULHO DE 2019, QUE DISPÕE SOBRE A COMPOSIÇÃO DO CONSELHO MUNICIPAL DE ACOMPANHAMENTO E CONTROLE SOCIAL DO FUNDO DE MANUTENÇÃO E DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA E DE VALORIZAÇÃO DOS PROFISSIONAIS DA EDUCAÇÃO - FUNDEB.\nO Prefeito Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, tendo em vista o que consta do Memorando de Seq. n° 2-21573/2019, da SEME, DECRETA:\nArt. 1º O artigo 1°, inciso I, alínea \"c\", do Decreto n° 28.711, de 12 de julho de 2019, passa a vigorar com a seguinte redação:\n\"Art. 1° (...)\nI- Representantes do Poder Executivo Municipal (...)\nc)Titular: Humberto Matos Correia\nd) Suplente: (...) (...)\"\nArt. 2º Este Decreto entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 08 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.758, de 5 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07732",
+   "short": "Lei 7732/2019",
+   "title": "Lei nº 7.732, de 18 de outubro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/933",
+   "first_law": "lei-2019-07732",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-18",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/933/lei_7732_executivo_republicado.pdf",
+     "sha256": "c5e95ea1ab8ef9f4444c82f6c0525d69759a8b0a15ea01889a30523d7a88dfa6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7732 DISPÕE SOBRE A FIXAÇÃO DO SUBSÍDIO DOS SECRETÁRIOS MUNICIPAIS PARA O MANDATO 2021/2024.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O subsídio dos Secretários Municipais para vigorar a partir da data de sua publicação é fixado em R$ 10.514,00 (dez mil, quinhentos e quatorze reais), observados os termos do inciso V, do artigo 29, da Constituição Federal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os valores dos subsídios dos Secretários Municipais poderão ser revistos anualmente por ocasião da revisão anual de que trata o art. 37, X, da Constituição Federal, aplicando-se os mesmos índices de reajuste dos servidores municipais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Aplica-se aos referidos agentes o disposto nos incisos VIII e XVII do artigo 7º combinado com o § 4º, do artigo 39, da Constituição Federal, ficando assim autorizados os pagamentos relativos ao décimo terceiro salário; bem como ao gozo de férias anuais remuneradas com, pelo menos, um terço a mais do que o salário normal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da aplicação dessa Lei correrão por conta das dotações orçamentárias do Poder Executivo Municipal de Cachoeiro de Itapemirim e serão suplementadas, caso necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 02 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.732, de 18 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07745",
+   "short": "Lei 7745/2019",
+   "title": "Lei nº 7.745, de 17 de outubro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/957",
+   "first_law": "lei-2019-07745",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-18",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/957/lei_7745.pdf",
+     "sha256": "b4efae71c4008cd8e3006871809139792ceb4b675a557f3bc5373f90a91c8262",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7745 ALTERA O PARÁGRAFO 2° DO ARTIGO 2º E O ARTIGO 5º DA LEI 7534/2017, DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° O parágrafo 2º do artigo 2º, da Lei nº 7534/2017, inserido pela Lei nº 7574/2018, fica alterado, passando a vigorar com a seguinte redação:\n\"Art. 2º (...) (...)\n§ 2º. Fica o Poder Executivo autorizado a vincular, como contragarantia à garantia da União, à repactuação de que trata o artigo 1º, em caráter irrevogável e irretratável, a modo \"pro solvendo\", as receitas a que se referem os artigos 158 e 159, inciso I, alínea \"b\", complementadas pelas receitas tributárias estabelecidas no artigo 156, nos termos do § 4º do artigo 167, todos da Constituição Federal, bem como outras garantias admitidas em direito.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim/ES, 17 de outubro de 2019.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO Nº 28.897 O Prefeito Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, DECRETA:\nArt. 1º Determinar o Cancelamento dos Empenhos e Saldos de Empenhos de Exercícios Anteriores desta Prefeitura Municipal, relacionados abaixo, como restos a pagar, em função da não efetivação de fornecimento e/ou prestação de serviços para os quais foram emitidos, da prescrição conforme Art. 1° do Decreto nº 20.910, de 06 de janeiro de 1932 e do Art. 70 do Decreto Federal nº 93.872, de 23 de dezembro de 1986 e de acordo com o artigo 68 do Decreto Federal nº 93.872, de 23 de dezembro de 1986, no valor total de R$ 6.787,46 (Seis mil, setecentos e oitenta e sete reais e quarenta e seis centavos.\nNº/Ano Empenho Credor Valor R$ 0000286/2018 CONSÓRCIO CACHOEIRO INTEGRADO-CCI 504,00 0003141/2018 LUXOR COM.SERV. DE EQUIP. ESCRITÓRIO LTDA 4.056,65 0007313/2018 ARTCOM COMUNICAÇÃO E DESIGN LTDA 61,19 0010587/2018 ARTCOM COMUNICAÇÃO E DESIGN LTDA 268,82 0010816/2018 MAIS SOLUÇÕES COMERCIAIS E SERVIÇOS EIRELI ME 1.896,80 SOMA 6.787,46\nArt. 2º Este Decreto entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 01 de outubro de 2019.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO Nº 28.940 DISPÕE SOBRE A RESCISÃO DE DESIGNAÇÃO TEMPORÁRIA DE PROFESSORA, LOTADA NA SECRETARIA MUNICIPAL DE EDUCAÇÃO - SEME.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, tendo em vista o que consta do Memorando de Seq. n° 2-20074/2019, da SEME, RESOLVE:\nArt. 1° Rescindir a designação temporária da professora citada abaixo, a partir da referida data.\nNOME CARGO\nC.H.\nLOCALIZAÇÃO A PARTIR DE Érica Dillem Ervati PEB-B IV 25 h/s Emeb Prof. Elísio Cortes Imperial 22/10/2019\nArt. 2° Revogam-se as disposições em contrário.\nCachoeiro de Itapemirim, 16 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.745, de 17 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07747",
+   "short": "Lei 7747/2019",
+   "title": "Lei nº 7.747, de 15 de outubro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/958",
+   "first_law": "lei-2019-07747",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-21",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/958/lei_7747_executivo.pdf",
+     "sha256": "21d0765122f13c93ae4e2b29a1205cdd10999fb49d30e1bcec0a61a9f0af77d8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7747 AUTORIZA A TRANSFERÊNCIA DE RECURSOS FINANCEIROS DA AGERSA PARA A PREFEITURA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a transferir recursos financeiros na ordem de R$ 1.530.000,00 (hum milhão, quinhentos e trinta mil reais) da AGERSA para a Prefeitura Municipal de Cachoeiro de Itapemirim a fim de custear, através da Secretaria Municipal de Desenvolvimento Urbano, a construção e instalação de abrigos de ônibus e mobiliários voltados à comunicação dos usuários do serviço de transporte público do Município de Cachoeiro de Itapemirim, mediante procedimento licitatório.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Executivo Municipal autorizado a efetuar suplementação no orçamento de 2019:\nUnidade Orçamentária Programa de Trabalho Natureza da Despesa Fonte Valor - R$ 07.01 0701.1545107081.009 - REVITALIZAÇÃO DE ABRIGOS DE ÔNIBUS 4.4.90.51.99 - OUTRAS OBRAS E INSTALAÇÕES 2.990.0000.0074 - ABRIGOS DE ÔNIBUS 1.530.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos a serem utilizados para atender ao que dispõe o artigo anterior é o proveniente de SUPERAVIT FINANCEIRO nos termos de que dispõe o Art. 43, Parágrafo Primeiro, item I, da Lei Federal nº 4.320/64.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, ES, 18 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.747, de 15 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07746",
+   "short": "Lei 7746/2019",
+   "title": "Lei nº 7.746, de 15 de outubro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/959",
+   "first_law": "lei-2019-07746",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-21",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/959/lei_7746_executivo.pdf",
+     "sha256": "6a71724eb520b38884c4dc4fd08f75025147edb4a419718cad2880fd2969f9ec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7746 INSTITUI O APADRINHAMENTO AFETIVO NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, nos Serviços de Acolhimentos Institucionais do Município de Cachoeiro de Itapemirim, o Projeto \"Apadrinhamento: Construindo laços de afeto e cuidado\", com a finalidade de proporcionar ajuda material, prestacional ou afetiva às crianças e aos adolescentes com processos nas Varas da Infância e da Juventude que se encontram institucionalizadas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Serão apadrinhadas as crianças acima de 7 (sete) anos e adolescentes destituídos ou suspensos juridicamente do poder familiar, com remotas possibilidades de serem reintegrados à família de origem ou extensa e de inserção em família substituta.\nParágrafo único. Crianças menores de 7 (sete) anos de idade poderão participar do projeto de apadrinhamento afetivo, devidamente autorizadas judicialmente, se estiverem com o poder familiar suspenso ou destituído e apresentarem condições de saúde especiais que dificultem sua colocação em família substituta na forma de adoção.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Projeto \"Apadrinhamento: Construindo laços de afeto e cuidado\" será coordenado e executado pela Secretaria Municipal de Desenvolvimento Social com apoio de equipe técnica, participação das Gerências do Serviço de Acolhimento Institucional e parceria com o Sistema de Garantia de Direitos da Vara.\nParágrafo único. A Equipe técnica responsável pela execução será composta por 01 coordenador e 02 técnicos de nível superior, preferencialmente com formação na área de serviço social, psicologia e pedagogia.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Equipe de Execução do Projeto \"Apadrinhamento:\nConstruindo laços de afeto e cuidado\" receberá os pedidos de habilitação e encaminhará para a Vara competente em matéria da infância e da juventude que os deferirá ou não.\nParágrafo único. Em caso de deferimento do pedido de habilitação, será emitido um certificado de apadrinhamento e termo de compromisso, e far-se-á a inclusão do postulante no cadastro de padrinhos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Projeto \"Apadrinhamento: Construindo laços de afeto e cuidado\" contará com os seguintes tipos de apadrinhamento, baseado na necessidade da criança e do adolescente e na oportunidade dos padrinhos:\nI - padrinho afetivo: é aquele que visita regularmente a criança ou adolescente, buscando-o para passar finais de semana, feriados ou férias escolares em sua companhia. O apadrinhamento afetivo só poderá ser feito para crianças e adolescentes com possibilidades remotas de adoção. O padrinho afetivo poderá retirar o afilhado ou afilhada da instituição de acolhimento acordado, previamente, mediante autorização do Coordenador e ciência do Juiz de Direito.\nDeverá ainda participar de capacitações semestrais e rodas de conversas bimestrais para troca de experiências;\nII - padrinho prestador de serviços: consiste no profissional ou empresas que, por meio de ações de responsabilidade social junto às instituições, se cadastrem para atender as crianças e adolescentes participantes do projeto conforme sua especialidade de trabalho ou habilidade.\nIII - padrinho provedor: é aquele que dá suporte material ou financeiro à criança e ao adolescente, seja com a doação de materiais escolares, calçados, brinquedos, seja com o patrocínio de cursos profissionalizantes, reforço escolar, prática esportiva, tratamento médico ou psicológico especializados e até mesmo contribuição mensal em dinheiro para a instituição de acolhimento.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Para se cadastrar, o pretendente deverá procurar a Secretaria Municipal de Desenvolvimento Social e preencher a respectiva ficha, apresentando fotocópias dos documentos pessoais e do cônjuge, caso seja casado, além de comprovante de residência e certidão negativa de antecedentes criminais.\nParágrafo único. É vedada a habilitação para apadrinhamento afetivo, pessoas postulantes à adoção. Nesse sentido, no ato do cadastro deve ser apresentada certidão originada na Vara competente em matéria da infância e da juventude.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º No caso do apadrinhamento afetivo será realizado um estudo psicossocial com os requerentes pela Equipe Técnica.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Aprovado o cadastro, o padrinho ou a madrinha será chamado pela equipe de execução do programa para orientações quanto à criança ou adolescente que estará apadrinhando.\nPODER EXECUTIVO MUNICIPAL VICTOR DA SILVA COELHO Prefeito Municipal JONAS NOGUEIRA DIAS JUNIOR Vice - Prefeito DIÁRIO OFICIAL DO MUNICÍPIO Prefeitura Municipal de Cachoeiro de Itapemirim Secretaria Municipal de Administração Rua Brahim Antônio Seder, 34 - 3° Andar - Centro Cachoeiro de Itapemirim - ES E-mail: pmci.diario.oficial@gmail.com Diário Oficial (28) 3522-4708 Cachoeiro de Itapemirim (ES), segunda-feira, 21 de outubro de 2019 DOM nº 5931 Página 7 Secretaria Municipal de Administração - SEMAD\nParágrafo único. O padrinho ou a madrinha serão autorizados a entrar na instituição para conhecer a crianças e adolescente aptos ao apadrinhamento, acompanhados da Equipe Técnica da instituição e do programa.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º São atribuições do Coordenador do Projeto \"Apadrinhamento: Construindo laços de afeto e cuidado\":\nI - planejar, coordenar e supervisionar as atividades do Projeto \"Apadrinhamento: Construindo laços de afeto e cuidado\";\nII - determinar todas as providências operacionais e administrativas para o desenvolvimento do Projeto \"Apadrinhamento: Construindo laços de afeto e cuidado\";\nIII - interromper ou suspender a condição de padrinho, quando houver descumprimento dos acordos pré-estabelecidos.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. São atribuições da Equipe Técnica:\nI - prestar as orientações necessárias para preparar as pessoas cadastradas para o apadrinhamento;\nII - oportunizar a construção de vínculos entre os padrinhos e os afilhados;\nIII - informar o início do apadrinhamento e sua modalidade, mediante comunicação escrita juntada ao processo;\nIV - orientar, acompanhar, monitorar e avaliar o apadrinhamento, mediante relatórios técnicos periódicos a serem juntados ao processo;\nV - propor, de forma fundamentada, mediante comunicação escrita ao Juiz do processo, o fim do apadrinhamento, quando este já atingiu suas finalidades, quando os resultados não são os esperados, ou por qualquer motivo justificado;\nVI - divulgar o Projeto \"Apadrinhamento: Construindo laços de afeto e cuidado\";\nVII - desempenhar as demais atribuições relacionadas ao Projeto \"Apadrinhamento: Construindo laços de afeto e cuidado\".\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. São deveres dos padrinhos:\nI - Cumprir os termos pré-estabelecidos com a equipe de execução do projeto, tais como: visitas, horários, compromissos entre outros;\nII - Participar das capacitações ofertadas pela equipe de execução do projeto;\nIII - Relatar à equipe de execução do projeto quaisquer comportamentos considerados relevantes durante o período de convívio;\nIV - seguir as orientações técnicas da Equipe de execução do Projeto.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Condicionalidades para o apadrinhamento\nI - Não ser postulante à adoção, comprovável por meio de certidão emitida pela Vara competente em matéria da infância e da juventude do seu domicílio;\nII - Residir na Comarca de Cachoeiro de Itapemirim;\nIII - Consentir visitas técnicas a residência do postulante a padrinho/madrinha.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Os pedidos de apadrinhamento de crianças e adolescentes dos Serviços de Acolhimento Institucionais do Município se processarão perante a Equipe Técnica vinculada à Secretaria Municipal de Desenvolvimento Social, devendo ser oficiado o Juízo da Comarca responsável pelo processo da criança ou adolescente institucionalizado.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim-ES, 18 de outubro de 2019.\nVICTOR DA SILVA COELHO Prefeito Municipal LEI Nº 7747 AUTORIZA A TRANSFERÊNCIA DE RECURSOS FINANCEIROS DA AGERSA PARA A PREFEITURA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\nArt. 1º Fica o Poder Executivo Municipal autorizado a transferir recursos financeiros na ordem de R$ 1.530.000,00 (hum milhão, quinhentos e trinta mil reais) da AGERSA para a Prefeitura Municipal de Cachoeiro de Itapemirim a fim de custear, através da Secretaria Municipal de Desenvolvimento Urbano, a construção e instalação de abrigos de ônibus e mobiliários voltados à comunicação dos usuários do serviço de transporte público do Município de Cachoeiro de Itapemirim, mediante procedimento licitatório.\nArt. 2º Fica o Poder Executivo Municipal autorizado a efetuar suplementação no orçamento de 2019:\nUnidade Orçamentária Programa de Trabalho Natureza da Despesa Fonte Valor - R$ 07.01 0701.1545107081.009 - REVITALIZAÇÃO DE ABRIGOS DE ÔNIBUS 4.4.90.51.99 - OUTRAS OBRAS E INSTALAÇÕES 2.990.0000.0074 - ABRIGOS DE ÔNIBUS 1.530.000,00\nArt. 3º Os recursos a serem utilizados para atender ao que dispõe o artigo anterior é o proveniente de SUPERAVIT FINANCEIRO nos termos de que dispõe o Art. 43, Parágrafo Primeiro, item I, da Lei Federal nº 4.320/64.\nArt. 4º Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, ES, 18 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.746, de 15 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07738",
+   "short": "Lei 7738/2019",
+   "title": "Lei nº 7.738, de 3 de outubro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/946",
+   "first_law": "lei-2019-07738",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-07",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/946/lei_7738.pdf",
+     "sha256": "f2ba8cedcdcbdea92f6f4c93a179e1fff1e63602063b0b24f61f017aeb0e81c2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7738/2019 DENOMINA LOGRADOURO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado como Beco \"HERMOGENES MARDEGAN\", que se inicia na Rua Joaquim Miranda e termina na rua sem saída no Bairro Paraíso, conforme o mapa anexo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições contrário.\nCachoeiro de Itapemirim - ES, 03 de outubro de 2019.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7739/2019 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica denominado Beco Público ROBSON SANTOS GRACELLI que, inicia-se na Rua Miguel Ferreira Queiroz e seu término e sem saída. Sequencial 3569, bairro Jardim Itapemirim.\nArt. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 03 de outubro de 2019.\nALEXON SOARES CIPRIANO Presidente RESOLUÇÃO N° 391/2019 DENOMINA \"ESPAÇO CIDADÃO ATÍLIO VIVACQUA\" A ÁREA SITUADA NO TÉRREO DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRA PROVIDÊNCIAS.\nA MESA DIRETORA DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS, RESOLVE:\nArt. 1º Fica denominada \"ATÍLIO VIVACQUA\", a área localizada no térreo do Edifício Juarez Tavares Matta, que compreende a Escola do Legislativo, Ouvidoria Legislativa, Ouvidoria da Mulher, Ouvidoria Racial, Casa das Comunidades, Biblioteca e Plenarinho, situada no imóvel onde funciona a Câmara Municipal de Cachoeiro de Itapemirim.\nArt. 2º Esta Resolução entrará em vigor na data da sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 01 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.738, de 3 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07737",
+   "short": "Lei 7737/2019",
+   "title": "Lei nº 7.737, de 3 de outubro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/945",
+   "first_law": "lei-2019-07737",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-07",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/945/lei_7737.pdf",
+     "sha256": "7e7a3b53cbc77835e40ef80fbb345da743ed4b9a47cb74d04ac92c36702cf5be",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7737/2019 DENOMINA \"ESPAÇO DE ARTE E CULTURA TONI MORENO\", O ESPAÇO INTERNO DA ESTAÇÃO RODOVIÁRIA \"FRANCISCO DE PAULA MATTOS\" NO DISTRITO DE CONDURU, NESTE MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS .\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado \"Espaço de Arte e Cultura Toni Moreno\", o espaço interno da Estação Rodoviária \"Francisco de Paula Mattos\" no Distrito de Conduru, neste município de Cachoeiro de Itapemirim-ES.\nParágrafo único - O referido espaço deverá ser utilizado para fins de natureza histórico e cultural\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 03 de outubro de 2019.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7738/2019 DENOMINA LOGRADOURO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica denominado como Beco \"HERMOGENES MARDEGAN\", que se inicia na Rua Joaquim Miranda e termina na rua sem saída no Bairro Paraíso, conforme o mapa anexo.\nArt. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições contrário.\nCachoeiro de Itapemirim - ES, 03 de outubro de 2019.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7739/2019 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica denominado Beco Público ROBSON SANTOS GRACELLI que, inicia-se na Rua Miguel Ferreira Queiroz e seu término e sem saída. Sequencial 3569, bairro Jardim Itapemirim.\nArt. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 03 de outubro de 2019.\nALEXON SOARES CIPRIANO Presidente RESOLUÇÃO N° 391/2019 DENOMINA \"ESPAÇO CIDADÃO ATÍLIO VIVACQUA\" A ÁREA SITUADA NO TÉRREO DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRA PROVIDÊNCIAS.\nA MESA DIRETORA DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS, RESOLVE:\nArt. 1º Fica denominada \"ATÍLIO VIVACQUA\", a área localizada no térreo do Edifício Juarez Tavares Matta, que compreende a Escola do Legislativo, Ouvidoria Legislativa, Ouvidoria da Mulher, Ouvidoria Racial, Casa das Comunidades, Biblioteca e Plenarinho, situada no imóvel onde funciona a Câmara Municipal de Cachoeiro de Itapemirim.\nArt. 2º Esta Resolução entrará em vigor na data da sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 01 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.737, de 3 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07736",
+   "short": "Lei 7736/2019",
+   "title": "Lei nº 7.736, de 3 de outubro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/944",
+   "first_law": "lei-2019-07736",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-07",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/944/lei_7736.pdf",
+     "sha256": "1178174136250856c7a11cf38d83e640d21599d618d708e614e5c0b60d6bdfed",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7736/2019 INSTITUI NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES O \"DIA MUNICIPAL DE DEFESA DAS PRERROGATIVAS DA ADVOCACIA\", E DÁ OUTRAS PROVIDÊNCIAS CORRELATAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do município de Cachoeiro de Itapemirim, o \"Dia Municipal de Defesa das Prerrogativas da Advocacia\", a ser comemorado, anualmente, no dia 11 de agosto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Dia Municipal de Defesa das Prerrogativas da Advocacia tem por objetivo valorizar e homenagear a advocacia local, ressaltando a importância da proteção das prerrogativas desses profissionais do Direito.\nParágrafo único - Na sessão de homenagens do mês de agosto de Cachoeiro, a Câmara Municipal, junto à OAB/ES - 2ª Subseção, poderá homenagear os profissionais que se destacaram durante o ano na defesa de suas prerrogativas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 03 de outubro de 2019.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7737/2019 DENOMINA \"ESPAÇO DE ARTE E CULTURA TONI MORENO\", O ESPAÇO INTERNO DA ESTAÇÃO RODOVIÁRIA \"FRANCISCO DE PAULA MATTOS\" NO DISTRITO DE CONDURU, NESTE MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS .\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica denominado \"Espaço de Arte e Cultura Toni Moreno\", o espaço interno da Estação Rodoviária \"Francisco de Paula Mattos\" no Distrito de Conduru, neste município de Cachoeiro de Itapemirim-ES.\nParágrafo único - O referido espaço deverá ser utilizado para fins de natureza histórico e cultural\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 03 de outubro de 2019.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7738/2019 DENOMINA LOGRADOURO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica denominado como Beco \"HERMOGENES MARDEGAN\", que se inicia na Rua Joaquim Miranda e termina na rua sem saída no Bairro Paraíso, conforme o mapa anexo.\nArt. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições contrário.\nCachoeiro de Itapemirim - ES, 03 de outubro de 2019.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7739/2019 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica denominado Beco Público ROBSON SANTOS GRACELLI que, inicia-se na Rua Miguel Ferreira Queiroz e seu término e sem saída. Sequencial 3569, bairro Jardim Itapemirim.\nArt. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 03 de outubro de 2019.\nALEXON SOARES CIPRIANO Presidente RESOLUÇÃO N° 391/2019 DENOMINA \"ESPAÇO CIDADÃO ATÍLIO VIVACQUA\" A ÁREA SITUADA NO TÉRREO DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRA PROVIDÊNCIAS.\nA MESA DIRETORA DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS, RESOLVE:\nArt. 1º Fica denominada \"ATÍLIO VIVACQUA\", a área localizada no térreo do Edifício Juarez Tavares Matta, que compreende a Escola do Legislativo, Ouvidoria Legislativa, Ouvidoria da Mulher, Ouvidoria Racial, Casa das Comunidades, Biblioteca e Plenarinho, situada no imóvel onde funciona a Câmara Municipal de Cachoeiro de Itapemirim.\nArt. 2º Esta Resolução entrará em vigor na data da sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 01 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.736, de 3 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07741",
+   "short": "Lei 7741/2019",
+   "title": "Lei nº 7.741, de 1 de outubro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/937",
+   "first_law": "lei-2019-07741",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-04",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/937/lei_7741_executivo.pdf",
+     "sha256": "a036d965ce882ee377c0df394533e7ebad9b0fd943cfb98c315d8ac6fc83feaa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7741 AUTORIZA A TRANSFERÊNCIA DE RECURSO FINANCEIRO DA AGERSA PARA A PREFEITURA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a transferir recursos financeiros na ordem de R$ 311.532,00 (trezentos e onze mil e quinhentos e trinta e dois reais) da AGERSA para a Prefeitura Municipal de Cachoeiro de Itapemirim, a fim 'de custear, através da Secretaria Municipal de Desenvolvimento Social, a aquisição de 02 (duas) vans adaptadas, mediante procedimento licitatório, visando a renovação da frota do Programa Ir e Vir.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Executivo Municipal autorizado a efetuar suplementação no orçamento de 2019:\nUnidade Orçamentária Programa de Trabalho Natureza da Despesa Fonte Valor - R$ 09.02 08.242.0914.2.062 4.4.90.52.30 - Veículos de Tração Mecânica 2.990.0075 - AGERSA - PROGRAMA IR E VIR 311.532,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos a serem utilizados para atender ao que dispõe o artigo anterior é o proveniente de: SUPERAVIT FINANCEIRO nos termos de que dispõe o Art. 43, parágrafo primeiro, item I, da Lei Federal nº 4.320/64.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, ES, 03 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.741, de 1 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07740",
+   "short": "Lei 7740/2019",
+   "title": "Lei nº 7.740, de 1 de outubro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/936",
+   "first_law": "lei-2019-07740",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-04",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/936/lei_7740_executivo.pdf",
+     "sha256": "0956bd6cfcc71908e4f30e8110997c770860170c2341f40598037ba53c5596c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7740 AUTORIZA O PODER EXECUTIVO MUNICIPAL A FIRMAR CONTRATO DE CONCESSÃO DE USO DE ÁREA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a firmar contrato de concessão de uso de área pública no Município de Cachoeiro de Itapemirim, sobre a área de 6.173 m² (seis mil cento e setenta e três metros quadrados), situada na Avenida Constantino Negrelli, Bairro Aeroporto, nesta cidade - Coordenadas: -20.830519, -41.183257.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O imóvel de que trata o Art. 1° desta Lei será utilizado para instalação de um viveiro de mudas de essências nativas e exóticas, objetivando a Produção para arborização urbana e de Mudas e Recuperação de áreas degradadas do município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° O prazo da Concessão de Uso autorizada nesta Lei será de quinze anos, podendo ser renovado, a critério do Município.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Os encargos que ficarão por conta do contratado, serão identificados no contrato de concessão de uso a ser formalizado pelo Município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 03 de outubro de 2019.\nVICTOR DA SILVA COELHO Prefeito Municipal LEI Nº 7741 AUTORIZA A TRANSFERÊNCIA DE RECURSO FINANCEIRO DA AGERSA PARA A PREFEITURA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\nArt. 1º Fica o Poder Executivo Municipal autorizado a transferir recursos financeiros na ordem de R$ 311.532,00 (trezentos e onze mil e quinhentos e trinta e dois reais) da AGERSA para a Prefeitura Municipal de Cachoeiro de Itapemirim, a fim 'de custear, através da Secretaria Municipal de Desenvolvimento Social, a aquisição de 02 (duas) vans adaptadas, mediante procedimento licitatório, visando a renovação da frota do Programa Ir e Vir.\nArt. 2º Fica o Poder Executivo Municipal autorizado a efetuar suplementação no orçamento de 2019:\nUnidade Orçamentária Programa de Trabalho Natureza da Despesa Fonte Valor - R$ 09.02 08.242.0914.2.062 4.4.90.52.30 - Veículos de Tração Mecânica 2.990.0075 - AGERSA - PROGRAMA IR E VIR 311.532,00\nArt. 3º Os recursos a serem utilizados para atender ao que dispõe o artigo anterior é o proveniente de: SUPERAVIT FINANCEIRO nos termos de que dispõe o Art. 43, parágrafo primeiro, item I, da Lei Federal nº 4.320/64.\nArt. 4º Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, ES, 03 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.740, de 1 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07729",
+   "short": "Lei 7729/2019",
+   "title": "Lei nº 7.729, de 24 de setembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/923",
+   "first_law": "lei-2019-07729",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-01",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/923/lei_7729_executivo.pdf",
+     "sha256": "d83ce3782583b51fdd71cb43ad899ddb5878a19ef98e567a5eb7bb5abb2a6879",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7729 MODIFICA A LEI Nº 7078, DE 01 OUTUBRO DE 2014 E DÁ OUTRAS PROVIDENCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O inciso XIV do artigo 3º, da Lei nº 7078, de 01 de outubro de 2014, passa a viger com a seguinte redação:\n\"Art. 3° (...) (...)\nXIV- propor a celebração de convênios ou consórcios públicos com outros Municípios, Entes e instituições no interesse do trabalho desenvolvido pelo PROCON para a defesa e educação do consumidor.\n(...)\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O parágrafo 2º do artigo 14, da Lei nº 7078, de 01 de outubro de 2014, passa a viger com a seguinte redação:\n\"Art. 14 (...) (...)\n§2º. O FMPDC constitui-se em Unidade Orçamentária, com autonomia administrativa e financeira, nos termos desta Lei, vinculado a Procuradoria-Geral do Município - PGM.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O inciso IV do artigo 15, da Lei nº 7078, de 01 de outubro de 2014, passa a viger com a seguinte redação:\n\"Art. 15 (...) (...)\nIV- no custeio da modernização administrativa e física da Coordenadoria Executiva de Proteção e Defesa do Consumidor - PROCON, podendo ser adquiridos material de consumo, serviços, bens móveis e imóveis necessários para este fim;\n(...)\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Acrescenta o inciso XI, no artigo 15, da Lei nº 7078, de 01 de outubro de 2014, com a seguinte redação:\n\"Art. 15 (...) (...)\nXI- no custeio com locação de imóvel destinado a abrigar os trabalhos desenvolvidos pela Coordenadoria Executiva de Proteção e Defesa do Consumidor, objetivando melhorias quanto suas demandas e sua atuação junto ao consumidor.\n(...)\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entrará em vigor na data de sua publicação, revogadas disposições em contrário.\nCachoeiro de Itapemirim (ES), 30 de setembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.729, de 24 de setembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07728",
+   "short": "Lei 7728/2019",
+   "title": "Lei nº 7.728, de 24 de setembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/922",
+   "first_law": "lei-2019-07728",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-01",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/922/lei_7728_executivo.pdf",
+     "sha256": "66d96bd10c0c09eb8451c4afbb9a74392ec3a3007035f7a31a1d64027490bb27",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7728 INSTITUI E REGULAMENTA O REGISTRO DO PATRIMÔNIO VIVO DE CACHOEIRO DE ITAPEMIRIM (RPV-CI) E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "## CAPÍTULO I Da Instituição e dos Requisitos para Habilitação no Registro de Patrimônio Vivo de Cachoeiro de Itapemirim\nArt. 1° Fica instituído, no âmbito da Administração Pública Municipal, o Registro do Patrimônio Vivo de Cachoeiro de Itapemirim à pessoa natural, que detenha os conhecimentos ou técnicas necessárias para a produção e preservação de aspectos da cultura tradicional ou popular estabelecida em território municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Poderá requerer habilitação no Registro de Patrimônio Vivo de Cachoeiro de Itapemirim - RPV-CI aquele que atender aos seguintes requisitos:\nI - estar vivo;\nII - ter no mínimo 40 (quarenta) anos de idade no ato da inscrição;\nIII - ser brasileiro e residente no Município de Cachoeiro de Itapemirim, há mais de 20 (vinte) anos, contados da data do pedido de inscrição;\nIV - ter comprovado participação em atividades culturais há mais de 20 (vinte) anos, contados da data do pedido de inscrição.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II Do Processo de Habilitação no Registro de Patrimônio Vivo de Cachoeiro de Itapemirim\nArt. 3º São partes legítimas para requerer o registro no RPV-CI:\nI - a pessoa natural por meio de requerimento pessoal;\nII - a Associação de Folclore de Cachoeiro de Itapemirim, em nome da pessoa natural.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O requerimento de inscrição deverá ser instruído dos documentos que comprovem os requisitos dispostos no artigo 2º, da seguinte forma:\nI - formulário próprio fornecido pela Secretaria Municipal de Cultura e Turismo a ser preenchido e assinado pelo requerente;\nII - declaração que comprove estar o interessado vivo, datada e assinada pelo mesmo, no máximo 10 (dez) dias antes do protocolo da inscrição;\nIII - cópia de documento com foto;\nIV - certidões de regularidade fiscal - municipal, estadual, federal e trabalhista;\nV - comprovante de residência dos últimos 2 (dois) anos e declaração de 2 (duas) testemunhas comprovando 20 (vinte) anos de residência no Município;\nVI - quaisquer documentos que comprovem atividades culturais nos últimos 20 (vinte) anos;\nParágrafo único. Declaração assinada pelo presidente da Associação de Folclore, atestando o desempenho, regularidade e transmissão de conhecimento do folguedo, poderá subsidiar a comprovação a que se refere o inciso anterior.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Formulado o requerimento de inscrição por parte legítima, acompanhado dos documentos previstos no artigo anterior, a Secretaria Municipal de Cultura e Turismo fará análise documental e encaminhará os autos ao Conselho Municipal de Política Cultural de Cachoeiro de Itapemirim - CMPCCI.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Caberá ao CMPCCI a apreciação do requerimento e consequente deliberação sobre o mesmo, emitindo parecer que constará em ata de reunião.\n§ 1º. Para as reuniões do CMPCCI que versarem sobre apreciação de requerimento de habilitação no RPV-CI, poderão ser convidados especialistas, técnicos em cultura popular, para auxiliar na emissão de parecer.\n§ 2º. Após publicação da ata de reunião do CMPCCI, que deliberar sobre a habilitação do RPV-CI, caberá impugnação em petição escrita, por qualquer do povo, no prazo de 15 (quinze) dias, a ser protocolizada no setor próprio na sede da Secretaria Municipal de Fazenda.\n§ 3º. Recebida a impugnação, a Secretaria Municipal de Cultura e Turismo encaminhará para nova análise do CMPCCI que deliberará a respeito, fazendo constar, em ata, a decisão da qual não caberá recurso, devolvendo os autos para providências da Secretaria Municipal de Cultura e Turismo.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Nos casos em que for constatada a inatividade do CMPCCI, por quaisquer motivos, a Secretaria Municipal de Cultura e Turismo convocará, em caráter emergencial, comissão específica, que fará as vezes do CMPCCI na apreciação de processos de habilitação de mestres, respeitadas as disposições do artigo anterior;\n§ 1º. A comissão específica tratada no caput será composta por:\na) dois representantes da Secretaria Municipal de Cultura e Turismo;\nb) dois especialistas, técnicos em cultura popular;\nc) um representante da Associação de Folclore.\n§ 2º. A comissão de que trata o item anterior terá finalidade específica e se dissolverá tão logo o processo de habilitação dos mestres inscritos seja concluído.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O quantitativo máximo de novos registros no RPV-CI não excederá, anualmente, a 3 (três) e o número total de mestres reconhecidos, em qualquer tempo, não ultrapassará a 40 (quarenta).\n§ 1º. Os requerimentos para habilitação no RPV-CI somente serão aceitos até o último dia útil do mês de junho do ano corrente.\n§ 2º. Os requerimentos serão analisados por ordem de comprovação de maior tempo de atividade cultural do requerente, no limite estabelecido pelo caput. Nos casos em que houver mais de três inscrições, o candidato mais velho terá prioridade sobre os demais. Os requerimentos que excederem o limite legal, somente serão analisados em caso de indeferimento de uma das inscrições anteriores.\n§ 3º. Tendo sido considerado o candidato apto ao registro no RPV-CI, os autos serão encaminhados para análise jurídica por parte da Procuradoria Geral do Município e análise procedimental, por parte da Controladoria Geral do Município, após, não havendo óbice, a Secretaria Municipal de Cultura e Turismo providenciará publicação, em Diário Oficial do Município, do decreto que reconhece o interessado como Patrimônio Vivo do Município de Cachoeiro de Itapemirim.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## CAPÍTULO III Dos Direitos Decorrentes da Inscrição no RPV-CI\nArt. 9º A inscrição no RPV-CI acarretará à pessoa natural os seguintes direitos:\nI - uso permanente do título de Patrimônio Vivo do Município de Cachoeiro de Itapemirim;\nII - o recebimento do valor anual de 300 (trezentos) UFCI - Unidade Fiscal de Cachoeiro de Itapemirim, sempre que comprovados os requisitos do Capítulo IV.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. A habilitação no RPV-CI produzirá efeitos financeiros a partir do exercício financeiro subsequente à publicação do registro.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## CAPÍTULO IV Do processo de Renovação do Pagamento\nArt. 11. A renovação do pagamento será requerida em formulário próprio, preenchidos os requisitos abaixo elencados, referentes aos meses de janeiro a dezembro do ano, imediatamente, anterior ao requerimento.\nI - estar vivo, comprovado mediante declaração assinada;\nII - ter transmitido conhecimento, participando ou desenvolvendo eventos que visem à preservação do folguedo;\nIII - ter participado de eventos, programas ou oficinas organizadas pela Secretaria Municipal de Cultura e Turismo, Secretaria de Estado da Cultura, Associação de Folclore, fundação ou outra entidade correlata que vise preservar o patrimônio vivo.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. A comprovação dos requisitos deverá ser feita com a apresentação de, no mínimo, três dos seguintes documentos:\nI - listas de presenças com nome completo e assinaturas dos participantes do evento;\nII - declarações de participação em eventos culturais emitidas por parte do organizador;\nIII - relatório de eventos anual emitido pela Associação de Folclore ou pela Secretaria Municipal de Cultura e Turismo;\nIV - publicações feitas pela imprensa.\n§ 1º. Os documentos mencionados nos incisos I e II deverão vir acompanhados de fotos ou vídeos dos eventos em questão.\n§ 2º. Os documentos a que se refere o presente artigo deverão comprovar atividades desenvolvidas no período de janeiro a dezembro do ano, imediatamente, anterior ao requerimento.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. O repasse de recursos previsto nesta Lei não será prejudicado nos casos de incapacidade de transmissão de conhecimento superveniente ao reconhecimento do RPV-CI, quando comprovada mediante exame médico pericial, com base em laudo conclusivo da medicina especializada.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. O requerimento de renovação do pagamento será anual e deverá ser protocolizado no setor de protocolo da Secretaria Municipal de Fazenda até o último dia útil do mês de abril.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## CAPÍTULO V Disposições gerais e transitórias\nArt. 15. Os direitos atribuídos aos inscritos no RPV-CI, na forma prevista nesta Lei, terão natureza personalíssima e serão inalteráveis, não podendo ser cedidos ou transmitidos, sob qualquer título, à cessionária, a herdeiros ou a legatários e não geram qualquer vínculo de natureza administrativa para com o Município.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. As pessoas naturais, reconhecidas e habilitadas em data anterior à promulgação desta Lei, por meio das Leis Municipais n.º 5.388/2002 e 6.691/2012, terão seu reconhecimento mantido como Patrimônio Vivo do Município de Cachoeiro de Itapemirim, por meio de decreto.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. As pessoas jurídicas, reconhecidas e habilitadas em data anterior à promulgação desta Lei, por meio das Leis Municipais n.º 5.388/2002 e 6.691/2012, terão seu reconhecimento mantido como Patrimônio Vivo do Município de Cachoeiro de Itapemirim, por meio de decreto.\nParágrafo único. O reconhecimento da pessoa jurídica, conforme descrito no caput, não implicará em repasse de recursos de qualquer natureza.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Os habilitados no RPV-CI cederão ao Município, para fins culturais e educacionais, em especial para documentação e divulgação, a reprodução, a exibição e a difusão de seus saberes e fazeres.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Todas as despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias da Secretaria Municipal de Cultura e Turismo e consignadas no Orçamento-Programa do Município de Cachoeiro de Itapemirim, ficando o Chefe do Poder Executivo autorizado, se necessário, a proceder à suplementação de recursos ou à abertura de crédito especial, mediante autorização do Poder Legislativo.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. Casos não previstos nesta Lei serão solucionados pelo Conselho Municipal de Política Cultural.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, em especial, as Leis Municipais n.º 5.388, de 20 de dezembro de 2002, e 6.691, de 29 de outubro de 2012.\nCachoeiro de Itapemirim - ES, 30 de setembro de 2019.\nVICTOR DA SILVA COELHO Prefeito Municipal LEI Nº 7729 MODIFICA A LEI Nº 7078, DE 01 OUTUBRO DE 2014 E DÁ OUTRAS PROVIDENCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\nArt. 1º O inciso XIV do artigo 3º, da Lei nº 7078, de 01 de outubro de 2014, passa a viger com a seguinte redação:\n\"Art. 3° (...) (...)\nXIV- propor a celebração de convênios ou consórcios públicos com outros Municípios, Entes e instituições no interesse do trabalho desenvolvido pelo PROCON para a defesa e educação do consumidor.\n(...)\"\nArt. 2º O parágrafo 2º do artigo 14, da Lei nº 7078, de 01 de outubro de 2014, passa a viger com a seguinte redação:\n\"Art. 14 (...) (...)\n§2º. O FMPDC constitui-se em Unidade Orçamentária, com autonomia administrativa e financeira, nos termos desta Lei, vinculado a Procuradoria-Geral do Município - PGM.\"\nArt. 3º O inciso IV do artigo 15, da Lei nº 7078, de 01 de outubro de 2014, passa a viger com a seguinte redação:\n\"Art. 15 (...) (...)\nIV- no custeio da modernização administrativa e física da Coordenadoria Executiva de Proteção e Defesa do Consumidor - PROCON, podendo ser adquiridos material de consumo, serviços, bens móveis e imóveis necessários para este fim;\n(...)\"\nArt. 4º Acrescenta o inciso XI, no artigo 15, da Lei nº 7078, de 01 de outubro de 2014, com a seguinte redação:\n\"Art. 15 (...) (...)\nXI- no custeio com locação de imóvel destinado a abrigar os trabalhos desenvolvidos pela Coordenadoria Executiva de Proteção e Defesa do Consumidor, objetivando melhorias quanto suas demandas e sua atuação junto ao consumidor.\n(...)\"\nArt. 5º Esta Lei entrará em vigor na data de sua publicação, revogadas disposições em contrário.\nCachoeiro de Itapemirim (ES), 30 de setembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.728, de 24 de setembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07757",
+   "short": "Lei 7757/2019",
+   "title": "Lei nº 7.757, de 10 de setembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/991",
+   "first_law": "lei-2019-07757",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-11",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/991/lei_7757.pdf",
+     "sha256": "43e7a796ce3f82f67e3df5a120dbe56e97232182cc40dd71582ffc5f58eb5cd9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7757 ESTABELECE CONCESSÕES ESPECIAIS AOS SERVIDORES E EMPREGADOS PÚBLICOS MUNICIPAIS E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei estabelece concessões especiais aos servidores e empregados públicos municipais do Município de Cachoeiro de Itapemirim.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica assegurado aos mencionados no artigo 1º o direito a um dia de folga na data de seu aniversário.\n§ 1º. É vedado o pagamento em pecúnia do dia de folga não gozado.\n§ 2º. Para fazer jus ao benefício, o servidor deverá informar sua pretensão à chefia imediata com 15 (quinze) dias de antecedência, no mínimo, sedo desnecessário requerimento do benefício no setor de Protocolo do Município.\n§ 3º. É da chefia imediata do servidor a responsabilidade pelo registro da folga no ponto eletrônico.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O inciso VIII, artigo 56 da Lei n° 4009, de 20 de dezembro de 1994, passa a vigorar com a seguinte redação:\n\"56 - Será considerado de efetivo exercício o afastamento em virtude de:\n(...)\nVIII - licença paternidade de 20 (vinte) dias consecutivos.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A licença-paternidade será concedida ao servidor público municipal que requeira o benefício no prazo de dois dias úteis após o nascimento ou a adoção e terá duração de vinte dias.\nParágrafo único. O disposto nesta Lei é aplicável a quem adotar ou obtiver guarda judicial para fins de adoção de criança de até doze anos de idade incompletos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica instituído o afastamento por 5 (cinco) dias a título de prêmio incentivo, ao servidor público municipal que, a partir da publicação desta Lei ou de seu posterior ingresso no serviço público municipal, não possuir uma só ausência ao serviço, tendo como referência o ano anterior trabalhado.\n§ 1º. Os 5 (cinco) dias deverão ser gozados seguidamente.\n§ 2º. Não interrompe o exercício, para os efeitos de concessão do prêmio incentivo, os afastamentos decorrentes de:\nI - licença maternidade, paternidade e casamento;\nII - luto nos termos do art. 56, inciso III, da Lei n° 4.009/94;\nIII - licença a servidor acidentado em serviço;\nIV - convocação para júri, serviço militar e outros serviços obrigatórios por lei;\nV - férias, férias prêmio e o dia de folga concedido ao servidor por ocasião de seu aniversário;\nVI - tempo de serviço do servidor colocado à disposição de outros órgãos;\nVII - ausência ao serviço por 1 (um) dia para doação de sangue;\nVIII - tempo de afastamento para pleito a cargo eletivo federal, estadual ou municipal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Não será permitido o acúmulo de prêmio incentivo.\n§ 1º. Os servidores que possuírem mais de 1 (um) vínculo no Município, farão jus ao benefício relativamente a cada um dos vínculos, desde que usufruídos concomitantemente.\n§ 2º. A concessão do benefício ocorrerá no intervalo de janeiro a dezembro de cada ano, o servidor deverá informar sua pretensão à chefia imediata, por escrito, com 15 (quinze) dias de antecedência.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O servidor e empregado público municipal poderá deixar de comparecer ao serviço sem prejuízo do salário:\nI - até 4 (quatro) horas, para acompanhar consultas médicas e exames complementares durante o período de gravidez de sua PODER EXECUTIVO MUNICIPAL VICTOR DA SILVA COELHO Prefeito Municipal JONAS NOGUEIRA DIAS JUNIOR Vice - Prefeito DIÁRIO OFICIAL DO MUNICÍPIO Prefeitura Municipal de Cachoeiro de Itapemirim Secretaria Municipal de Administração Rua Brahim Antônio Seder, 34 - 3° Andar - Centro Cachoeiro de Itapemirim - ES E-mail: pmci.diario.oficial@gmail.com Diário Oficial (28) 3522-4708 Cachoeiro de Itapemirim (ES), segunda-feira, 11 de novembro de 2019 DOM nº 5945 Página 7 Secretaria Municipal de Administração - SEMAD esposa ou companheira, limitada a 2 (duas consultas) médicas, com a apresentação da declaração de acompanhante emitido pelo médico assistente;\nII - até dois (02) dias a cada seis meses para acompanhar menor de 18 anos em consulta médica, com a apresentação da declaração de acompanhante emitido pelo médico assistente, em até 24 horas após a consulta.\nParágrafo único. Sem prejuízo do disposto nos incisos I e II é vedado ao município descontar as horas do servidor e empregado público municipal, sendo pai, mãe ou responsável legal, que tenha se ausentado do trabalho para acompanhar menor de 18 anos a consulta médica comprovada por atestado de comparecimento, permitida reposição das horas não trabalhadas até o limite de duas horas diárias.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O servidor e empregado público municipal poderá deixar de comparecer ao serviço até 4 (quatro) horas, sem prejuízo do salário, 1 (uma) vez por trimestre, para se dirigirem ao estabelecimento de ensino em que o filho estiver matriculado, de modo a inteirarem-se do processo de ensino-aprendizagem de cada filho, matriculado e com frequência escolar na educação infantil e no ensino fundamental.\nParágrafo único. A ausência no prazo estipulado no caput deverá ser comunicada à chefia imediata com antecedência mínima de 5 (cinco) dias, devendo ser justificado no registro de ponto eletrônico o seguinte: reunião de pais, com apresentação de declaração de comparecimento ao estabelecimento de ensino firmado pelo gestor escolar e na falta deste pela equipe pedagógica da escola.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Ao servidor ou empregado público municipal que comprovadamente tenha sob seus cuidados pessoa com deficiência que necessitem de seu atendimento direto será concedida redução da jornada de trabalho de 1 (uma) hora de sua carga horária cotidiana, sem prejuízo de remuneração e carreira, enquanto perdurar a dependência.\n§ 1º. Compreende-se como pessoa com deficiência aqueles que tem impedimento de longo prazo de natureza física, mental, intelectual ou sensorial, TGD (transtorno global de desenvolvimento) aqueles que apresentam quadro de alterações no desenvolvimento neuro-psicomotor, comprometimento nas relações sociais, na comunicação ou estereotipias motoras - autismo, síndrome de asperger, síndrome rett, transtorno desintegrativos da infância (psicoses) e transtornos invasivos sem outra especificação.\n§ 2º. Para fins de comprovação da deficiência mencionada no § 1º deste artigo faz-se necessária a perícia médica, a cargo do setor competente do serviço público municipal, baseada em exames, laudos, atestados e outros que puderem ser apresentados pelo interessado, que conclua pela necessidade de assistência.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. A redução da carga horária de que trata esta Lei dependerá de requerimento do servidor ou empregado público municipal, instruído com documentos que comprovem o vínculo familiar e a necessidade de assistência, conforme constatar o relatório social a ser emitido.\n§ 1º. Quando os pais ou responsáveis da pessoa com deficiência forem ambos servidores ou empregados públicos municipais, somente um deles poderá fazer uso da redução de carga horária em cada período requerido.\n§ 2º. A redução de que trata o caput será concedida pelo prazo máximo de 12 (doze) meses, podendo ser renovada, observado o disposto nos artigos 9º e 10 desta Lei.\n§ 3º. Cessará a redução da jornada, quando a perícia médica apontar a desnecessidade de assistência a ser prestada pelo interessado.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Durante o período de gozo da redução da carga horária o servidor e empregado público municipal abster-se-á de atividades remuneradas, sob pena de interrupção do benefício e responsabilização na forma da lei, inclusive restituição ao erário.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Após cada decênio de efetivo exercício, contados a partir da data de vigência desta Lei, o servidor poderá, no interesse da Administração, afastar-se do exercício do cargo efetivo, com a respectiva remuneração, por até três meses, para participar de curso de capacitação profissional.\n§ 1º. Os períodos de licença para participar de curso de capacitação de que trata o caput não são acumuláveis.\n§ 2º. As faltas injustificadas ao serviço retardarão a concessão da licença prevista neste artigo, na proporção de 1 (um) mês para cada falta.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. O número de servidores em gozo simultâneo de licença para capacitação não poderá ser superior a 1/3 (um terço) da lotação da respectiva unidade administrativa do órgão ou entidade.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Não estão alcançados pelas disposições da presente Lei os servidores contratados temporariamente, inclusive pelo regime de designação temporária, salvo quanto a concessão da licença paternidade.\n§ 1º. Os benefícios previstos nos artigos 5º e 12 desta Lei não se aplicam aos servidores comissionados.\n§ 2º. Aplicam-se aos os ocupantes do cargo de Agente Comunitário de Saúde e Agente de Combate de Endemias, as disposições previstas na presente Lei.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. As despesas decorrentes desta Lei correrão por dotação orçamentária própria.\nCachoeiro de Itapemirim (ES), segunda-feira, 11 de novembro de 2019 DOM nº 5945 Página 8 Secretaria Municipal de Administração - SEMAD\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Fica o Chefe do Poder Executivo autorizado a regulamentar por Decreto a forma de concessão dos benefícios tratados na presente Lei.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Revogam-se as disposições em contrário, na íntegra a Lei Municipal n° 6.598/2012, e em especial o artigo 3º da Lei Municipal n° 6.627/2012 e o artigo 5° da Lei Municipal n° 7.608/2018.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim-ES, 08 de novembro de 2019.\nVICTOR DA SILVA COELHO Prefeito Municipal LEI Nº 7758 REVOGA O INCISO II DO ARTIGO 1º DA LEI N° 7534/2017, ALTERADO PELA LEI N° 7574/2018, DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\nArt. 1° Fica revogado o inciso II do artigo 1º da Lei nº 7534, de 19 de dezembro de 2017, alterado pela Lei n° 7574, de 12 de julho de 2018.\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, ES, 08 de novembro de 2019.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO Nº 29.002 DISPÕE SOBRE DESIGNAÇÃO TEMPORÁRIA DE PROFESSORES, NO EXERCÍCIO DE 2019.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, tendo em vista o que consta do Memorando de Seq. n° 2-21547/2019, da SEME, RESOLVE:\nArt. 1° Designar temporariamente as professoras abaixo relacionadas, vinculadas à Secretaria Municipal de Educação, para atuarem nas Unidades de Ensino deste Município, com as respectivas cargas horárias e disciplinas discriminadas, nos períodos mencionados, de acordo com o Artigo 38 da Lei n° 3.995/94, fixando-lhes os vencimentos mensais estabelecidos em Lei.\nNome Cargo\nC.H.\nLocal de Atuação Início Témino C R I S T I A N E APARECIDA FELIS PEB-A IV 25 h/s Emeb Maria das Victórias Oliveira Andrade 31/10/19 20/12/19 SUSIANE RODRIGUES LIMA PEB-A IV 25 h/s Emeb Mário Augusto Rocha 04/11/19 20/12/19 ROSANA MENDES DE LIRIO SANTOS PEB-B IV 25 h/s Emeb Padre Gino Zatelli 05/11/19 20/12/19 DANIELLE SILVA MOREIRA PEB-B IV 25 h/s Emeb Prof. David Alberto Lóss 05/11/19 20/12/19 JOSILANE GUERRA OLIVEIRA GABRIELLI PEB-A IV 25 h/s Emeb Carim Tanure 06/11/19 20/12/19 VIVIANE GOMES DE OLIVEIRA ALMEIDA PEB-B IV 25 h/s Emeb Prof. David Alberto Lóss 07/11/19 20/12/19\nArt. 2° Revogam-se as disposições em contrário.\nCachoeiro de Itapemirim, 08 de novembro de 2019.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO N° 29.003 ALTERA DISPOSITIVO DO DECRETO N° 28.711, DE 12 DE JULHO DE 2019, QUE DISPÕE SOBRE A COMPOSIÇÃO DO CONSELHO MUNICIPAL DE ACOMPANHAMENTO E CONTROLE SOCIAL DO FUNDO DE MANUTENÇÃO E DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA E DE VALORIZAÇÃO DOS PROFISSIONAIS DA EDUCAÇÃO - FUNDEB.\nO Prefeito Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, tendo em vista o que consta do Memorando de Seq. n° 2-21573/2019, da SEME, DECRETA:\nArt. 1º O artigo 1°, inciso I, alínea \"c\", do Decreto n° 28.711, de 12 de julho de 2019, passa a vigorar com a seguinte redação:\n\"Art. 1° (...)\nI- Representantes do Poder Executivo Municipal (...)\nc)Titular: Humberto Matos Correia\nd) Suplente: (...) (...)\"\nArt. 2º Este Decreto entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 08 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.757, de 10 de setembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07739",
+   "short": "Lei 7739/2019",
+   "title": "Lei nº 7.739, de 10 de setembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/947",
+   "first_law": "lei-2019-07739",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-07",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/947/lei_7739.pdf",
+     "sha256": "b3141d70aa83b5d2f4aea4249cbf9ce6e713b80821942ede7bbd3f2d10dd03be",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7739/2019 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado Beco Público ROBSON SANTOS GRACELLI que, inicia-se na Rua Miguel Ferreira Queiroz e seu término e sem saída. Sequencial 3569, bairro Jardim Itapemirim.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 03 de outubro de 2019.\nALEXON SOARES CIPRIANO Presidente RESOLUÇÃO N° 391/2019 DENOMINA \"ESPAÇO CIDADÃO ATÍLIO VIVACQUA\" A ÁREA SITUADA NO TÉRREO DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRA PROVIDÊNCIAS.\nA MESA DIRETORA DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS, RESOLVE:\nArt. 1º Fica denominada \"ATÍLIO VIVACQUA\", a área localizada no térreo do Edifício Juarez Tavares Matta, que compreende a Escola do Legislativo, Ouvidoria Legislativa, Ouvidoria da Mulher, Ouvidoria Racial, Casa das Comunidades, Biblioteca e Plenarinho, situada no imóvel onde funciona a Câmara Municipal de Cachoeiro de Itapemirim.\nArt. 2º Esta Resolução entrará em vigor na data da sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 01 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.739, de 10 de setembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07724",
+   "short": "Lei 7724/2019",
+   "title": "Lei nº 7.724, de 10 de setembro de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/905",
+   "first_law": "lei-2019-07724",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-09-16",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/905/lei_7724.pdf",
+     "sha256": "5375bed0079500f57b03b61d571a21855718daf341a5f58076bb52394e93e5f6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7724 INSTITUI O PROGRAMA MUNICIPAL DE PARCERIAS PÚBLICO-PRIVADAS E CONCESSÕES DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS DISPOSIÇÕES GERAIS\nArt. 1º Fica instituído o Programa de Parceria Público-Privada e Concessões do Município de Cachoeiro de Itapemirim, com o objetivo de promover, fomentar, coordenar, disciplinar, regular e fiscalizar parcerias público-privadas no âmbito da Administração Pública Municipal.\nParágrafo único. Esta Lei se aplica aos órgãos da Administração Pública Direta e Indireta, aos fundos especiais e às demais entidades controladas direta ou indiretamente pelo Município de Cachoeiro de Itapemirim.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O contrato administrativo de parceria público-privada deve ser celebrado na modalidade de concessão administrativa ou patrocinada.\n§ 1º. Concessão patrocinada é a concessão de serviços públicos ou de obras públicas de que trata a Lei Federal nº 8.987, de 13 de fevereiro de 1995, quando envolver, adicionalmente à tarifa cobrada dos usuários contraprestação pecuniária do parceiro público ao parceiro privado.\n§ 2º. Concessão administrativa é o contrato de prestação de serviços de que a Administração Pública seja a usuária direta ou indireta, ainda que envolva execução de obra ou fornecimento e instalação de bens.\n§ 3º. Não constitui parceria público-privada a concessão comum, assim entendida a concessão de serviços públicos ou de obras públicas de que trata a Lei Federal nº 8.987, de 13 de fevereiro de 1995, quando não envolver contraprestação pecuniária do parceiro público ao parceiro privado.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As Parcerias Público-Privadas de que trata esta Lei são mecanismos de colaboração entre a Administração Pública Municipal e agentes do setor privado, e poderão ter como objeto todas as atividades que não sejam definidas normativamente como indelegáveis.\nParágrafo único. Fica a Administração Pública Municipal autorizada a contratar Parceria Público-Privada para a execução das seguintes atividades, sem a elas se limitar:\nI -Ciência, pesquisa e tecnologia;\nII - Pavimentação;\nIII - Rodovias;\nIV - Unidades de atendimento ao cidadão;\nV - Segurança pública;\nVI - Saneamento básico;\nVII - Resíduos sólidos;\nVIII - Educação, Saúde e Assistência Social;\nIX - Iluminação pública;\nX - Habitação;\nXI - Cultura, Turismo, Esporte e Lazer;\nXII - Execução de obra para alienação, locação ou arrendamento à Administração Pública Municipal;\nXIII - Construção ampliação, manutenção, reforma seguida da gestão de bens de uso público em geral;\nXIV - Energia;\nXV - Infraestrutura destinada à utilização pela Administração Pública;\nXVI - Urbanização e meio ambiente;\nPODER EXECUTIVO MUNICIPAL JONAS NOGUEIRA DIAS JUNIOR Vice - Prefeito DIÁRIO OFICIAL DO MUNICÍPIO Prefeitura Municipal de Cachoeiro de Itapemirim Secretaria Municipal de Administração Rua Brahim Antônio Seder, 34 - 3° Andar - Centro Cachoeiro de Itapemirim - ES E-mail: pmci.diario.oficial@gmail.com Diário Oficial (28) 3522-4708\nXVII - Agronegócio e agroindústria;\nXVIII - Transporte;\nXIX - Abrigos, terminais de passageiros e plataformas de logística;\nXX - Polos e condomínios industriais e/ou residenciais;\nXXI - Incubadora de empresas;\nXXII - Desenvolvimento de atividades e projetos voltados para área de pessoas com necessidades especiais;\nXXIII - Outras áreas públicas de interesse social ou econômico.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Programa de Parceria Público-Privado observará os seguintes princípios e diretrizes:\nI - Eficiência no cumprimento das suas finalidades, competitividade na prestação das atividades e sustentabilidade econômica de cada empreendimento;\nII - Respeito aos interesses e direitos do Poder Público, dos destinatários dos serviços e dos Agentes do Setor Privado incumbidos da sua execução;\nIII - Indelegabilidade das funções de regulação e do exercício de poder de polícia e de outras atividades exclusivas do Município;\nIV - Repartição objetiva dos riscos entre as partes;\nV - Transparência nos procedimentos e decisões;\nVI - Universalização do acesso a bens e serviços essenciais;\nVII - Responsabilidade fiscal na celebração e execução dos contratos;\nVIII - Responsabilidade social e ambiental na concepção e execução dos contratos;\nIX - Participação popular;\nX - Qualidade e continuidade na prestação dos serviços.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Observado o disposto no § 4º, do artigo 2º da Lei Federal nº 11.079/2004, de 30 de dezembro de 2004, é vedada a celebração de Parcerias Público-Privadas nos seguintes casos:\nI - Cujo o valor do contrato seja inferior a R$ 10.000.000,00 (dez milhões de reais);\nII - Cujo o período de prestação do serviço seja inferior a 05 (cinco) anos;\nIII - Que tenha, como único objeto, a terceirização de mão de obra, o fornecimento e a instalação de equipamentos ou a execução de obra pública.\n§ 1º. As concessões patrocinadas em que mais de 70% (setenta por cento) da remuneração do parceiro privado for paga pela Administração Pública Municipal dependerão de autorização legislativa específica.\n§ 2º. O prazo de vigência da Parceria Público-Provada (PPP), compatível com a amortização dos investimentos realizados, não poderá ser inferior a 05 (cinco) anos, nem superior a 35 (trinta e cinco) anos. Incluindo eventual prorrogação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA GESTÃO DO PROGRAMA DE PARCERIA PÚBLICO-PRIVADAS E CONCESSÕES\nArt. 6º A gestão do Programa de Parceria Público-Privadas e Concessões será realizada pelo Conselho Gestor, vinculado ao Gabinete do Chefe do Poder Executivo, que definirá as prioridades quanto à implantação, expansão, melhoria, gestão, ou exploração de bens, serviços, atividades, infraestruturas, estabelecimentos ou empreendimentos públicos.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Conselho Gestor do Programa Municipal de Parcerias Público-Privadas e Concessões (CGPPPC) será integrado pelos membros indicados dos seguintes órgãos, ou outros que os substituírem:\nI - Secretaria Municipal de Modernização e Análise de Custos - SEMMAC;\nII - Secretaria Municipal de Governo - SEMGOV;\nIII - Agência Municipal de Regulação dos Serviços Públicos Delegados de Cachoeiro de Itapemirim - AGERSA;\nIV - Secretaria Municipal de Fazenda - SEMFA;\nV - Procuradoria Geral do Município - PGM;\nVI - Secretaria Municipal relacionada ao objeto do projeto da parceria.\n§ 1º. A Secretaria Municipal relacionada, prevista no inciso V deste artigo, será definida pelo Conselho Gestor do Programa Municipal de Parcerias Público-Privadas e Concessões (CGPPPC), quando do início da análise de viabilidade do projeto.\n§ 2º. A Presidência do Conselho será exercida por ato próprio do Chefe do Poder Executivo.\n§ 3º. O Presidente do Conselho Gestor do Programa Municipal de Parcerias Público-Privadas e Concessões (CGPPPC) proferirá o voto de desempate, quando for o caso.\n§ 4º. Aos membros do Conselho Gestor do Programa Municipal de Parcerias Público-Privadas e Concessões (CGPPPC) é vedado:\nI - Exercer o direito de voz e voto em qualquer ato ou matéria objeto da Parceria Público-Privada (PPP) ou Concessão em que tiver interesse pessoal conflitante, cumprindo-lhe cientificar os demais membros do Conselho Gestor do Programa Municipal de Parcerias Público-Privadas e Concessões (GCPPPC) de seu impedimento.\nII - Valer-se de informação sobre projeto de Parceria Público-Privada (PPP) ainda não divulgado para obter vantagem, para si ou para terceiros.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Caberá ao Conselho Gestor do Programa Municipal de Parcerias Público-Privadas (GCPPPC):\nI - Gerenciar o Programa Municipal de Parcerias Público-Privadas e Concessões;\nII - Aprovar projetos de Parcerias Público-Privadas e Concessões;\nIII - Recomendar ao Chefe do Poder Executivo a inclusão de projeto no Programa Municipal de Parcerias Público-Privadas e Concessões, observados critérios de aprovação previstos nesta Lei;\nIV - Acompanhar permanentemente o desenvolvimento de projetos de Parcerias Públicas-Privadas ou de Concessões, avaliando a sua eficiência por meio de critérios objetivos previamente definidos;\nV - Elaborar e aprovar seu Regimento Interno;\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Caberá ainda ao Conselho Gestor do Programa Municipal de Parcerias Público-Privadas e Concessões (CGPPPC), na forma estabelecida em seu regimento.\nI - Definir as prioridades e supervisionar as atividades do Programa;\nII - Criar grupos técnicos de trabalho que ficarão responsáveis pelo acompanhamento dos contratos de Parcerias Público-Privadas ou Concessões;\nIII - Quando necessário, criar uma comissão especial que ficará responsável pelo acompanhamento do contrato no que se refere ao seu equilíbrio econômico-financeiro;\nIV - Efetuar a avaliação geral do Programa, sem prejuízo do acompanhamento individual de cada projeto;\nV - Expedir resoluções necessárias ao exercício de sua competência;\nVI - Submeter os projetos de Parcerias Público-Privadas à consulta pública, conforme regulamento.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O Conselho Gestor do Programa Municipal de Parcerias Público-Privadas e Concessões (CGPPPC) aprove os projetos, respeitará as seguintes condições para a aprovação dos projetos.\nI - a demonstração de efetivo interesse público, considerando a natureza, relevância e valor de seu objeto, bem como o caráter prioritário da respectiva execução;\nII - a elaboração de estudo técnico de sua viabilidade, mediante demonstração das metas e resultados a serem atingidos, prazos de execução e de amortização do capital investido;\nIII - a demonstração de viabilidade dos indicadores de desempenho a serem adotados;\nIV - a indicação da origem dos recursos para a implantação e manutenção do projeto.\nParágrafo único. A decisão do Conselho Gestor do Programa Municipal de Parcerias Público-Privadas e Concessões (CGPPPC) constará em ata, que será publicada no Diário Oficial do Município.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA LICITAÇÃO E DOS CONTRATOS DE PARCERIA PÚBLICO-PRIVADA\nArt. 11. Os contratos de Parceria Público-Privada (PPP) se regerão pelo disposto nesta Lei, nas Leis Federais correspondentes, pelas normas gerais do regime de concessão e permissão de serviços públicos, atos do Chefe do Executivo Municipal, e, subsidiariamente no que couber, pelas normas gerais de licitações e contratos administrativos.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Nos termos da legislação federal e normas correlatas aplicáveis às Parcerias Público-Privadas, os respectivos contratos deverão prever, dentre outras, as seguintes cláusulas:\nI - o seu prazo de vigência;\nII - as penalidades aplicáveis à Administração Pública e ao parceiro privado em caso de inadimplemento contratual;\nIII - a repartição objetiva de riscos entre as partes;\nIV - as formas de remuneração do parceiro privado, bem assim de atualização dos valores contratuais;\nV - os mecanismos para a preservação da atualidade da prestação dos serviços;\nVI - o cronograma de execução do objeto contratual, bem como os critérios objetivos de avaliação de desempenho a serem utilizados;\nVII - a prestação, pelo parceiro privado, de garantias de execução suficientes e compatíveis com os ônus e riscos envolvidos;\nVIII - os mecanismos de garantia de pagamento da contraprestação pecuniária do parceiro privado;\nIX - o cronograma e os marcos para o repasse, ao parceiro privado, das parcelas do aporte de recursos, se for o caso;\nX - as metas e os resultados a serem atingidos, bem como a indicação dos critérios de avaliação e desempenho a serem utilizados;\nXI - Outros documentos necessários, descritos em legislações próprias do município.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DA REMUNERAÇÃO DO PARCEIRO PRIVADO / CONTRAPRESTAÇÃO DA ADMINISTRAÇÃO PÚBLICA\nArt. 13. A remuneração do parceiro privado / contraprestação da Administração Pública, observada a legislação aplicável, poderá advir da utilização isolada ou combinada das seguintes alternativas:\nI - tarifas cobradas dos usuários;\nII - pagamento com recursos orçamentários;\nIII - cessão de créditos da Administração Pública Municipal, excetuados aqueles relativos a tributos;\nIV - cessão de direitos relativos à exploração comercial de bens públicos materiais ou imateriais;\nV - transferência de bens móveis e imóveis, observada a legislação pertinente;\nVI - títulos da dívida pública, emitidos com observância à legislação aplicável;\nVII - aporte de recursos públicos, nos termos da legislação federal vigente;\nVIII - outras receitas alternativas, complementares, acessórias, ou de projetos associados.\n§ 1º. Ressalvada a hipótese de aporte de recursos públicos, a remuneração do parceiro privado dar-se-á somente a partir do momento em que o objeto contratado for disponibilizado, ainda que parcialmente.\n§ 2º. O contrato de Parceria Público-Privada (PPP) poderá prever o pagamento, ao parceiro privado, de remuneração variável vinculada ao seu desempenho, conforme metas e padrões de qualidade e disponibilidade previamente definidos.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "## CAPÍTULO V DAS GARANTIAS\nArt. 14. As obrigações pecuniárias contraídas pela Administração Pública Municipal no âmbito de contratos de Parceria Público-Privada (PPP) poderão ser garantidas mediante:\nI - vinculação de receitas, observado o disposto no inciso IV, do artigo 167, da Constituição Federal;\nII - instituição ou utilização de fundos especiais previstos em lei;\nIII - contratação de seguro-garantia com companhias seguradoras que não sejam controladas pelo Poder Público;\nIV - garantia prestada por organismos internacionais ou instituições financeiras que não sejam controladas pelo Poder Público;\nV - garantias prestadas por fundo garantidor ou ente público criado para essa finalidade;\nVI - outros mecanismos admitidos em lei.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DO FUNDO GARANTIDOR\nArt. 15. Fica criado o Fundo Garantidor de Parcerias Público-Privadas e Concessões do Município (FGPPPC), entidade contábil sem personalidade jurídica, com o objetivo de dar sustentação financeira aos contratos de concessão administrativa e patrocinada de que trata esta Lei, firmados pela Administração Pública Municipal Direta ou Indireta.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. O Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP) será gerido pelo Conselho Gestor do Programa Municipal de Parcerias Público-Privadas e Concessões (CGPPPC), o qual terá poderes para contratar instituição financeira que administrará o Fundo, consoante termos e condições previamente definidos em Regulamento, sendo que os recursos existentes no Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP) servirão para garantir o pagamento das obrigações pecuniárias assumidas pela Administração Pública Municipal no âmbito das Parcerias Público-Privadas, conforme vier a ser estabelecido nos contratos respectivos.\n§ 1º. Os recursos do Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP) serão depositados em conta especial da instituição financeira de que trata o caput deste artigo.\n§ 2º. Caberá à instituição financeira contratada pelo Conselho Gestor do Programa Municipal de Parcerias Público-Privadas e Concessões (CGPPP) zelar pela manutenção da rentabilidade e da liquidez do Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP), conforme determinações estabelecidas em regulamento.\n§ 3º. Deverá a instituição financeira remeter ao Conselho Gestor do Programa Municipal de Parcerias Público-Privadas e Concessões (CGPPP), com periodicidade semestral, relatórios gerenciais das ações, da evolução patrimonial, das demonstrações contábeis, da rentabilidade e da liquidez do Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP) e dos demais fatos relevantes.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Consideram-se recursos do Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP):\nI - os ativos financeiros de propriedade da Administração Pública Municipal, repassados ao Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP);\nII - os ativos não-financeiros, dentre os quais bens móveis e imóveis, repassados ao Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP), conforme definido em Regulamento;\nIII - os títulos da dívida pública emitidos na forma da legislação aplicável;\nIV - as doações, os auxílios, as contribuições e os legados destinados ao Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP);\nV - os rendimentos provenientes de depósitos bancários e aplicações financeiras do Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP);\nVI - recursos de royalties oriundos da exploração de petróleo e gás Cachoeiro de Itapemirim (ES), segunda-feira, 16 de setembro de 2019 DOM nº 5906 Página 10 natural devidos ao Município, observada a legislação aplicável;\nVII - doações, auxílios, as contribuições e os legados destinados ao Fundo;\nVIII - recursos de outros fundos municipais, desde que as leis que os regulamentem assim permitam;\nIX - outros bens e direitos, de titularidade direta ou indireta da Administração Pública Municipal, repassados ao Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP), inclusive recursos federais.\nParágrafo único. Os bens e direitos transferidos ao Fundo serão avaliados por órgão especializado, que deverá apresentar laudo fundamentado, com indicação dos critérios de avaliação adotados e instruído com os documentos relativos aos bens avaliados.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. O Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP), por meio da instituição financeira contratada para administrar a conta especial, operará a liberação de recursos para os parceiros privados no caso de inadimplemento da Administração Pública Municipal.\n§ 1º. As condições para a liberação e utilização dos recursos do Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP) serão estabelecidas nos contratos de Parceria Público-Privada (PPP), firmados nos termos da Lei.\n§ 2º. O Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP) poderá prestar garantias mediante a contratação de instrumentos disponíveis em mercado.\n§ 3º. Naqueles contratos em que figurar como garantidor, o Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP) é obrigado a honrar os pagamentos indevidamente não adimplidos pela Administração Pública Municipal.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. A dissolução do Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP) ficará condicionada à prévia quitação da totalidade dos débitos garantidos, ou, então, à liberação das garantias pelos credores, e terá a sua forma definida por Decreto do Poder Executivo.\nParágrafo único. Dissolvido o Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP), o seu patrimônio retornará aos entes que integralizaram os respectivos recursos.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. O prazo de vigência do Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP) é indeterminado.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. O regulamento do Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP) será veiculado por meio de Decreto do Poder Executivo.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. As despesas decorrentes do Fundo Garantidor de Parcerias Público-Privadas do Município (FGPPP) correrão por conta de dotação orçamentária própria.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DAS DISPOSIÇÕES FINAIS\nArt. 23. Poderão figurar como contratantes nas Parcerias Público-Privadas as entidades do Município de Cachoeiro de Itapemirim a quem a Lei, o regulamento ou o estatuto confira a titularidade dos bens ou serviços objeto da contratação, incluindo autarquias, fundações instituídas ou mantidas pelo Município, empresas públicas e sociedades de economia mista.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. O poder executivo regulamentará a presente lei no prazo de cento e vinte dias a contar da data de sua publicação.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. Revogam-se todas as disposições em contrário, em especial a Lei n° 4.970, de 17 de abril de 2000.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 13 de setembro de 2019.\nDECRETO N° 28.857 DISPÕE SOBRE A COMPOSIÇÃO DE COMITÊ GESTOR DA ESTRATÉGIA BIM-CI (CGBIM-CI) INSTITUIDO PELO DECRETO N° 28.831, DE 03 DE SETEMBRO DE 2019, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Prefeito Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, RESOLVE:\nArt. 1° Designar os membros abaixo relacionados para compor a Comitê Gestor da Estratégia BIM-CI (CGMBIM-CI), conforme dispõe o artigo 5° do Decreto n° 28.831, de 03/09/2019, sendo eles os seguintes:\nI - Waldinar Fortes Marques - SEMMAC;\nII - Sara Nazareth Barra - SEMMAC;\nIII - Elias Carneiro Sartori - SEMO;\nIV - Márcio Antonio Magalhães - SEMSET ;\nV - Jonei Santos Petri - SEMDURB;\nVI - Cristina Alacrino Machado Barboza - SEMFA;\nVII - Elcio Paes de Sá Neto - DATACI.\n§ 1º. O Comitê Gestor será presidido pelo servidor Waldinar Fortes Marques podendo ser substituído nos casos de impedimento e vacância pela servidora Sara Nazareth Barra.\n§ 2º. O Comitê Gestor ora instituído se reunirá, ordinariamente, por convocação de seu Presidente ou a pedido da maioria de seus membros, conforme preceitua o artigo 7° do Decreto n° 28.831, de 03/09/2019.\nArt. 2° Este Decreto entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 13 de setembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.724, de 10 de setembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07730",
+   "short": "Lei 7730/2019",
+   "title": "Lei nº 7.730, de 20 de agosto de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/931",
+   "first_law": "lei-2019-07730",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-02",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/931/lei_7730.pdf",
+     "sha256": "40b651647ef978157ac3961f9459f4fd936814c6601459a395deec2a335da193",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7730/2019 DISPÕE SOBRE A DENOMINAÇÃO DA FEIRA DA BONDADE DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada \"Feira da Bondade Eloíza Borges Valadão\", o evento beneficente realizado no município de Cachoeiro de Itapemirim/ES, em reconhecimento pelos bons e relevantes serviços prestados.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A divulgação do evento em todos os tipos de mídias, deverá ser mencionado a denominação acima.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 30 de setembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.730, de 20 de agosto de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

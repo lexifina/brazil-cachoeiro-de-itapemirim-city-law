@@ -1,0 +1,2024 @@
+{
+ "country": {
+  "code": "BR-ES-CACHOEIRO-DE-ITAPEMIRIM",
+  "name": "Cachoeiro de Itapemirim",
+  "slug": "brazil-cachoeiro-de-itapemirim-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cachoeiro de Itapemirim (SAPL)",
+   "email": "sapl@cachoeirodeitapemirim.es.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cachoeiro de Itapemirim, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cachoeirodeitapemirim.es.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cachoeiro de Itapemirim, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Cachoeiro de Itapemirim, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cachoeirodeitapemirim.es.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "27 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2018-07664": {
+   "label": "Lei nº 7.664, de 27 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM - ES.(RUA LUÍSA MAHIN, VIA LOCAL Nº 20 DO LOTEAMENTO LIBERDADE, BAIRRO MARBRASA).",
+   "kind": "law",
+   "enacted": "2018-12-27",
+   "published": "2019-01-02",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/717",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07654": {
+   "label": "Lei nº 7.654, de 26 de dezembro de 2018",
+   "title": "DISPÕE SOBRE AS NORMAS DE CONDUTA DOS SERVIDORES DA GUARDA CIVIL MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-12-26",
+   "published": "2018-12-27",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/703",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07650": {
+   "label": "Lei nº 7.650, de 19 de dezembro de 2018",
+   "title": "DISPÕE SOBRE AS DIRETRIZES PARA ELABORAÇÃO DA LEI ORÇAMENTÁRIA PARA O EXERCÍCIO FINANCEIRO DE 2019 E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-12-19",
+   "published": "2018-12-21",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/696",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07647": {
+   "label": "Lei nº 7.647, de 19 de dezembro de 2018",
+   "title": "DENOMINA LOGRADOURO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS. FICA DENOMINADA RUA ENEAS ÂNGELO DOS REIS A RUA PROJETADA III SEQ. 2263,QUE INICIA SE NA RUA IDALINA BOLOGNINI LIMA,COM SEU TÉRMINO SEM SAÍDA ,NO BAIRRO GILSON CARONE (CONFORME CROQUI),NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM,ESTADO DO ESPÍRITO SANTO.",
+   "kind": "law",
+   "enacted": "2018-12-19",
+   "published": "2018-12-27",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/705",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07646": {
+   "label": "Lei nº 7.646, de 19 de dezembro de 2018",
+   "title": "ALTERA A REDAÇÃO DO ANEXO I DO CAPÍTULO I DA LEI 5.445 DE 02 DE JULHO DE 2003.",
+   "kind": "law",
+   "enacted": "2018-12-19",
+   "published": "2018-12-27",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/704",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07644": {
+   "label": "Lei nº 7.644, de 18 de dezembro de 2018",
+   "title": "DISPÕES SOBRE ALTERAÇÕES NA LEI Nº 6910 DE 20 DE DEZEMBRO DE 2013, QUE TRATA DA REESTRUTURAÇÃO DO REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DOS SERVIDORES DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, INSTITUÍDO PELA LEI Nº 4501 DE 25 DE MARÇO DE 1998 E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-12-18",
+   "published": "2018-12-20",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/689",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07643": {
+   "label": "Lei nº 7.643, de 17 de dezembro de 2018",
+   "title": "REGULAMENTA A GESTÃO DA ILHA DO MEIRELLES POR PARTE DO MUNICÍPIO DE CACHOEIRO, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-12-17",
+   "published": "2018-12-19",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/688",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07642": {
+   "label": "Lei nº 7.642, de 14 de dezembro de 2018",
+   "title": "DISPÕE SOBRE A ALTERAÇÃO DOS ARTIGOS 22,23,24,25 E 27 DA LEI Nº 7227, DE 02 DE JULHO DE 2015 - CÓDIGO MUNICIPAL DE POSTURAS DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2018-12-14",
+   "published": "2018-12-18",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/687",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07640": {
+   "label": "Lei nº 7.640, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS. (RUA VILARINO PIRES DE ALMEIDA, SEM SAÍDA E INICIANDO NA AVENIDA ANTÔNIO ALVES, BAIRRO SÃO LUCAS).",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/680",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07639": {
+   "label": "Lei nº 7.639, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS. (RUA NELSON MANOEL BOVIAL, SEM SAÍDA E INICIANDO NA RUA JOÃO BRANDÃO, BAIRRO AGOSTINHO SIMONATO).",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/679",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07638": {
+   "label": "Lei nº 7.638, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS. DENOMINA O BECO MARIA DA CONCEIÇÃO MAGEFESTE NO BAIRRO NOSSA SENHORA DE FÁTIMA.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/678",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07637": {
+   "label": "Lei nº 7.637, de 6 de dezembro de 2018",
+   "title": "DISPÕE SOBRE DENOMINAÇÃO DE VIA PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS.(RUA JACY HENRIQUE DA SILVA).",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/677",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07636": {
+   "label": "Lei nº 7.636, de 6 de dezembro de 2018",
+   "title": "DENOMINA LOGRADOURO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS. (RUA DIVA CANDIDA PIM A RUA PROJETADA SEQUENCIAL 2943) NO BAIRRO FERROVIÁRIOS.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/676",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07635": {
+   "label": "Lei nº 7.635, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA AMBRÓSIO CARLOS PIROVANI, HOJE RECONHECIDA COMO RUA PROJETADA 06, NO BAIRRO BOA VISTA.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/675",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07634": {
+   "label": "Lei nº 7.634, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA SÉRGIO SAMPAIO, A VIA LOCAL NÚMERO 16 DO LOTEAMENTO LIBERDADE,LOCALIZADO NO BAIRRO MARBRASA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/674",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07633": {
+   "label": "Lei nº 7.633, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA MARIA DA PENHA, A VIA LOCAL NÚMERO 15 DO LOTEAMENTO LIBERDADE,LOCALIZADO NO BAIRRO MARBRASA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/673",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07632": {
+   "label": "Lei nº 7.632, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA CELINA GUIMARÃES VIANA, A VIA LOCAL NÚMERO 14 DO LOTEAMENTO LIBERDADE,LOCALIZADO NO BAIRRO MARBRASA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/672",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07631": {
+   "label": "Lei nº 7.631, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA DORA VIVACQUA, A VIA LOCAL NÚMERO 13 DO LOTEAMENTO LIBERDADE,LOCALIZADO NO BAIRRO MARBRASA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/671",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07630": {
+   "label": "Lei nº 7.630, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA JOANA D'ARC, A VIA LOCAL NÚMERO 12 DO LOTEAMENTO LIBERDADE,LOCALIZADO NO BAIRRO MARBRASA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/670",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07629": {
+   "label": "Lei nº 7.629, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA NELSON MANDELA, A VIA LOCAL NÚMERO 11 DO LOTEAMENTO LIBERDADE,LOCALIZADO NO BAIRRO MARBRASA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/669",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07628": {
+   "label": "Lei nº 7.628, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA MAHATMA GANDHI, A VIA LOCAL NÚMERO 10 DO LOTEAMENTO LIBERDADE,LOCALIZADO NO BAIRRO MARBRASA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/668",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07627": {
+   "label": "Lei nº 7.627, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA FREI CANECA, A VIA LOCAL NÚMERO 09 DO LOTEAMENTO LIBERDADE,LOCALIZADO NO BAIRRO MARBRASA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/667",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07626": {
+   "label": "Lei nº 7.626, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA MARTIN LUTHER KING, A VIA LOCAL NÚMERO 08 DO LOTEAMENTO LIBERDADE,LOCALIZADO NO BAIRRO MARBRASA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/666",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07625": {
+   "label": "Lei nº 7.625, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA PAULO FREIRE, A VIA LOCAL NÚMERO 07 DO LOTEAMENTO LIBERDADE,LOCALIZADO NO BAIRRO MARBRASA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/665",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07624": {
+   "label": "Lei nº 7.624, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA MADRE TERESA DE CALCUTÁ, A VIA LOCAL NÚMERO 06 DO LOTEAMENTO LIBERDADE,LOCALIZADO NO BAIRRO MARBRASA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/664",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07623": {
+   "label": "Lei nº 7.623, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA OSKAR SCHINDLER, A VIA LOCAL NÚMERO 05 DO LOTEAMENTO LIBERDADE,LOCALIZADO NO BAIRRO MARBRASA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/663",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2018-07622": {
+   "label": "Lei nº 7.622, de 6 de dezembro de 2018",
+   "title": "DENOMINA VIA PÚBLICA RUA MARIA QUITÉRIA, A VIA LOCAL NÚMERO 04 DO LOTEAMENTO LIBERDADE,LOCALIZADO NO BAIRRO MARBRASA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2018-12-06",
+   "published": "2018-12-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/662",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2018-07664",
+   "short": "Lei 7664/2018",
+   "title": "Lei nº 7.664, de 27 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/717",
+   "first_law": "lei-2018-07664",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-01-02",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/717/7664.pdf",
+     "sha256": "bc9c02e9c837735259356c6f74f181ca8c0a0996cc877ff54f4b2e1ea300258f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7664/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM - ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"LUÍSA MAHIN\", a via local número 20 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º- Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim-ES, 27 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Vereador LEI Nº 7665/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM - ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º- Fica denominada como Rua \"VINÍCIUS DE MORAES\", a VIA COLETORA Nº 01 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º- Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim-ES, 27 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Vereador LEI Nº 7666/2018 INSTITUI NO ÂMBITO DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES, A \"SEMANA MUNICIPAL DE PROJETOS EDUCACIONAIS RELACIONADOS A CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL\", E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica instituído no âmbito do Município de Cachoeiro de Itapemirim - ES, a Semana de Projetos Educacionais sobre a Constituição da República Federativa do Brasil, a ser realizada na semana que envolve as comemorações da Proclamação da República - 15 de novembro, envolvendo a comunidade de pais, alunos, professores e o público em geral.\nArt. 2º - Os projetos educacionais relacionados a Constituição Brasileira poderão ser apresentados e organizados na forma de:\na) Debates;\nb) Palestras;\nc) Leituras e interpretações (da própria Constituição da República, livros, reportagens, periódicos, charges, pinturas, peças teatrais, vídeos, entre outros materiais e atividades elaboradas pela instituição de ensino), no intuito de promover e disseminar a normatização de direitos e deveres da Carta Magna do Brasil.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Não ocorrerão despesas resultantes da execução desta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 27 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.664, de 27 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07654",
+   "short": "Lei 7654/2018",
+   "title": "Lei nº 7.654, de 26 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/703",
+   "first_law": "lei-2018-07654",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-27",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/703/lei_7654.pdf",
+     "sha256": "329dbc63d5ad84e7a1f641300a33f2614353333e3b1c2895a5ed8b7705ccee9a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7654 DISPÕE SOBRE AS NORMAS DE CONDUTA DOS SERVIDORES DA GUARDA CIVIL MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA e PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º As Normas de Conduta dos servidores da Guarda Civil Municipal de Cachoeiro de Itapemirim, instituído por esta Lei, tem a finalidade de tipificar as infrações disciplinares, regular as sanções administrativas e os processos correspondentes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS INFRAÇÕES DISCIPLINARES INTERNAS\nArt. 2º As infrações disciplinares internas são aquelas que agridem a organização do serviço prestado pela Guarda Municipal e a credibilidade da instituição.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São infrações disciplinares internas:\nI - apresentar-se para o serviço com atraso acima de 15 minutos;\nII - utilizar em serviço uniforme ou equipamento diferente daquele que tenha sido designado;\nIII - permutar serviço sem autorização;\nIV - deixar de se apresentar à sede da Guarda Civil Municipal de Cachoeiro de Itapemirim, quando convocado, extraordinariamente, estando de folga, quando houver iminência ou perturbação de ordem pública;\nV - apresentar-se ao serviço com uniforme em desalinho ou sem asseio;\nVI - usar palavras de baixo calão para com superior, subordinado e igual;\nVII - usar linguagem injuriosa em comunicação oficial ou atos semelhantes;\nVIII - ignorar ordens administrativas externadas pelos meios de comunicação oficial da guarda;\nIX - deixar de trazer consigo identificação funcional da Guarda Civil Municipal de Cachoeiro de Itapemirim e respectiva cédula de identidade, desde que tenha sido devidamente fornecida pela municipalidade;\nX - deixar de comunicar ao superior imediato, no prazo de 24 (vinte e quatro) horas, quando o outro não lhe for determinado:\na) as ordens que tiver recebido sobre pessoas ou material;\nb) as ocorrências policiais;\nc) estragos ou extravios de qualquer material, avarias e/ou defeitos nas viaturas da Guarda Civil Municipal de Cachoeiro de Itapemirim que tenha sob sua responsabilidade;\nXI - deixar de apresentar-se no prazo determinado:\na) à autoridade competente no caso de requisição, para depor ou prestar declarações;\nb) no local determinado por superior hierárquico.\nXII - não ter o devido zelo com o material que lhe tiver sido confiado;\nXIII - usar no uniforme, insígnias de sociedade particular, associação religiosa, política, esportiva ou quaisquer outras não regulamentadas;\nXIV - trajar uniforme quando de folga;\nXV - deixar de manter em dia os seus assentamentos e o de sua família na Secretaria Municipal de Defesa Social;\nXVI - deixar de atender a reclamação justa de subordinado ou impedi-lo de recorrer ao superior hierárquico, sempre que a intervenção deste se tornar indispensável;\nXVII - deixar de prestar as informações que lhe competirem;\nXVIII - deixar de sindicar infração que tenha conhecimento;\nXIX - esquivar-se de satisfazer compromisso ético decorrente de suas funções;\nXX - deixar de comunicar ao superior hierárquico, faltas graves ou crimes de que tiver conhecimento;\nXXI - ingerir bebida alcoólica e/ou outras drogas ilícitas, estando uniformizado;\nXXII - introduzir ou tentar introduzir bebida alcoólica e/ou outras drogas ilícitas nas dependências da Guarda Civil Municipal de Cachoeiro de Itapemirim ou em repartição pública;\nXXIII - trabalhar mal intencionalmente, desde que devidamente comprovado;\nXXIV - concorrer para discórdia ou desavença entre integrantes da Guarda Civil Municipal de Cachoeiro de Itapemirim;\nXXV - divulgar decisões, despacho, ordem ou informação antes de publicadas pelo comando da Guarda Civil Municipal de Cachoeiro de Itapemirim;\nXXVI - ofender colegas com palavras ou gestos, ou que afronte a moral e os bons costumes;\nXXVII - exercer atividade incompatível com suas atribuições;\nXXVIII - emprestar a pessoas estranhas a Guarda Civil Municipal de Cachoeiro de Itapemirim, distintivo, peça do uniforme, equipamento ou qualquer material pertencente à mesma sem a devida autorização;\nXXIX - deixar que se extravie, deteriore ou estrague material da Guarda Civil Municipal de Cachoeiro de Itapemirim, bem como, bens, serviços e instalações públicas municipais, sob sua guarda, vigilância ou responsabilidade, ressalvadas as deteriorações inerentes a utilização do material, bem como as que ocorreram, acidentalmente, no exercício da função;\nXXX - deixar de cumprir ou de fazer cumprir normas regulamentares na esfera de suas atribuições.\nXXXI - deixar de comunicar ao superior imediato qualquer transgressão disciplinar praticada por integrante do efetivo da Guarda Civil Municipal de Cachoeiro de Itapemirim;\nXXXII - portar-se inconvenientemente em solenidades, reuniões ou ambientes de convívio social;\nXXXIII - afastar-se do posto de vigilância ou de qualquer lugar em que se deva achar por força de ordem, salvo por motivo justo;\nXXXIV - falar sem o devido respeito às Autoridades Civis, Militares e Eclesiásticas;\nXL - permitir a permanência de pessoas estranhas ao serviço em local que isso seja vedado, assim como dar carona em viatura a pessoa estranha aos quadros da guarda, salvo se expressamente autorizado por superior hierárquico;\nXLI - entreter-se ou preocupar-se com atividades estranhas ao serviço durante as horas de trabalho;\nXLII - dirigir-se ou referir-se a superior hierárquico de modo desrespeitoso;\nXLIII - retirar, sem permissão, documento, livro ou objeto existente na repartição ou local de trabalho;\nXLIV - deixar de assumir a responsabilidade de seus atos ou dos subordinados que agirem em cumprimento de suas ordens;\nXLV - apropriar-se de material da Guarda Civil Municipal de Cachoeiro de Itapemirim para uso particular;\nXLVI - faltar à verdade, desde que devidamente comprovado;\nXLVII - apresentar comunicação ou representação com fundamento falso;\nXLVIII - aconselhar para que não seja cumprida ordem legal, ou seja, retardada a sua execução;\nXLIX - divulgar notícias falsas em prejuízo da ordem e da disciplina ou do bom nome da Guarda Civil Municipal de Cachoeiro de Itapemirim;\nL - fazer propaganda político partidária em dependência da Guarda Civil Municipal de Cachoeiro de Itapemirim ou estando uniformizado;\nLI - utilizar-se do anonimato para quaisquer fins;\nLII - introduzir ou distribuir, ou tentar fazê-lo, em dependência da Guarda Civil Municipal de Cachoeiro de Itapemirim, ou em lugar público, estampas e publicações que atentem contra a disciplina, moral ou bons costumes;\nLIII - deixar de assegurar, sempre que possível, a integridade física das pessoas a quem houver dado ordem de prisão em flagrante delito;\nLIV - ameaçar superior hierárquico, com palavras ou gestos;\nLV - recusar-se a cumprir ordem legal de superior hierárquico;\nLVI - aliciar, ameaçar ou coagir parte, testemunha ou perito que funcione em processo administrativo ou judicial;\nLVII - disparar arma por imprudência, negligência, imperícia;\nLVIII - dirigir veículo da Guarda Civil Municipal de Cachoeiro de Itapemirim com imprudência, negligência, imperícia, ressalvadas as exceções previstas no Código de Trânsito Brasileiro;\nLIX - prestar serviço particular de segurança privado ou participar de empresa que preste referido serviço como sócio;\nLX - cometer ato incompatível com a dignidade e o decoro do cargo de Guarda Civil Municipal causando grave prejuízo à credibilidade da instituição.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DAS INFRAÇÕES DISCIPLINARES EXTERNAS\nArt. 4º As infrações disciplinares externas são aquelas cometidas na relação \"guarda-cidadão\" e ofendem direitos fundamentais garantidos aos membros da comunidade em especial os direitos à liberdade, integridade física e psicológica e o direito à intimidade.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º São infrações disciplinares externas:\nI - Usar palavras de baixo calão no exercício da função;\nII - Linguagem ofensiva no exercício da função;\nIII - Abuso de autoridade;\nIV - Uso excessivo ou desnecessário da força.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DAS PENALIDADES\nArt. 6º São penas disciplinares para infrações internas:\nI - Repreensão;\nII - Multa;\nIII - Suspensão sem vencimentos;\nIV - Destituição de função;\nV - Demissão;\nVI - Cassação de aposentadoria ou disponibilidade.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Para efeito da aplicação das penas previstas no Art. 6º desta Lei, as infrações deverão obedecer à seguinte classificação:\nI - natureza leve, as previstas nos incisos I ao VII;\nII - natureza média, as previstas nos incisos VIII ao XVI;\nIII - natureza grave, as previstas nos incisos XVII ao LII;\nIV - natureza gravíssima, as previstas nos incisos LIII a LX.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º São penas disciplinares para infrações externas:\nI - Advertência;\nII - Suspensão sem vencimento;\nIII - Demissão.\n§ 1º. A aplicação das penas previstas nos incisos I e II deste artigo será cumulada com avaliação psicológica e curso de reciclagem funcional.\n§ 2º. VETADO.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DA APLICAÇÃO DAS PENAS POR INFRAÇÕES INTERNAS\nArt. 9º A pena de repreensão será aplicada por escrito às infrações internas previstas como de natureza leve por estas normas de conduta.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. A pena de suspensão, que não excederá de 90 dias, será aplicada às infrações internas classificadas como de natureza média pelo art. 7º, II, desta Lei, no quantitativo de 01 (um) a 03 (três) dias, e, no caso de infrações classificadas como de natureza grave pelo art. 7º, III, desta Lei, o quantitativo mínimo será de 04 (quatro) dias.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Durante o período de cumprimento da suspensão o integrante da Guarda Civil Municipal de Cachoeiro de Itapemirim perderá todas as vantagens e direitos decorrentes do exercício do cargo, bem como será submetido a avaliação psicológica.\n§ 1º. Quando houver conveniência para o serviço e mediante aceitação do guarda municipal em se proceder o desconto em folha de pagamento, a pena de suspensão poderá ser convertida em Multa, na base de 50% (cinquenta por cento) por dia de vencimento do infrator, ficando este obrigado a permanecer no exercício das suas funções.\n§ 2º. A multa não poderá exceder à 30% (trinta por cento) dos vencimentos do infrator.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. A pena de destituição de função terá por fundamento a falta de exação no cumprimento do dever, compreendendo:\nI - atestar falsamente a prestação de serviço extraordinário;\nII - não cumprir ou tolerar que não se cumpra a jornada de trabalho;\nIII - promover ou tolerar desvio irregular de função;\nIV - retardar a instrução ou o andamento do processo;\nV - coagir ou aliciar subordinados com o objetivo de natureza político-partidária; e\nVI - deixar de prestar ao órgão de pessoal, informações referentes à apuração e acompanhamento de funcionários em estágio probatório.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A pena de demissão poderá ser aplicada no caso de reincidência das transgressões internas classificadas como de natureza grave pelo Art. 7º, III, desta Norma de Conduta, e deverá ser aplicada nos casos de constatação de prática de transgressão de natureza gravíssima.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. A pena de cassação de aposentadoria ocorrerá quando o servidor inativo houver praticado, na atividade, falta punível com a demissão.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## CAPÍTULO V DA APLICAÇÃO DAS PENAS POR INFRAÇÕES EXTERNAS\nArt. 15. Será aplicada ao Guarda Civil Municipal a pena de advertência para os casos de palavras de baixo calão e linguagem ofensiva.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. VETADO.\nParágrafo único. SUPRIMIDO.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. No caso de reincidência, num período de 12 (doze) meses, em infração disciplinar externa de palavras de baixo calão ou linguagem ofensiva, será aplicada a pena de suspensão sem vencimentos ao transgressor, observada a metade da dosimetria estabelecida no Artigo 16.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Será aplicada a pena de demissão para o caso de infração disciplinar externa por uso excessivo ou desnecessário da força que tenha causado lesão corporal de natureza grave ou a morte da vítima ou, ainda, quando ficar comprovado que houve tortura.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DO CUMPRIMENTO DAS PENALIDADES\nArt. 19. As penas aplicadas só poderão ser cumpridas a partir da publicação da decisão no Diário Oficial do Município, devendo o servidor ser notificado concomitantemente com a comunicação ao seu chefe imediato e as respectivas anotações em seu prontuário.\n§ 1º. Encontrando-se o punido suspenso, a pena será cumprida a contar da data seguinte em que se concluir a anterior.\n§ 2º. Encontrando-se o punido afastado legalmente, a pena será cumprida a partir da data em que tiver de reassumir.\n§ 3º. As penas de demissão será aplicada pelo Prefeito Municipal mediante Decreto publicado no Diário Oficial do Município.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DAS CAUSAS E CIRCUNSTÂNCIAS QUE INFLUEM NO JULGAMENTO DAS INFRAÇÕES DISCIPLINARES INTERNAS\nArt. 20. No julgamento e na fixação de pena por infração disciplinar interna serão considerados:\nI - Como causas de excludentes de ilicitude da transgressão:\na) motivo de força maior plenamente comprovado e justificado;\nb) ter sido cometida à transgressão na prática de ação meritória, no interesse do serviço, da ordem ou do sossego público;\nc) ter sido cometida à transgressão em legítima defesa, própria ou de terceiro;\nd) ter sido cometida à transgressão em obediência a ordem superior, não manifestamente ilegal;\ne) uso imperativo de meio violento, a fim de compelir o subordinado a cumprir rigorosamente seu dever, em razão de perigo, necessidade urgente, calamidade pública, manutenção da ordem e da disciplina.\nII - Como circunstâncias atenuantes, a saber:\na) relevância de serviços prestados;\nb) falta de prática na execução do serviço;\nc) ter cometido a transgressão em defesa própria de seus direitos ou dos de outrem;\ne) ter sido cometida à transgressão para evitar mal maior;\nf) ter sido confessada espontaneamente a transgressão, quando ignorada ou imputada a outrem;\ng) ignorância plenamente comprovada, quando se atente contra os princípios normais do Guarda Civil Municipal, humanidade e probidade.\nIII - Como circunstâncias agravantes, a saber:\na) prática simultânea de duas ou mais transgressões;\nb) conluio de duas ou mais pessoas;\nc) ser praticada a transgressão durante a execução do serviço;\nd) ser cometida a transgressão em presença de subordinado;\ne) ter abusado o transgressor de sua autoridade hierárquica ou funcional;\nf) ter sido praticada a transgressão premeditadamente;\ng) ter sido praticada a transgressão em presença de formatura ou em público.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII DA SINDICÂNCIA DAS INFRAÇÕES DISCIPLINARES INTERNAS\nArt. 21. A Secretaria Municipal onde se encontra vinculada a Guarda Civil Municipal de Cachoeiro de Itapemirim é o órgão competente para instaurar sindicância acerca das infrações disciplinares internas.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Qualquer integrante do efetivo da Guarda Civil Municipal de Cachoeiro de Itapemirim que tiver conhecimento da transgressão disciplinar deverá comunicar ao superior hierárquico, por escrito, o qual dará ciência, se for o caso, ao superior imediato do transgressor.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. O Secretário Municipal a quem estiver vinculada a Guarda Civil Municipal procederá a abertura de sindicância para análise inicial da conduta do Guarda Civil Municipal, devendo proceder a juntada de documentos, identificação de testemunhas com breve relato do que tem ciência e, ainda breve relato fornecido pelo sindicado.\nParágrafo único. O Secretário Municipal poderá suspender o porte de armas do Guarda Civil Municipal sindicado e atribuir funções internas ao mesmo para fins de resguardar a ordem interna dos serviços ou a credibilidade da instituição.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. Finalizada a sindicância, será procedida a feitura de relatório pelo Secretário Municipal, devendo os autos serem remetidos à Corregedoria da Guarda Civil Municipal com recomendação para abertura de processo administrativo disciplinar ou arquivamento da sindicância.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. Em caso de recomendação de abertura de processo administrativo disciplinar, o Secretário Municipal sindicante deverá concomitantemente recomendar o tipo de penalidade que entende melhor apropriada ao caso.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "## CAPÍTULO IX DA SINDICÂNCIA DAS INFRAÇÕES DISCIPLINARES EXTERNAS\nArt. 26. A Ouvidoria da Guarda Civil Municipal é o órgão competente para realizar a sindicância acerca das infrações disciplinares externas.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. Aquele que tiver presenciado ou for vítima de ato de indisciplina externa de agente da Guarda Civil Municipal poderá registrar uma reclamação junto à ouvidoria respectiva, utilizando-se dos seguintes canais de comunicação:\nI - Por meio da central de chamadas do município;\nII - Por meio do sítio eletrônico da Ouvidoria da Guarda Civil Municipal;\nIII - Por meio de petição escrita;\nIV - Por meio de declaração pessoal prestada na sede da Ouvidoria da Guarda Municipal.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. O ouvidor determinará a abertura de sindicância podendo designar um oficial administrativo para a investigação.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. O agente sindicante deverá entrar em contato com o reclamante no prazo de 48 horas após o registro da reclamação no sistema para marcar uma entrevista, nos casos do inciso I e II do artigo 27 deste regulamento.\n§1º. O agente sindicante deverá comparecer no endereço do reclamante para ratificar as declarações prestadas à ouvidoria, procedendo ao mesmo tempo uma entrevista para colheita de maiores detalhes do incidente.\n§2º. A entrevista poderá ser resumida por meio de preenchimento de formulário geral impresso previamente.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. Em todas as reclamações, a autoridade sindicante deverá qualificar e entrevistar as testemunhas indicadas pelo reclamante ou referidas por outras testemunhas, colhendo informações acerca do incidente.\nParágrafo único. A entrevista poderá ser resumida por meio de preenchimento de formulário geral impresso previamente.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. A autoridade sindicante deverá comparecer ao local do incidente buscando vídeos de câmeras de segurança instaladas no local pelo poder público ou por particulares, devendo requisitá-los por meio de ofício.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. VETADO.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. A autoridade sindicante deverá entrevistar o agente da Guarda Civil Municipal envolvido.\nParágrafo único. A entrevista poderá ser resumida por meio de preenchimento de formulário geral impresso previamente.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. A sindicância será finalizada com a feitura de relatório contendo recomendação à Corregedoria da Guarda Civil Municipal de abertura de processo administrativo disciplinar ou o arquivamento da reclamação.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. Em caso de recomendação de abertura de processo administrativo, deverá ser concomitantemente recomendado o tipo de penalidade apropriada ao Guarda Civil Municipal envolvido.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36. Se no curso da sindicância o reclamante reportar que o agente sindicado cometeu direta ou indiretamente ato de retaliação, o ouvidor representará ao Corregedor da Guarda Civil Municipal para suspensão cautelar de porte de armas e de serviço externo do referido agente da guarda para fins de resguardar a investigação.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. Se o Corregedor da Guarda Civil Municipal acolher a representação, fará comunicar imediatamente ao Secretário Municipal a quem a Guarda Civil Municipal estiver vinculada para fins de recolhimento da arma de fogo e lotação em serviço interno.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38. Não serão admitidas reclamações que não contenham a identificação da vítima.\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "## CAPÍTULO X DA MEDIAÇÃO\nArt. 39. Nas reclamações efetuadas em razão da utilização de palavras de baixo calão ou uso de linguagem ofensiva, o ouvidor oferecerá a vítima reclamante e ao Guarda Civil Municipal envolvido a oportunidade de resolverem o caso por meio de um diálogo conduzido pelo próprio Ouvidor da Guarda Civil Municipal.\nParágrafo único. A mediação é facultativa e deverá ser informado claramente aos envolvidos que não possuem obrigação de aceitar a oferta.\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "Art. 40. Havendo aceitação de ambas as partes, a ouvidoria entrará em contato com o reclamante solicitando a indicação de melhor dia e horário para realização do ato.\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "Art. 41. A mediação será realizada na sede da Ouvidoria em ambiente preparado, devendo ser assegurada a confidencialidade do ato.\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "Art. 42. VETADO.\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43. Durante a mediação, as partes poderão respeitosamente expor seus pontos de vista sobre o incidente e debaterem as atitudes de cada qual, guiados pelo Ouvidor.\n"
+      },
+      "art-0044": {
+       "label": "Art. 44",
+       "kind": "article",
+       "text": "Art. 44. Se ao final da reunião houver concordância das partes, a ouvidoria recomendará à Corregedoria da Guarda Municipal o arquivamento da reclamação.\nParágrafo único. Em caso de discordância a investigação prosseguirá.\n"
+      },
+      "art-0045": {
+       "label": "Art. 45",
+       "kind": "article",
+       "text": "Art. 45. Não será admitida a mediação nas reclamações sobre abuso de autoridade e uso excessivo ou desnecessário da força.\n"
+      },
+      "art-0046": {
+       "label": "Art. 46",
+       "kind": "article",
+       "text": "## CAPÍTULO XI DO PROCESSO ADMINISTRATIVO DISCIPLINAR\nArt. 46. A Corregedoria da Guarda Municipal é o órgão competente para determinar a instauração de processo administrativo disciplinar ou determinar o arquivamento de sindicância.\n"
+      },
+      "art-0047": {
+       "label": "Art. 47",
+       "kind": "article",
+       "text": "## Seção I Das partes e dos procuradores\nArt. 47. É considerada parte nos processos disciplinares de exercício da pretensão punitiva, o servidor integrante dos quadros da Guarda Civil Municipal de Cachoeiro de Itapemirim.\n"
+      },
+      "art-0048": {
+       "label": "Art. 48",
+       "kind": "article",
+       "text": "Art. 48. Os servidores incapazes temporária ou permanentemente, em razão de doença física ou mental, serão representados ou assistidos por seus pais, tutores ou curadores, na forma da lei civil.\nParágrafo único. Inexistindo representantes legalmente investidos, ou na impossibilidade comprovada de trazê-los ao processo disciplinar, ou, ainda, se houver pendências sobre a capacidade do servidor, serão convocados como seus representantes os pais, o cônjuge ou companheiro, os filhos ou parentes até segundo grau, observada a ordem aqui estabelecida.\n"
+      },
+      "art-0049": {
+       "label": "Art. 49",
+       "kind": "article",
+       "text": "Art. 49. A parte poderá constituir advogado legalmente habilitado para acompanhar os termos dos processos disciplinares de seu interesse.\n"
+      },
+      "art-0050": {
+       "label": "Art. 50",
+       "kind": "article",
+       "text": "## Seção II Da comunicação dos atos\nArt. 50. Todo servidor que for parte em processo disciplinar de exercício da pretensão punitiva será citado, sob pena de nulidade do processo, para dele participar e defender-se.\nParágrafo único. O comparecimento espontâneo da parte supre a falta de citação.\n"
+      },
+      "art-0051": {
+       "label": "Art. 51",
+       "kind": "article",
+       "text": "Art. 51. A citação será feita da seguinte forma:\nI - por entrega pessoal do mandado;\nII - por correspondência;\nIII - por edital.\n"
+      },
+      "art-0052": {
+       "label": "Art. 52",
+       "kind": "article",
+       "text": "Art. 52. VETADO.\n"
+      },
+      "art-0053": {
+       "label": "Art. 53",
+       "kind": "article",
+       "text": "Art. 53. Far-se-á a citação por correspondência quando o servidor não estiver em exercício ou residir fora do Município, devendo o mandado ser encaminhado, com aviso de recebimento, para o endereço residencial constante do cadastro de sua unidade de lotação, ou outro qualquer por ele informado.\n"
+      },
+      "art-0054": {
+       "label": "Art. 54",
+       "kind": "article",
+       "text": "Art. 54. Estando o servidor em local incerto e não sabido, ou não sendo encontrado, por duas vezes, no endereço residencial constante do cadastro de sua unidade de lotação, promover-se-á sua citação por edital, com prazo de 30 (trinta) dias, publicado no Diário Oficial do Município uma única vez.\n"
+      },
+      "art-0055": {
+       "label": "Art. 55",
+       "kind": "article",
+       "text": "Art. 55. O mandado de citação conterá o prazo de defesa e será acompanhado da cópia da decisão administrativa, que dele fará parte integrantee complementar.\n"
+      },
+      "art-0056": {
+       "label": "Art. 56",
+       "kind": "article",
+       "text": "## Seção III Das Intimações\nArt. 56. A intimação de guarda municipal em efetivo exercício será feita pessoalmente, por carta ou por edital, nos termos do artigo 51,52 e 53 deste regulamento.\n"
+      },
+      "art-0057": {
+       "label": "Art. 57",
+       "kind": "article",
+       "text": "Art. 57. A intimação dos advogados será feita por intermédio de documento expedido pela Corregedoria e entregue pelo Oficial Administrativo integrante do quadro da Corregedoria.\nParágrafo único. Dos atos realizados em audiência reputam-se intimados, desde logo, a parte e o advogado.\n"
+      },
+      "art-0058": {
+       "label": "Art. 58",
+       "kind": "article",
+       "text": "## Seção IV Dos Prazos\nArt. 58. Os prazos são contínuos, não se interrompendo nos feriados e serão computados excluindo-se o dia do começo e incluindo-se o dia do vencimento.\nParágrafo único. Considera-se prorrogado o prazo até o primeiro dia útil, se o vencimento cair em final de semana, feriado, ponto facultativo municipal ou se o expediente administrativo for encerrado antes do horário normal.\n"
+      },
+      "art-0059": {
+       "label": "Art. 59",
+       "kind": "article",
+       "text": "Art. 59. Decorrido o prazo, extingue-se para a parte, automaticamente, o direito de praticar o ato, salvo se esta provar que não o realizou por evento imprevisto, alheio à sua vontade ou a de seu procurador, hipótese em que o Corregedor ou o Presidente da Comissão Processante permitirá a prática do ato, assinalando prazo para tanto.\n"
+      },
+      "art-0060": {
+       "label": "Art. 60",
+       "kind": "article",
+       "text": "Art. 60. Não havendo disposição expressa nesta Lei e nem assinalação de prazo pelo Corregedor ou pelo Presidente da Comissão Processante, o prazo para a prática dos atos no processo disciplinar, a cargo da parte, será de 5 (cinco) dias.\nParágrafo único. A parte poderá renunciar ao prazo estabelecido exclusivamente a seu favor.\n"
+      },
+      "art-0061": {
+       "label": "Art. 61",
+       "kind": "article",
+       "text": "Art. 61. Quando, no mesmo processo disciplinar, houver mais de uma parte, os prazos serão comuns.\n§ 1º. Havendo no processo até 02 (dois) defensores, cada um apresentará alegações finais, sucessivamente, no prazo de 10 (dez) dias cada um.\n§ 2º. Havendo mais de 02 (dois) defensores, caberá ao Corregedor e/ou ao Presidente da Comissão Processante conceder, mediante despacho nos autos, prazo para vista fora de cartório, designando data única para apresentação dos memoriais em cartório.\n"
+      },
+      "art-0062": {
+       "label": "Art. 62",
+       "kind": "article",
+       "text": "## Seção V Das Provas\nArt. 62. Todos os meios de prova admitidos em direito e moralmente legítimos são hábeis para demonstrar a veracidade dos fatos.\n"
+      },
+      "art-0063": {
+       "label": "Art. 63",
+       "kind": "article",
+       "text": "Art. 63. O Corregedor e o Presidente da Comissão Processante poderão limitar e excluir, mediante despacho fundamentado, as provas que considerar excessivas, impertinentes ou protelatórias.\n"
+      },
+      "art-0064": {
+       "label": "Art. 64",
+       "kind": "article",
+       "text": "Art. 64. Fazem a mesma prova que o original as certidões de processos judiciais e as reproduções de documentos autenticadas por oficial público, ou conferidas e autenticadas por servidor público para tanto competente.\n"
+      },
+      "art-0065": {
+       "label": "Art. 65",
+       "kind": "article",
+       "text": "Art. 65. Admitem-se como prova as declarações constantes de documento particular, escrito e assinado pelo declarante, bem como depoimentos constantes de sindicâncias, que não puderem, comprovadamente, ser reproduzidos verbalmente em audiência.\n"
+      },
+      "art-0066": {
+       "label": "Art. 66",
+       "kind": "article",
+       "text": "Art. 66. Servem também à prova dos fatos o telegrama, o radiograma, a fotografia, a fonografia, a fita de vídeo e outros meios lícitos, inclusive os eletrônicos.\n"
+      },
+      "art-0067": {
+       "label": "Art. 67",
+       "kind": "article",
+       "text": "Art. 67. Caberá à parte que impugnar a prova produzir a perícia necessária à comprovação do alegado.\n"
+      },
+      "art-0068": {
+       "label": "Art. 68",
+       "kind": "article",
+       "text": "Art. 68. A prova testemunhal é sempre admissível, podendo ser indeferida pelo Corregedor ou Presidente da Comissão Processante:\nI - se os fatos sobre os quais serão inquiridas as testemunhas já foram provados por documentos ou confissão da parte;\nII - quando os fatos só puderem ser provados por documentos ou perícia.\n"
+      },
+      "art-0069": {
+       "label": "Art. 69",
+       "kind": "article",
+       "text": "Art. 69. Cada parte poderá indicar, no máximo, 03 (três) testemunhas.\n"
+      },
+      "art-0070": {
+       "label": "Art. 70",
+       "kind": "article",
+       "text": "Art. 70. As testemunhas serão ouvidas, de preferência, primeiramente as da corregedoria e, após, as da parte.\n"
+      },
+      "art-0071": {
+       "label": "Art. 71",
+       "kind": "article",
+       "text": "Art. 71. As testemunhas deporão em audiência perante o Corregedor ou o Presidente da Comissão Processante, os comissários e o defensor constituído.\n§ 1º. Se a testemunha, por motivo relevante, estiver impossibilitada de comparecer à audiência, mas não de prestar depoimento, o Corregedor poderá designar dia, hora e local para inquiri-la.\n§ 2º. Sendo necessária a oitiva de servidor que estiver cumprindo pena privativa de liberdade, o Corregedor solicitará à autoridade competente que apresente o preso em dia e hora designados para a realização da audiência.\n§ 3º. O Corregedor poderá, ao invés de realizar a audiência mencionada no parágrafo anterior, fazer a inquirição por escrito, dirigindo correspondência à autoridade competente, para que tome o depoimento, conforme as perguntas pré-formuladas e, se for o caso, pelo advogado de defesa.\n"
+      },
+      "art-0072": {
+       "label": "Art. 72",
+       "kind": "article",
+       "text": "Art. 72. Incumbirá à parte levar à audiência, independentemente de intimação, as testemunhas por ela indicadas que não sejam servidores municipais, decaindo do direito de ouvi-las, caso não compareçam.\nParágrafo único. Caso a testemunha seja servidor público, a parte deverá apresentar na defesa escrita o nome completo, qualificação, matrícula funcional e local onde está lotado.\n"
+      },
+      "art-0073": {
+       "label": "Art. 73",
+       "kind": "article",
+       "text": "Art. 73. Antes de depor, a testemunha será qualificada, indicando nome, idade, profissão, local e função de trabalho, número da cédula de identidade, residência, estado civil, bem como se tem parentesco com a parte e, se for servidor municipal, o número de sua matrícula funcional.\n"
+      },
+      "art-0074": {
+       "label": "Art. 74",
+       "kind": "article",
+       "text": "Art. 74. A parte cujo advogado não comparecer à audiência de oitiva de testemunha, poderá perguntar diretamente ao Corregedor ou ao Presidente da Comissão Processante.\n"
+      },
+      "art-0075": {
+       "label": "Art. 75",
+       "kind": "article",
+       "text": "Art. 75. O Corregedor ou o Presidente da Comissão Processante interrogará a testemunha, cabendo, primeiro aos comissários e depois à defesa, formular perguntas tendentes a esclarecer ou complementar o depoimento.\nParágrafo único. O Corregedor poderá indeferir as reperguntas, mediante justificativa expressa no termo de audiência.\n"
+      },
+      "art-0076": {
+       "label": "Art. 76",
+       "kind": "article",
+       "text": "Art. 76. O depoimento, depois de lavrado, será rubricado e assinado por todos os presentes.\n"
+      },
+      "art-0077": {
+       "label": "Art. 77",
+       "kind": "article",
+       "text": "Art. 77. O Corregedor ou o Presidente da Comissão Processante poderá determinar de ofício ou a requerimento:\nI - a oitiva de testemunhas referidas nos depoimentos;\nII - a acareação de 02 (duas) ou mais testemunhas, ou de alguma delas com a parte, quando houver divergência essencial entre as declarações sobre fato que possa ser determinante na conclusão do processo.\n"
+      },
+      "art-0078": {
+       "label": "Art. 78",
+       "kind": "article",
+       "text": "Art. 78. As provas e diligências manifestamente protelatórias serão indeferidas pela Corregedoria.\n"
+      },
+      "art-0079": {
+       "label": "Art. 79",
+       "kind": "article",
+       "text": "Art. 79. A ausência do réu não afetará o andamento normal do processo, desde que o mesmo tenha sido intimado.\n"
+      },
+      "art-0080": {
+       "label": "Art. 80",
+       "kind": "article",
+       "text": "## Seção VI Do procedimento\n## Subseção I Da decisão de prelibação e da formação do processo.\nArt. 80. VETADO.\n"
+      },
+      "art-0081": {
+       "label": "Art. 81",
+       "kind": "article",
+       "text": "Art. 81. A decisão deverá ser publicada no diário oficial do município sob pena de nulidade absoluta.\n"
+      },
+      "art-0082": {
+       "label": "Art. 82",
+       "kind": "article",
+       "text": "Art. 82. A publicação deverá conter o número do processo, o nome dos envolvidos por extenso, o nome do reclamante e o inteiro teor da decisão.\n"
+      },
+      "art-0083": {
+       "label": "Art. 83",
+       "kind": "article",
+       "text": "Art. 83. O Corregedor da Guarda Municipal poderá designar uma Comissão Processante, formada por três servidores do município que não ocupem o cargo de Guarda Civil Municipal para realizar os atos de instrução do processo.\n"
+      },
+      "art-0084": {
+       "label": "Art. 84",
+       "kind": "article",
+       "text": "## Subseção II Da citação e da revelia\nArt. 84. A parte será citada para, se quiser, apresentar sua defesa escrita aos termos do processo administrativo disciplinar no prazo de 10 dias.\n"
+      },
+      "art-0085": {
+       "label": "Art. 85",
+       "kind": "article",
+       "text": "Art. 85. O documento de citação deverá estar acompanhado de cópia do relatório da sindicância e da decisão do Corregedor da Guarda Civil Municipal.\n"
+      },
+      "art-0086": {
+       "label": "Art. 86",
+       "kind": "article",
+       "text": "Art. 86. A defesa escrita deverá informar o rol de testemunhas que a parte pretende ouvir em audiência.\n"
+      },
+      "art-0087": {
+       "label": "Art. 87",
+       "kind": "article",
+       "text": "Art. 87. Não contestado no prazo legal será decretada a revelia da parte, presumindo-se verdadeiros os fatos contidos no relatório de sindicância, procedendo a decisão final em seguida.\n"
+      },
+      "art-0088": {
+       "label": "Art. 88",
+       "kind": "article",
+       "text": "## Subseção III Da fixação de pontos controvertidos\nArt. 88. Apresentada a defesa escrita, o Corregedor fixará os pontos controvertidos e indicará qual prova deverá ser produzida.\n"
+      },
+      "art-0089": {
+       "label": "Art. 89",
+       "kind": "article",
+       "text": "Art. 89. Em caso de determinação de perícia, deverá o Corregedor da Guarda Civil Municipal requisitar os exames necessários aos órgãos públicos com expertise na matéria, expedindo-se os ofícios e as intimações necessárias.\n"
+      },
+      "art-0090": {
+       "label": "Art. 90",
+       "kind": "article",
+       "text": "Art. 90. Se for o caso de produção de prova oral, será designada audiência de instrução pelo Corregedor da Guarda Civil Municipal, expedindo-se as intimações necessárias.\n"
+      },
+      "art-0091": {
+       "label": "Art. 91",
+       "kind": "article",
+       "text": "## Subseção IV Da instrução\nArt. 91. Na audiência de instrução serão tomadas, nesta ordem, as declarações das testemunhas da Corregedoria, as declarações das testemunhas de defesa, o depoimento do reclamante e, por último, o depoimento da parte.\n"
+      },
+      "art-0092": {
+       "label": "Art. 92",
+       "kind": "article",
+       "text": "Art. 92. Finda a instrução, será concedido prazo de 10 dias para entrega dos memoriais pela parte.\n"
+      },
+      "art-0093": {
+       "label": "Art. 93",
+       "kind": "article",
+       "text": "## Subseção V Do julgamento\nArt. 93. Após a entrega dos memoriais, a comissão processante fará relatório fundamentado sobre o caso, recomendando a condenação ou absolvição da parte envolvida com apontamento do dispositivo legal infringido.\n"
+      },
+      "art-0094": {
+       "label": "Art. 94",
+       "kind": "article",
+       "text": "Art. 94. O relatório será submetido ao Corregedor da Guarda Civil Municipal que poderá acolher ou rejeitar o relatório em decisão fundamentada.\n"
+      },
+      "art-0095": {
+       "label": "Art. 95",
+       "kind": "article",
+       "text": "Art. 95. Em caso de condenação, o Corregedor da Guarda Civil Municipal deverá observar as circunstâncias agravantes e atenuantes para os casos de infrações disciplinares internas e deverá observar a dosimetria legal para as infrações disciplinares externas.\n"
+      },
+      "art-0096": {
+       "label": "Art. 96",
+       "kind": "article",
+       "text": "Art. 96. A decisão administrativa que condenar a parte deverá conter:\nI - a autoridade que aplicar a pena;\nII - a competência legal para sua aplicação;\nIII - a transgressão cometida, em termos precisos e sintéticos;\nIV - a natureza da pena e o número de dias, quando se tratar de suspensão;\nV - o nome e matrícula do Guarda Civil Municipal;\nVI - o texto do regulamento em que incidiu o transgressor;\nVII - as circunstâncias atenuantes e agravantes, se as houver, com indicação dos respectivos números parágrafos e artigos; e\n"
+      },
+      "art-0097": {
+       "label": "Art. 97",
+       "kind": "article",
+       "text": "Art. 97. A decisão administrativa somente terá eficácia depois de publicada no Diário Oficial do Município.\n"
+      },
+      "art-0098": {
+       "label": "Art. 98",
+       "kind": "article",
+       "text": "Art. 98. VETADO.\n"
+      },
+      "art-0099": {
+       "label": "Art. 99",
+       "kind": "article",
+       "text": "## CAPÍTULO XII DA PRESCRIÇÃO DA PUNIBILIDADE DAS INFRAÇÕES DISCIPLINARES INTERNAS\nArt. 99. A ação disciplinar da Administração prescreverá:\nI - Em dois anos a falta sujeita às penas de repreensão, multa ou suspensão;\nII - Em cinco anos a falta sujeita:\na) A pena de demissão;\nb) A cassação da aposentadoria ou disponibilidade.\n§ 1º. A transgressão disciplinar também prevista como crime na legislação penal, prescreverá conjuntamente com este.\n§ 2º. O prazo da prescrição serão contados da data do cometimento da transgressão disciplinar.\n"
+      },
+      "art-0100": {
+       "label": "Art. 100",
+       "kind": "article",
+       "text": "## CAPÍTULO XIII DA DECADÊNCIA DO DIREITO DE RECLAMAÇÃO NAS INFRAÇÕES DISCIPLINARES EXTERNAS\nArt. 100. O direito de registrar uma reclamação acerca de ato de indisciplina externa de agente da Guarda Municipal decairá em:\nI - 60 (sessenta) dias para os casos de baixo calão e linguagem ofensiva;\nII - 90 (noventa) dias para os casos de abuso de autoridade e uso excessivo ou desnecessário da força.\nParágrafo único. O prazo decadencial será contado da data da transgressão disciplinar.\n"
+      },
+      "art-0101": {
+       "label": "Art. 101",
+       "kind": "article",
+       "text": "## CAPÍTULO XIV DA PRESCRIÇÃO DA PUNIBILIDADE DAS INFRAÇÕES DISCIPLINARES EXTERNAS\nArt. 101. A ação disciplinar da Administração prescreverá em:\nI - 02 (Dois) anos para os casos de palavras de baixo calão e linguagem ofensiva;\nII - 03 (Três) anos para os casos de abuso de autoridade ou uso excessivo ou desnecessário da força.\nParágrafo único. O prazo da prescrição será contado da data do registro da reclamação.\n"
+      },
+      "art-0102": {
+       "label": "Art. 102",
+       "kind": "article",
+       "text": "## CAPÍTULO XV DO CUMPRIMENTO DAS PENAS\nArt. 102. Na hipótese do transgressor estar afastado legalmente, a pena será cumprida a partir da data em que reassumir seu cargo, emprego ou função.\n"
+      },
+      "art-0103": {
+       "label": "Art. 103",
+       "kind": "article",
+       "text": "## CAPÍTULO XVI DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS\nArt. 103. Constará do prontuário do servidor, a aplicação, o cancelamento ou anulação da pena imposta.\n"
+      },
+      "art-0104": {
+       "label": "Art. 104",
+       "kind": "article",
+       "text": "Art. 104. Não caberá demissão, a pedido, se o Guarda Civil Municipal estiver respondendo processo administrativo, sindicância ou cumprindo penalidade.\n"
+      },
+      "art-0105": {
+       "label": "Art. 105",
+       "kind": "article",
+       "text": "Art. 105. VETADO.\n"
+      },
+      "art-0106": {
+       "label": "Art. 106",
+       "kind": "article",
+       "text": "Art. 106. O Corregedor ou o Secretário Municipal a quem estiver vinculada a Guarda Civil Municipal baixará instruções complementares, necessárias à interpretação, orientação e fiel aplicação do disposto neste Regulamento Disciplinar.\n"
+      },
+      "art-0107": {
+       "label": "Art. 107",
+       "kind": "article",
+       "text": "Art. 107. Esta Lei entra em vigor na data da sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 26 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.654, de 26 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07650",
+   "short": "Lei 7650/2018",
+   "title": "Lei nº 7.650, de 19 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/696",
+   "first_law": "lei-2018-07650",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-21",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/696/7650.pdf",
+     "sha256": "7ada270f0be9c18b7f9e616c6dd0eeb5021eea956667e152624879b37d5a534f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7650 DISPÕE SOBRE AS DIRETRIZES PARA ELABORAÇÃO DA LEI ORÇAMENTÁRIA PARA O EXERCÍCIO FINANCEIRO DE 2019 E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## DISPOSIÇÕES PRELIMINARES\nArt. 1º O Orçamento do Município de Cachoeiro de Itapemirim, relativo ao exercício de 2019, será elaborado e executado segundo as diretrizes gerais estabelecidas nos termos da presente Lei, em cumprimento ao disposto nos artigos 165, § 2º, da Constituição Federal, 103, § 2º, da Lei Orgânica Municipal e 4º da Lei Complementar nº 101, de 04 de maio de 2000, compreendendo:\nI-as prioridades e metas da Administração Pública Municipal;\nII-a organização e estrutura dos orçamentos;\nIII-as diretrizes gerais para a elaboração da Lei Orçamentária Anual e suas alterações;\nIV-as diretrizes para a execução da Lei Orçamentária Anual;\nV-as disposições relativas às despesas com pessoal e encargos sociais;\nVI-as disposições sobre as alterações na Legislação Tributária do Município; e\nVII-as disposições finais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DAS PRIORIDADES E METAS DA ADMINISTRAÇÃO MUNICIPAL\nArt. 2º As prioridades e as metas para o exercício financeiro de 2019 são as estabelecidas no Anexo de Metas e Prioridades, de acordo com o planejamento da ação governamental instituído pelo Plano Plurianual 2018-2021.\nParágrafo único. As prioridades e metas especificadas no Anexo de Metas e Prioridades terão precedência na alocação de recursos no Orçamento 2019, não se constituindo, todavia, em limite à programação das despesas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA ORGANIZAÇÃO E ESTRUTURA DOS ORÇAMENTOS\nArt. 3º Os Orçamentos Fiscal e da Seguridade Social obedecerão à estrutura organizacional em vigor e discriminarão a despesa por Unidade Orçamentária, segundo a classificação funcional e a programática, especificando para cada projeto, atividade ou operação especial, suas respectivas dotações e indicarão a categoria econômica, os grupos de natureza de despesa, as modalidades de aplicação, os elementos de despesa e as fontes de recursos.\n§ 1º. A classificação funcional-programática seguirá o disposto na Portaria nº 42, de 14 de abril de 1999, e alterações, do Ministério de Orçamento e Gestão.\n§ 2º. Os programas, classificadores da ação governamental, integrantes da estrutura programática, são os definidos pelo Plano Plurianual 2018-2021.\n§ 3º. Na indicação do grupo de natureza da despesa a que se refere o caput deste artigo, será obedecida a seguinte classificação, de acordo com a Portaria Interministerial nº 163, de 04 de maio de 2001, da Secretaria do Tesouro Nacional e da Secretaria de Orçamento Federal, e suas alterações:\na) pessoal e encargos sociais (1);\nb) juros e encargos da dívida (2);\nc) outras despesas correntes (3);\nd) investimentos (4);\ne) inversões financeiras (5); e\nf) amortização da dívida (6).\n§ 4º. A Reserva de Contingência, prevista no Art. 20 desta Lei, será identificada pelo dígito 9, no que se refere ao grupo de natureza de despesa.\n§ 5º. A classificação por fontes de recursos seguirá o disposto na Resolução TC Nº 247, de 18 de setembro de 2012 do Tribunal de Contas do Estado do Espírito Santo e respectivas atualizações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para efeito desta Lei entende-se por:\nPODER EXECUTIVO MUNICIPAL JONAS NOGUEIRA DIAS JUNIOR Vice - Prefeito DIÁRIO OFICIAL DO MUNICÍPIO Prefeitura Municipal de Cachoeiro de Itapemirim Secretaria Municipal de Administração Rua Brahim Antônio Seder, 34 - 3° Andar - Centro Cachoeiro de Itapemirim - ES E-mail: pmci.diario.oficial@gmail.com Publicações e Contatos (28) 3521-2001 Diário Oficial (28) 3522-4708\nI-Programa - o instrumento de organização da ação governamental visando à concretização dos objetivos pretendidos, sendo mensurado por indicadores estabelecidos no Plano Plurianual;\nII-Atividade - um instrumento de programação para alcançar o objetivo de um programa, envolvendo um conjunto de operações que se realizam de modo contínuo e permanente, das quais resulta um produto necessário à manutenção da ação de governo;\nIII-Projeto - um instrumento de programação para alcançar o objetivo de um programa, envolvendo um conjunto de operações, limitadas no tempo, das quais resulta um produto que concorre para a expansão ou aperfeiçoamento da ação de governo;\nIV-Operação Especial - as despesas que não contribuem para a manutenção das ações de governo, das quais não resulte um produto, e não geram contraprestação direta sob a forma de bens ou serviços; e\nV-Unidade Orçamentária - o menor nível da classificação institucional, agrupada em órgãos orçamentários, entendidos estes como os de maior nível da classificação institucional.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Cada programa identificará as ações necessárias para atingir os seus objetivos, sob a forma de atividades, projetos e operações especiais, especificando os respectivos valores e metas, bem como as unidades orçamentárias responsáveis pela realização da ação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As metas serão indicadas em nível de projetos e atividades.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Cada atividade, projeto e operação especial identificarão a função, subfunção, programa, a unidade e o órgão orçamentário aos quais se vinculam.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º As categorias de programação de que trata esta Lei serão identificadas no Projeto de Lei Orçamentária por programas, atividades, projetos ou operações especiais.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DAS DIRETRIZES GERAIS PARA A ELABORAÇÃO DA LEI ORÇAMENTÁRIA ANUAL E SUAS ALTERAÇÕES\nArt. 9º O Orçamento Anual do Município abrangerá os Poderes Executivo e Legislativo, seus Fundos Especiais e os Órgãos da Administração Direta e Indireta e será elaborado e executado visando garantir o equilíbrio entre receitas e despesas e a manutenção da capacidade própria de investimento.\n§ 1º. Os orçamentos dos Fundos Especiais serão vinculados às secretarias afins e executados conforme seus planos de aplicação, obedecendo à classificação por categorias econômicas instituída pela Lei Federal nº 4.320, de 17 de março de 1964;\n§ 2º. Os orçamentos de investimentos das Empresas Públicas Municipais compreenderão os programas de investimentos das empresas em que o Município detenha a maioria do capital social com direito a voto e serão incluídos na Lei Orçamentária Anual pelos seus totais.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Os Órgãos da Administração Indireta terão seus orçamentos para o exercício de 2019 incorporados à Proposta Orçamentária do Município caso, sob qualquer forma ou instrumento legal, recebam recursos do tesouro municipal ou administrem recursos e patrimônio do Município.\nParágrafo único. Os orçamentos das Autarquias Municipais serão incluídos na Lei Orçamentária Anual, sendo atendidos demais ditames da Resolução TC Nº 247, de 18 de setembro de 2012 do Tribunal de Contas do Estado do Espírito Santo e atualizações.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. No Projeto de Lei Orçamentária Anual, as receitas e as despesas serão orçadas a preços correntes, estimados para o exercício de 2019.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Na programação da despesa, serão observadas restrições no sentido de que:\nI-nenhuma despesa poderá ser fixada sem que estejam definidas as respectivas fontes de recursos.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A inclusão, na Lei Orçamentária Anual, de transferências de recursos para o custeio de despesas de outros entes da Federação somente poderá ocorrer em situações que envolvam claramente o atendimento de interesses locais, atendidos os dispositivos constantes do art. 62 da Lei Complementar nº 101, de 2000.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. A Proposta Orçamentária Anual poderá conter previsões para ingresso de recursos oriundos de operações de crédito contratadas, autorizadas ou que tenham sido objeto de solicitação de autorização para contratação em Projeto de Lei específico proposto ao Poder Legislativo até a data de encaminhamento do Projeto de Lei Orçamentária para aprovação, conforme termos da LC 101, de 2000, Art. 32, § 1º, I.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Somente serão incluídas na Lei Orçamentária Anual, dotações para o pagamento de juros, encargos e amortização das dívidas decorrentes das operações de crédito contratadas ou autorizadas até a data do encaminhamento do Projeto de Lei do Orçamento à Câmara Municipal.\nParágrafo único. Excetuam-se do disposto neste artigo o parcelamento do débito com o INSS, IPACI, FGTS, PASEP, PMAT, PRÓ TRANSPORTE, AVANÇAR CIDADES e FINISA.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Na programação de investimentos, serão observados os seguintes princípios:\nI-novos projetos somente serão incluídos na Lei Orçamentária Anual após atendidos os em andamento, contempladas as despesas de conservação do patrimônio público e assegurada a contrapartida de operações de crédito e convênios;\nII-somente serão incluídos na Lei Orçamentária Anual investimentos para os quais ações que assegurem sua manutenção tenham sido previstas no Plano Plurianual 2018-2021.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Projeto de Lei Orçamentária poderá incluir despesas com Programas de Governo, constantes de propostas de alterações do Plano Plurianual 2018-2021, que tenham sido objeto de projetos de leis.\nParágrafo único. Os projetos de leis a que se refere o \"caput\" deste artigo são os remetidos à Câmara Municipal até a data de encaminhamento do Projeto de Lei Orçamentária Anual.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. A estimativa de receita de operações de crédito para o exercício de 2019 terá como limite máximo a disponibilidade resultante da combinação das Resoluções 40, de 20 de dezembro de 2001 e 43, de 21 de dezembro de 2001 do Senado Federal e respectivas alterações.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Além de observar as demais diretrizes estabelecidas nesta Lei, a alocação de recursos na Lei Orçamentária e em seus créditos adicionais será feita de forma a propiciar o controle dos custos das ações e a avaliação dos resultados dos programas de governo.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. As Reservas de Contingência da Administração Direta e do RPPS serão fixadas em valor de até 4,00% (quatro por cento) da receita corrente líquida consolidada e serão destinadas ao atendimento de passivos contingentes e outros riscos e eventos fiscais imprevistos.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. As alterações do Quadro de Detalhamento da Despesa - QDD, nos níveis de modalidade de aplicação, elemento de despesa e fonte de recurso, observados os mesmos grupos de natureza da despesa, categoria econômica, projeto/atividade/operação especial e unidade orçamentária poderão ser realizadas para atender às necessidades de execução, mediante publicação de Portaria.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Não será admitido aumento do valor global do Projeto de Lei Orçamentária e de seus Créditos Adicionais, em observância ao inciso II, do artigo 106, da Lei Orgânica Municipal, combinado com o § 3º, do artigo 166, da Constituição Federal.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23.\nA Receita Corrente Líquida será destinada, prioritariamente, aos custeios administrativo e operacional, inclusive pessoal e encargos sociais, bem como ao pagamento de precatórios judiciais, amortização, juros e encargos da dívida pública, à contrapartida de convênios e operações de crédito e às vinculações aos Fundos Municipais, observados os limites impostos pela Lei Complementar nº 101, de 2000.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. As alterações decorrentes da abertura e reabertura de Créditos Adicionais, efetuados através de ato do Chefe do Poder Executivo, integrarão os Quadros de Detalhamento de Despesas, os quais serão modificados independentemente de nova publicação.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DAS DIRETRIZES PARA A EXECUÇÃO DA LEI ORÇAMENTÁRIA\nArt. 25. Ficam as seguintes despesas sujeitas à limitação de empenho e movimentação financeira, a serem efetivadas nas hipóteses previstas nos arts. 9º e 31, inciso II, § 1º, da Lei Complementar nº 101, de 2000, na respectiva ordem:\nI-elaboração de projetos, obras e instalações e aquisição de imóveis, que contribuírem para a expansão da ação governamental;\nII-compra de equipamentos e material permanente;\nIII-despesas classificadas como outras despesas correntes cujos recursos fixados no Orçamento de 2019 excedam os valores realizados no exercício antecedente; e\nIV-hora extra.\nParágrafo único. O procedimento estabelecido no caput deste artigo aplica-se aos Poderes Executivo e Legislativo de forma proporcional à participação de seus orçamentos, excluídas as duplicidades, no valor total da Lei Orçamentária de 2019, repercutindo, inclusive, no repasse financeiro a que se refere o art.168 da Constituição Federal.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. Fica excluída da proibição prevista no inciso IV, do artigo 25, da Lei Complementar 101, de 2000, a contratação de hora extra para pessoal em exercício nas secretarias municipais de saúde e de educação, ou em outras secretarias quando se tratar de relevante interesse público.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "## CAPÍTULO V DAS DISPOSIÇÕES RELATIVAS ÀS DESPESAS COM PESSOAL E ENCARGOS SOCIAIS\nArt. 27. Os Poderes Executivo e Legislativo terão como limites na elaboração de suas propostas orçamentárias para pessoal e encargos sociais, considerando os eventuais acréscimos legais inclusive alterações de planos de carreira e admissões para preenchimento de cargos, a despesa da folha de pagamento realizada no mês de junho de 2018 projetada e ajustada para o exercício de 2019 observados os arts. 18, 19 e 20 da Lei Complementar nº 101, de 2000.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. A concessão de qualquer vantagem ou aumento de remuneração, a criação de cargos, empregos e funções ou alteração de estrutura de carreiras, bem como a admissão ou contratação de pessoal, a qualquer título, pelos Poderes Executivo e Legislativo, somente serão admitidos:\nI-se houver prévia dotação orçamentária suficiente para atender às projeções de despesas de pessoal e aos acréscimos dela decorrentes;\nII-se observado o limite estabelecido na Lei Complementar nº 101, de 2000; e\nIII-se observada a margem de expansão das despesas obrigatórias de caráter continuado.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DAS DISPOSIÇÕES SOBRE ALTERAÇÕES NA LEGISLAÇÃO TRIBUTÁRIA\nArt. 29. Na estimativa das receitas constante do Projeto de Lei Orçamentária Anual serão considerados os efeitos das propostas de alterações na Legislação Tributária.\n§ 1º. As alterações na Legislação Tributária Municipal dispondo, especialmente, sobre IPTU, ISS, ITBI, Taxas Pelo Exercício do Poder de Polícia e Pela Prestação de Serviços, deverão constituir objetos de projetos de lei a serem enviados à Câmara Municipal, visando promover a justiça fiscal e aumentar a capacidade de investimento do Município.\n§ 2º. Quaisquer projetos de lei que resultem em redução de encargos tributários para setores da atividade econômica ou regiões da cidade deverão obedecer aos seguintes requisitos:\nI-atendimento ao art. 14, da Lei Complementar nº 101, de 2000; e\nII-demonstrativo dos benefícios de natureza econômica ou social.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DAS DISPOSIÇÕES FINAIS\nArt. 30. São vedados quaisquer procedimentos pelos ordenadores de despesas que impliquem em execução de despesas sem comprovada e suficiente disponibilidade de dotação orçamentária e sem adequação às cotas financeiras de desembolso.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. Os recursos a serem transferidos às entidades públicas e privadas para atendimento ao que dispõe o artigo 26, da Lei Complementar nº 101, de 2000, serão destinados, prioritariamente, às áreas de educação, saúde, assistência social, cultura, esporte, preservação ambiental, programas de geração de emprego e renda, turismo, participação em constituição ou aumento de capital.\n§ 1º. As entidades beneficiadas terão que apresentar plano de metas de atendimento à população e destinação dos recursos.\n§ 2º. As entidades beneficiadas com recursos públicos municipais, a qualquer título, submeter-se-ão à fiscalização do Poder Público com a finalidade de verificar o cumprimento de metas e objetivos para os quais receberam os recursos.\n§ 3º. A transferência de recursos de que trata este artigo deverá observar o instituído pela Lei nº 13.019, de 31 de julho de 2014 no que couber.\n§ 4º. À participação em constituição ou aumento de capital a que se refere o caput deste artigo, não se aplica o disposto no parágrafo anterior.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Caso o Projeto de Lei Orçamentária de 2019 não seja sancionado até 31 de dezembro de 2018, a programação dele constante poderá ser executada em cada mês, até o limite de 1/12 (um doze avos) do total de cada dotação, na forma da proposta remetida à Câmara Municipal, enquanto a respectiva lei não for sancionada.\n§ 1º. Considerar-se-á antecipação de crédito à conta da Lei Orçamentária a utilização dos recursos autorizada neste artigo.\n§ 2º. Não se incluem no limite previsto no caput deste artigo, podendo ser movimentadas em sua totalidade, as dotações para atender despesas com:\nI-pessoal e encargos sociais;\nII-benefícios previdenciários a cargo do IPACI;\nIII-serviço da dívida;\nIV-pagamento de compromissos correntes nas áreas de saúde, educação e assistência social;\nV-categorias de programação cujos recursos sejam provenientes de operações de crédito ou de transferências da União e do Estado;\nVI-categorias de programação cujos recursos correspondam à contrapartida do Município em relação àqueles recursos previstos no inciso anterior; e\nVII-conclusão de obras iniciadas em exercícios anteriores a 2018 e cujo cronograma físico estabelecido em instrumento contratual não se estenda além do primeiro semestre de 2019.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. O Poder Executivo disponibilizará, no prazo de trinta dias após a publicação da Lei Orçamentária Anual, o Quadro de Detalhamento da Despesa - QDD, discriminando a despesa por elementos, conforme a Unidade Orçamentária e respectivas categorias de programação.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. Os Créditos Especiais e Extraordinários, autorizados nos últimos quatro meses do exercício financeiro de 2018, poderão ser reabertos, no limite de seus saldos, os quais serão incorporados ao orçamento do exercício financeiro de 2019, conforme o disposto no § 2º, do artigo 167, da Constituição Federal.\nParágrafo único. Na reabertura dos créditos a que se refere este artigo, a origem de recurso deverá ser identificada como saldos de exercícios anteriores, independentemente da origem de recurso à conta da qual os créditos foram abertos.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. Cabe à Secretaria Municipal da Fazenda a instrumentação e coordenação da elaboração orçamentária de que trata esta Lei.\nParágrafo único. A Secretaria Municipal a Fazenda deliberará sobre:\nI-calendário de atividades para elaboração dos orçamentos;\nII-elaboração e distribuição dos quadros que compõem as propostas setoriais do Orçamento Anual da Administração Direta, Autarquias, Fundos, Fundações e Empresas; e\nIII-instruções para o devido preenchimento das propostas setoriais dos orçamentos de que trata esta Lei.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36. O Poder Executivo, através da Secretaria Municipal da Fazenda, estabelecerá a programação financeira, por órgãos e o cronograma anual de desembolso mensal, por grupo de natureza da despesa, bem como as metas bimestrais de arrecadação até trinta dias após a publicação da Lei Orçamentária Anual.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. Entende-se, para efeito do § 3º, do artigo 16, da Lei Complementar nº 101, de 2000, como despesas irrelevantes, aquelas cujo valor não ultrapasse, para bens e serviços, os limites dos incisos I e II do artigo 24 da Lei nº 8.666, de 21 de junho de 1993.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38. Esta lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 19 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.650, de 19 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07647",
+   "short": "Lei 7647/2018",
+   "title": "Lei nº 7.647, de 19 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/705",
+   "first_law": "lei-2018-07647",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-27",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/705/lei_7647.pdf",
+     "sha256": "b14c8e7de17531621eced99fdafa016445cd777bfab2870243601f08608f8e45",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7647/2018.\nDENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Fica denominada Rua ENEAS ANGELO DOS REIS, Rua Projetada III Seq. 2263, que inicia-se na Rua Idalina Bolognini Lima, com seu término sem saída, no Bairro Dr. Gilson Carone (conforme croqui em anexo), no Município de Cachoeiro de Itapemirim, Estado do Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 19 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.647, de 19 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07646",
+   "short": "Lei 7646/2018",
+   "title": "Lei nº 7.646, de 19 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/704",
+   "first_law": "lei-2018-07646",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-27",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/704/lei_7646.pdf",
+     "sha256": "f990536d6af48e0ca4c85f6279d10c48fa7a057cb73fbc450f140b2ea7fe71cf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7646/2018 ALTERA A REDAÇÃO DO ANEXO I DO CAPÍTULO I DA LEI 5.445, DE 02 DE JULHO DE 2003.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Anexo I, do Capítulo I, da Lei 5.445, de 02 de julho de 2007, onde se lê: \"Siqueira Lima: Inicia-se no entroncamento da Av. Beira Rio com a Rua 7 de Setembro e termina na Praça Jerônimo Monteiro\", leia-se: \"Siqueira Lima: Inicia-se no entroncamento da Av. Beira Rio com a Rua 7 de Setembro e termina na Ponte Carim Tanure\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 19 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI N° 7647/2018.\nDENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1° - Fica denominada Rua ENEAS ANGELO DOS REIS, Rua Projetada III Seq. 2263, que inicia-se na Rua Idalina Bolognini Lima, com seu término sem saída, no Bairro Dr. Gilson Carone (conforme croqui em anexo), no Município de Cachoeiro de Itapemirim, Estado do Espírito Santo.\nArt. 2° - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 19 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.646, de 19 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07644",
+   "short": "Lei 7644/2018",
+   "title": "Lei nº 7.644, de 18 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/689",
+   "first_law": "lei-2018-07644",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-20",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/689/7644.pdf",
+     "sha256": "706c6e124fb7f953051a450a868995dc85227bcc0bf7e451c6a6bc8e21fe4f76",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7644 DISPÕE SOBRE ALTERAÇÕES NA LEI N° 6.910, DE 20 DE DEZEMBRO DE 2013, QUE TRATA DA REESTRUTURAÇÃO DO REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DOS SERVIDORES DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, INSTITUÍDO PELA LEI N° 4.501, DE 25 DE MARÇO DE 1998 E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Inciso III, os § 7º, § 10 e § 14 todos do artigo 15 da Lei n° 6.910/2013 passam a vigorar com a seguinte redação:\n\"Art. 15 (...) (...)\nIII - Pelo Poder Executivo, incluídas suas autarquias e fundações e, pelo Poder Legislativo, com alíquota de 15,90% (quinze vírgula noventa por cento), calculada sobre a remuneração, dos servidores ativos previstos no inciso I deste artigo.\"\n(...)\n§7º. O Município de Cachoeiro de Itapemirim, através dos patrocinadores do IPACI: Prefeitura, Câmara dos Vereadores, autarquias e fundações, em adição a sua Contribuição Previdenciária, prevista no inciso III deste artigo, é o responsável, obrigatoriamente, pela realização de aportes mensais ao IPACI, com o objetivo de manter o equilíbrio financeiro e atuarial do RPPS, sendo cobradas, em caso de atraso no repasse do aporte, correção de valores, juros e multa, nos mesmos termos do § 2º do artigo 22 desta Lei.\n(...)\n§ 10. O valor dos aportes a que se refere o §7º deste artigo, a cada competência, não poderá ser inferior à folha mensal de benefícios dos segurados que constituem a Base de Cálculo dos Aportes prevista no parágrafo anterior.\n(...)\n§ 14. O Município de Cachoeiro de Itapemirim através dos patrocinadores do IPACI: Prefeitura, Câmara dos Vereadores, autarquias e fundações, realizarão os aportes previstos no § 7º, deste Artigo, por meio de depósito em moeda corrente vigente no país, com o objetivo de capitalizar o IPACI.\n(...)\n§ 18. Ficam revogados os § 15 e 17 do Artigo 15 da Lei N° 6.910, de 20 de dezembro de 2013.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica incluído na Lei n° 6.910/2013, o artigo 60-A, com a seguinte redação:\n\"Art. 60-A. No caso da servidora, após aprovação em concurso público e convocação, comprovar o nascimento de filho antes de tomar posse, em período inferior ao estabelecido no artigo 59 desta Lei e em seu Parágrafo Primeiro, será devido o salário-maternidade proporcional ao período restante.\n§ 1º. O tempo de recebimento de salário-maternidade será calculado considerando-se a data de nascimento ou adoção da criança e a data da efetiva posse;\n§ 2º. Se o prazo restante para fruição do salário-maternidade for igual ou inferior a 60 (sessenta dias), seu pagamento será custeado integralmente pelo Tesouro Municipal;\n§ 3º. No caso de adoção, os prazos para fruição do salário-maternidade considerarão aqueles estabelecidos no artigo 60 desta Lei.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O parágrafo 2º do artigo 67, da Lei n° 6.910/2013, passa a vigorar com a seguinte redação:\n\"Art. 67 (...) (...)\n§ 2°. Sempre que houver extinção de uma cota de pensão, o valor dela será revertido aos dependentes cotistas remanescentes, hipótese que se procederá a novo cálculo e rateio do benefício entre os dependentes remanescentes.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Ficam acrescentados os §§ 5º e 6º ao artigo 67, da Lei n° 6.910/2013 que passam a vigorar com a seguinte redação:\n\"Art. 67 (...) (...)\n§ 5º. A existência de cônjuge ausente, assim considerado pela legislação civil, não exclui do direito à pensão por morte o PODER EXECUTIVO MUNICIPAL VICTOR DA SILVA COELHO Prefeito Municipal JONAS NOGUEIRA DIAS JUNIOR Vice - Prefeito DIÁRIO OFICIAL DO MUNICÍPIO Prefeitura Municipal de Cachoeiro de Itapemirim Secretaria Municipal de Administração Rua Brahim Antônio Seder, 34 - 3° Andar - Centro Cachoeiro de Itapemirim - ES E-mail: pmci.diario.oficial@gmail.com Publicações e Contatos (28) 3521-2001 Diário Oficial (28) 3522-4708 Cachoeiro de Itapemirim (ES), quinta-feira, 20 de dezembro de 2018 DOM nº 5727 Página 7 Secretaria Municipal de Administração - SEMAD companheiro ou a companheira, que reaparecendo somente fará jus ao benefício ou cota deste, a partir da data de sua habilitação e mediante prova de dependência econômica.\n§ 6º. Perde o direito à pensão por morte o cônjuge, o companheiro ou a companheira se comprovada, a qualquer tempo, simulação ou fraude no casamento ou na união estável, ou a formalização desses com o fim exclusivo de constituir benefício previdenciário, apuradas em processo administrativo e/ou judicial nos quais será assegurado o direito ao contraditório e à ampla defesa.\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica incluído na Lei n° 6.910/2013, o artigo 68-A, com a seguinte redação:\n\"Art. 68-A. A pensão por morte, havendo mais de um pensionista, será rateada entre todos em parte iguais, observado o que disciplina o artigo 68, desta Lei.\n§ 1º. O direito à percepção de cada cota individual cessará:\nI - pela morte do pensionista;\nII - para o filho, a pessoa a ele equiparada ou irmão, de ambos os sexos, ao completar vinte e um anos de idade, salvo se for inválido ou tiver deficiência intelectual ou mental ou deficiência grave;\nIII - para filho ou irmão inválido, pela cessação da invalidez;\nIV - pelo decurso do prazo de recebimento de pensão pelo cônjuge, companheiro ou companheira, nos termos desta Lei.\na) se inválido ou com deficiência, pela cessação da invalidez ou pelo afastamento da deficiência, respeitados os períodos mínimos decorrentes da aplicação das alíneas \"b\" e \"c\";\nb) em 4 (quatro) meses, se o óbito ocorrer sem que o segurado tenha vertido 18 (dezoito) contribuições mensais ou se o casamento ou a união estável tiverem sido iniciados em menos de 2 (dois) anos antes do óbito do segurado;\nc) transcorridos os seguintes períodos, estabelecidos de acordo com a idade do beneficiário na data de óbito do segurado, se o óbito ocorrer depois de vertidas 18 (dezoito) contribuições mensais e pelo menos 2 (dois) anos após o início do casamento ou da união estável:\n1) 3 (três) anos, com menos de 21 (vinte e um) anos de idade;\n2) 6 (seis) anos, entre 21 (vinte e um) e 26 (vinte e seis) anos de idade;\n3) 10 (dez) anos, entre 27 (vinte e sete) e 29 (vinte e nove) anos de idade;\n4) 15 (quinze) anos, entre 30 (trinta) e 40 (quarenta) anos de idade;\n5) 20 (vinte) anos, entre 41 (quarenta e um) e 43 (quarenta e três) anos de idade;\n6) vitalícia, com 44 (quarenta e quatro) ou mais anos de idade.\n§ 2°. Serão aplicados, conforme o caso, a regra contida na alínea \"a\" ou os prazos previstos na alínea \"c\", ambas do inciso V, do § 1o, se o óbito do segurado decorrer de acidente de qualquer natureza ou de doença profissional ou do trabalho, independentemente do recolhimento de 18 (dezoito) contribuições mensais ou da comprovação de 2 (dois) anos de casamento ou de união estável.\n§ 3º. O Chefe do Poder Executivo Municipal, por meio de decreto, poderá fixar, em números inteiros, novas idades para os fins previstos na alínea \"c\" do Inciso IV, sempre que, pro ato do Ministro do Estado da Fazenda, ou da Secretaria da Previdência, houver mudança equiparada às referidas idades, decorrente de nova expectativa de sobrevida da população ao nascer.\n§ 4º. Os tempos de contribuição ao Regime Geral de Previdência Social e/ou a outro Regime Próprio de Previdência Social (RPPS) serão considerados na contagem das 18 (dezoito) contribuições mensais de que trata alínea \"b\" do Inciso IV deste artigo.\"\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O artigo 98, da Lei n° 6.910/2013 passa a vigorar com a seguinte redação:\n\"Art. 98. Esta Lei entrará em vigor na data de sua publicação, mantido os efeitos da lei anterior em reedição, revogando-se expressamente a Lei nº. 5.724, de 1º de julho de 2005 e Lei nº.\n6.149, de 12 de setembro de 2008, revogando-se também, o artigo 8º; o §2º, do artigo 65 e o Parágrafo único, do artigo 68, todos da Lei nº. 3.995/1994, revogando-se ainda, os artigos 82 a 88, 91 a 94 da Lei nº. 4009/94 e o artigo 202, da Lei nº. 4009/94, no que confrontarem aos dispostos desta Lei.\"\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data da sua publicação, revogando as disposições em contrário.\nCachoeiro de Itapemirim/ES, 18 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.644, de 18 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07643",
+   "short": "Lei 7643/2018",
+   "title": "Lei nº 7.643, de 17 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/688",
+   "first_law": "lei-2018-07643",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-19",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/688/7643.pdf",
+     "sha256": "06f5943c9135d0ba22b054c86bc9bb27eb72fdb1eccd768a206b50ba1dd20746",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7643 REGULAMENTA A GESTÃO DA ILHA DO MEIRELLES POR PARTE DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Ilha do Meirelles é uma Estação de Proteção e Educação Ambiental, doada pelo Sr. Newton Meirelles ao Município de Cachoeiro de Itapemirim através de Escritura Pública de Doação de Direitos de Posse Gratuita, no ano de 1988, que passa a ter o seu uso regulamentado através da presente Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O Município de Cachoeiro de Itapemirim é o responsável pela área de que trata o artigo 1° desta Lei e, portanto, deverá zelar pela manutenção do espaço, edificações, equipamentos e ponte de acesso; pela preservação ambiental permanente de sua fauna e flora, a sua recuperação, além de exercer a vigilância e fiscalização do local, e criar condições para que a atual e as futuras Administrações e seus gestores atuem em prol das finalidades desta Lei, sob pena de anulação da doação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° No interesse do Município fica o Poder Executivo autorizado a celebrar convênios, firmar termos de cooperação técnica e parcerias com organizações da sociedade civil, nos termos da Lei Federal n° 13.019/14, regulamentada pelo Decreto Municipal n° 27.391/17, com vistas a utilizar o espaço para a educação de crianças, adolescentes e jovens na defesa do meio ambiente, além de despertar o amor pela natureza e, ainda, para a implantação e manutenção de Estação Ambiental voltada para as experiências científicas e novas dinâmicas destinadas à recuperação e manutenção da biodiversidade do local. Serão contempladas, ainda, ações de natureza sócio-educacional voltadas para o atendimento das comunidades do entorno da Ilha, valorizando seus habitantes, principalmente, crianças, jovens e idosos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Fica também, o Município responsável em manter a fauna local, podendo ainda, introduzir outros animais dessa mesma fauna sob orientações técnicas, com vistas a otimizar o equilíbrio ecológico e enriquecer a experiência de visitação das crianças, estudantes e do publico em geral.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Fica ainda, o Município responsável em manter a flora local, além de adotar sempre que necessário as técnicas de controle de pragas e manejo da flora e, também, de poder realizar o plantio de indivíduos arbóreos, sob orientações técnicas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° O Município poderá instituir comissões e/ou comitês de gestão constituídos por representantes dos Poderes Executivo e Legislativo Municipal e da Sociedade Civil com a finalidade de discutir e propor ações a serem implantadas, visando o correto uso da área de que trata a presente Lei, além de exercer um papel fiscalizador.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Fica o Poder Executivo autorizado a baixar Decreto disciplinando a presente Lei no que couber.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° Para fazer face às despesas com a manutenção e a preservação da Ilha do Meirelles fica o Poder Executivo autorizado a abrir créditos especiais, criar, transferir ou suplementar dotações orçamentárias, após autorização legislativa, além de poder utilizar recursos de fundos municipais.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9°",
+       "kind": "article",
+       "text": "Art. 9° Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 17 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.643, de 17 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07642",
+   "short": "Lei 7642/2018",
+   "title": "Lei nº 7.642, de 14 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/687",
+   "first_law": "lei-2018-07642",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-18",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/687/7642.pdf",
+     "sha256": "ff78ed8acd3efa7ab97d623567c42e7983978f4c086e0dca838fed90a6bffd19",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7642 DISPÕE SOBRE A ALTERAÇÃO DOS ARTIGOS 22, 23, 24, 25 E 27 DA LEI N° 7227, DE 02 DE JULHO DE 2015 - CÓDIGO MUNICIPAL DE POSTURAS DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O artigo 22 da Lei n° 7227, de 02 de julho de 2015, passa a viger com a seguinte redação:\n\"Art. 22. Da aplicação de medidas elencadas neste Código caberá ao infrator o direito de apresentar defesa em primeira instância ao Secretário Municipal da pasta, no prazo de 7 (sete) dias, a contar da data de recebimento do auto de infração.\nParágrafo único. A defesa conterá:\nI - nome da autoridade que a julgará;\nII - qualificação do recorrente;\nIII - fundamentação do fato e de direito do recurso;\nIV - pedido pertinente ao caso.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O artigo 23 da Lei n° 7227, de 02 de julho de 2015, passa a viger com a seguinte redação:\n\"Art. 23. Enquanto perdurar a interposição do recurso de que trata o artigo 22, será suspenso o prazo para o pagamento da multa.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O artigo 24 da Lei n° 7227, de 02 de julho de 2015, passa a viger com a seguinte redação:\n\"Art. 24. O recurso administrativo será encaminhado ao Auditor Fiscal autuante para que se manifeste, via relatório motivado, no prazo de 10 (dez) dias, contados da data do recebimento do documento, não devendo ir a julgamento sem o devido parecer da autoridade fiscal.\n§ 1º. Após instruído com o relatório motivado do Auditor Fiscal autuante, o Recurso Administrativo será imediatamente encaminhado à Procuradoria Geral do Município para manifestação e posteriormente ao Secretário Municipal da pasta, para análise e decisão no prazo de 30 (trinta) dias.\n§ 2º. Após decisão do recurso o processo deverá ser encaminhado ao Auditor Fiscal autuante para ciência.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O artigo 25 da Lei n° 7227, de 02 de julho de 2015, passa a viger com a seguinte redação:\n\"Art. 25. Da decisão do julgamento, o infrator será comunicado \"de ofício\", podendo interpor novo recurso no prazo de 30 dias contado da ciência da decisão de primeira instância.\n§1º. Fica estabelecido que será competente para julgar na esfera administrativa, em segunda instância, a Junta de Julgamento de Recursos Administrativos (JJRA), que no gozo de suas atribuições, poderá reformar a decisão de primeira instância, no todo ou em parte.\n§2º. É vedado reunir em uma só petição recursos referentes a mais de uma decisão, ainda que versem sobre o mesmo assunto e alcancem o mesmo contribuinte.\n§ 3º. A decisão da Junta de Julgamento de Recursos Administrativos (JJRA) encerrará a fase de litígio na esfera administrativa.\n§ 4°. A interposição de recurso em segunda instância terá efeito suspensivo.\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O artigo 27 da Lei n° 7227, de 02 de julho de 2015, passa a viger com a seguinte redação:\n\"Art. 27 A Junta de Julgamento de Recursos Administartivos (JJRA) será constituída por:\nI - Um Auditor Fiscal de Posturas;\nII - Um servidor efetivo indicado pelo Prefeito e sem vínculo com o setor de fiscalização;\nIII - Um representante da Procuradoria Geral do Município;\nIV - Um representante da sociedade civil.\"\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data da sua publicação, revogando-se as disposições em contrário, em especial os §§ 1°, 2° e 3° do artigo 23 da Lei n° 7227/2015.\nCachoeiro de Itapemirim-ES, 14 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.642, de 14 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07640",
+   "short": "Lei 7640/2018",
+   "title": "Lei nº 7.640, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/680",
+   "first_law": "lei-2018-07640",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/680/7640.pdf",
+     "sha256": "e60cc63d7a80444fafb9ce453791149ffa92cac3554bd09fba33032bab4e9e9f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7640/2018 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada Rua \"VILARINO PIRES DE ALMEIDA\", sendo esta sem saída e iniciando na Av. Antônio Alves (Lei 4550/1998), no Bairro São Lucas em Cachoeiro de Itapemirim-ES.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.640, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07639",
+   "short": "Lei 7639/2018",
+   "title": "Lei nº 7.639, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/679",
+   "first_law": "lei-2018-07639",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/679/7639.pdf",
+     "sha256": "84f6e1c8545a5a970ca0f3ff563e8465de598019e21e936a8320fef479b2da01",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7639/2018 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado Beco \"NELSON MANOEL BOVIAL\", sendo este sem saída e iniciando na Rua João Brandão Filho (Lei 6037/2007), no Bairro Agostinho Simonato.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7640/2018 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada Rua \"VILARINO PIRES DE ALMEIDA\", sendo esta sem saída e iniciando na Av. Antônio Alves (Lei 4550/1998), no Bairro São Lucas em Cachoeiro de Itapemirim-ES.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.639, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07638",
+   "short": "Lei 7638/2018",
+   "title": "Lei nº 7.638, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/678",
+   "first_law": "lei-2018-07638",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/678/7638.pdf",
+     "sha256": "ce111423980398bcad7275137ebcfe83bb1d84e8866253ea03058254655897a5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7638/2018 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado Beco \"Maria da Conceição Magefeste\", sendo este sem saída e iniciando na Rua Artur Prata, no Bairro Nossa Senhora de Fátima em Cachoeiro de Itapemirim - ES, conforme croqui em anexo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7639/2018 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominado Beco \"NELSON MANOEL BOVIAL\", sendo este sem saída e iniciando na Rua João Brandão Filho (Lei 6037/2007), no Bairro Agostinho Simonato.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7640/2018 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada Rua \"VILARINO PIRES DE ALMEIDA\", sendo esta sem saída e iniciando na Av. Antônio Alves (Lei 4550/1998), no Bairro São Lucas em Cachoeiro de Itapemirim-ES.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.638, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07637",
+   "short": "Lei 7637/2018",
+   "title": "Lei nº 7.637, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/677",
+   "first_law": "lei-2018-07637",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/677/7637.pdf",
+     "sha256": "ef0e5cb01e8cdd87b06b4f0a6231a9a4e74d567f5d53365c0341b00ee37162b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7637/2018 DISPÕE SOBRE DENOMINAÇÃO DE VIA PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Estrada \"Jacy Henrique da Silva\", a via que inicia-se na CIT 118, e termina na Rua Jovino Fardim Perim, até o limite do bairro Coronel Borges com a localidade Timbó. Pertencente ao Plano Rodoviário Municipal Rural, identificada pela nomenclatura técnica CIT 372.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições contrárias.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7638/2018 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominado Beco \"Maria da Conceição Magefeste\", sendo este sem saída e iniciando na Rua Artur Prata, no Bairro Nossa Senhora de Fátima em Cachoeiro de Itapemirim - ES, conforme croqui em anexo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7639/2018 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominado Beco \"NELSON MANOEL BOVIAL\", sendo este sem saída e iniciando na Rua João Brandão Filho (Lei 6037/2007), no Bairro Agostinho Simonato.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7640/2018 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada Rua \"VILARINO PIRES DE ALMEIDA\", sendo esta sem saída e iniciando na Av. Antônio Alves (Lei 4550/1998), no Bairro São Lucas em Cachoeiro de Itapemirim-ES.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.637, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07636",
+   "short": "Lei 7636/2018",
+   "title": "Lei nº 7.636, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/676",
+   "first_law": "lei-2018-07636",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/676/7636.pdf",
+     "sha256": "e630907774ecf548cdc89524ad16d469c6edbe9e009df7fa2404e526853514ee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7636/2018 DENOMINA LOGRADOURO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada Rua \"DIVA CANDIDA PIM\", a Rua Projetada Sequencial 2943, que inicia-se no entroncamento da rua Honorina de Oliveira com a Rua Manoel Braga Machado e termina na Rua Lucinia Braga Machado (conforme croqui em anexo), no Bairro Ferroviários, no Município de Cachoeiro de Itapemirim, Estado do Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7637/2018 DISPÕE SOBRE DENOMINAÇÃO DE VIA PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Estrada \"Jacy Henrique da Silva\", a via que inicia-se na CIT 118, e termina na Rua Jovino Fardim Perim, até o limite do bairro Coronel Borges com a localidade Timbó. Pertencente ao Plano Rodoviário Municipal Rural, identificada pela nomenclatura técnica CIT 372.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições contrárias.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7638/2018 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominado Beco \"Maria da Conceição Magefeste\", sendo este sem saída e iniciando na Rua Artur Prata, no Bairro Nossa Senhora de Fátima em Cachoeiro de Itapemirim - ES, conforme croqui em anexo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7639/2018 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominado Beco \"NELSON MANOEL BOVIAL\", sendo este sem saída e iniciando na Rua João Brandão Filho (Lei 6037/2007), no Bairro Agostinho Simonato.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7640/2018 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada Rua \"VILARINO PIRES DE ALMEIDA\", sendo esta sem saída e iniciando na Av. Antônio Alves (Lei 4550/1998), no Bairro São Lucas em Cachoeiro de Itapemirim-ES.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.636, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07635",
+   "short": "Lei 7635/2018",
+   "title": "Lei nº 7.635, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/675",
+   "first_law": "lei-2018-07635",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/675/7635.pdf",
+     "sha256": "bf2e68fc597c8d43fb2c92388787803f4d847e6c125bc89b92dbbec5700ed76b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7635/2018 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada Rua \"Ambrósio Carlos Pirovani\", hoje reconhecida como Rua Projetada 06, sendo esta iniciando na Rua Cláudio Andrade e terminando na Rua Armindo João Fiório, no Bairro Boa Vista em Cachoeiro de Itapemirim - ES, conforme croqui em anexo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7636/2018 DENOMINA LOGRADOURO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada Rua \"DIVA CANDIDA PIM\", a Rua Projetada Sequencial 2943, que inicia-se no entroncamento da rua Honorina de Oliveira com a Rua Manoel Braga Machado e termina na Rua Lucinia Braga Machado (conforme croqui em anexo), no Bairro Ferroviários, no Município de Cachoeiro de Itapemirim, Estado do Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7637/2018 DISPÕE SOBRE DENOMINAÇÃO DE VIA PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Estrada \"Jacy Henrique da Silva\", a via que inicia-se na CIT 118, e termina na Rua Jovino Fardim Perim, até o limite do bairro Coronel Borges com a localidade Timbó. Pertencente ao Plano Rodoviário Municipal Rural, identificada pela nomenclatura técnica CIT 372.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições contrárias.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7638/2018 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominado Beco \"Maria da Conceição Magefeste\", sendo este sem saída e iniciando na Rua Artur Prata, no Bairro Nossa Senhora de Fátima em Cachoeiro de Itapemirim - ES, conforme croqui em anexo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7639/2018 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominado Beco \"NELSON MANOEL BOVIAL\", sendo este sem saída e iniciando na Rua João Brandão Filho (Lei 6037/2007), no Bairro Agostinho Simonato.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7640/2018 DENOMINA VIA PÚBLICA DO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada Rua \"VILARINO PIRES DE ALMEIDA\", sendo esta sem saída e iniciando na Av. Antônio Alves (Lei 4550/1998), no Bairro São Lucas em Cachoeiro de Itapemirim-ES.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.635, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07634",
+   "short": "Lei 7634/2018",
+   "title": "Lei nº 7.634, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/674",
+   "first_law": "lei-2018-07634",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/674/7634.pdf",
+     "sha256": "48459f8a955c88bd969a7348e47425d520039ffc2ff3d4dbdc4536a1a7eb70b8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7634/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"SÉRGIO SAMPAIO\", a via local número 16 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.634, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07633",
+   "short": "Lei 7633/2018",
+   "title": "Lei nº 7.633, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/673",
+   "first_law": "lei-2018-07633",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/673/7633.pdf",
+     "sha256": "1a41240ba9742e082960737a93281f1814543a944c7bcba4ed7ae6e73619e66c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7633/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"MARIA DA PENHA\", a via local número 15 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7634/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"SÉRGIO SAMPAIO\", a via local número 16 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.633, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07632",
+   "short": "Lei 7632/2018",
+   "title": "Lei nº 7.632, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/672",
+   "first_law": "lei-2018-07632",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/672/7632.pdf",
+     "sha256": "6636fc25e6d3cde664a352e99fbccaf3e2f0e8ab4f1d2aab076ab3265ea481aa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7632/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"CELINA GUIMARÃES VIANA\", a via local número 14 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7633/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"MARIA DA PENHA\", a via local número 15 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7634/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"SÉRGIO SAMPAIO\", a via local número 16 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.632, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07631",
+   "short": "Lei 7631/2018",
+   "title": "Lei nº 7.631, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/671",
+   "first_law": "lei-2018-07631",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/671/7631.pdf",
+     "sha256": "7166556d9ee6a6f1f80a0aca970212fb00306ff1f8fa9fae864e45d99e0b5d88",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7631/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"DORA VIVACQUA\", a via local número 13 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7632/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"CELINA GUIMARÃES VIANA\", a via local número 14 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7633/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"MARIA DA PENHA\", a via local número 15 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7634/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"SÉRGIO SAMPAIO\", a via local número 16 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.631, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07630",
+   "short": "Lei 7630/2018",
+   "title": "Lei nº 7.630, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/670",
+   "first_law": "lei-2018-07630",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/670/7630.pdf",
+     "sha256": "f1b9bebb78a740e5d87198b73de2bbf2bb876c83c75b2fb16bd5d35942bae225",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7630/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"JOANA D'ARC\", a via local número 12 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7631/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"DORA VIVACQUA\", a via local número 13 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7632/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"CELINA GUIMARÃES VIANA\", a via local número 14 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7633/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"MARIA DA PENHA\", a via local número 15 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7634/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"SÉRGIO SAMPAIO\", a via local número 16 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.630, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07629",
+   "short": "Lei 7629/2018",
+   "title": "Lei nº 7.629, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/669",
+   "first_law": "lei-2018-07629",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/669/7629.pdf",
+     "sha256": "469b5f78113b5d282976cd19cb394cf0c5057563c845f9c58981f4c94b824b5b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7629/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"NELSON MANDELA\", a via local número 11 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7630/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"JOANA D'ARC\", a via local número 12 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7631/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"DORA VIVACQUA\", a via local número 13 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7632/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"CELINA GUIMARÃES VIANA\", a via local número 14 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7633/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"MARIA DA PENHA\", a via local número 15 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7634/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"SÉRGIO SAMPAIO\", a via local número 16 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.629, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07628",
+   "short": "Lei 7628/2018",
+   "title": "Lei nº 7.628, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/668",
+   "first_law": "lei-2018-07628",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/668/7628.pdf",
+     "sha256": "c7b9937ea1bf5ddd89a77a2c4549a89d01124810adb384d8aaf00f731819e1e7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7628/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"MAHATMA GHANDHI\", a via local número 10 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.628, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07627",
+   "short": "Lei 7627/2018",
+   "title": "Lei nº 7.627, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/667",
+   "first_law": "lei-2018-07627",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/667/7627.pdf",
+     "sha256": "e6b5c89c5ce4abc41a4b18c72a739ee62eaaacae614677eaca935f2fbf4c398c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7627/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"FREI CANECA\", a via local número 09 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7628/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"MAHATMA GHANDHI\", a via local número 10 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.627, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07626",
+   "short": "Lei 7626/2018",
+   "title": "Lei nº 7.626, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/666",
+   "first_law": "lei-2018-07626",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/666/7626.pdf",
+     "sha256": "57838b48ef6215b7dbd813a8c9b5f83689dce7c0d086e282d6c212f99c41adb2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7626/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"MARTIN LUTHER KING\", a via local número 08 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7627/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"FREI CANECA\", a via local número 09 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7628/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"MAHATMA GHANDHI\", a via local número 10 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.626, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07625",
+   "short": "Lei 7625/2018",
+   "title": "Lei nº 7.625, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/665",
+   "first_law": "lei-2018-07625",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/665/7625.pdf",
+     "sha256": "4d01de244986287c9da994fa74cedeca932bd25539c8b43f2e6b67378a7276e9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7625/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"PAULO FREIRE\", a via local número 07 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7626/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"MARTIN LUTHER KING\", a via local número 08 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7627/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"FREI CANECA\", a via local número 09 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7628/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"MAHATMA GHANDHI\", a via local número 10 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.625, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07624",
+   "short": "Lei 7624/2018",
+   "title": "Lei nº 7.624, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/664",
+   "first_law": "lei-2018-07624",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/664/7624.pdf",
+     "sha256": "bddfa7426d7331b3005668ae2f27bd2ec301633db69d65bddf13631364f6c56b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7624/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"Madre Teresa de Calcutá\", a via local número 06 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7625/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"PAULO FREIRE\", a via local número 07 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7626/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"MARTIN LUTHER KING\", a via local número 08 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7627/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"FREI CANECA\", a via local número 09 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7628/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"MAHATMA GHANDHI\", a via local número 10 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.624, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07623",
+   "short": "Lei 7623/2018",
+   "title": "Lei nº 7.623, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/663",
+   "first_law": "lei-2018-07623",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/663/7623.pdf",
+     "sha256": "73ba506c8e820aea67e02b5d85014c8c233fac1cc4cd64f6445593b6a815b6eb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7623/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"OSKAR SCHINDLER\", a via local número 05 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7624/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"Madre Teresa de Calcutá\", a via local número 06 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7625/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"PAULO FREIRE\", a via local número 07 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7626/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"MARTIN LUTHER KING\", a via local número 08 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7627/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"FREI CANECA\", a via local número 09 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\nALEXANDRE BASTOS RODRIGUES Presidente LEI Nº 7628/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\nArt. 1º - Fica denominada como Rua \"MAHATMA GHANDHI\", a via local número 10 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.623, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2018-07622",
+   "short": "Lei 7622/2018",
+   "title": "Lei nº 7.622, de 6 de dezembro de 2018",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/662",
+   "first_law": "lei-2018-07622",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2018-12-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2018/662/7622.pdf",
+     "sha256": "137ad594da84b97f099a576fe1482046c637e585c7f490c57421920902e5ccce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7622/2018 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"MARIA QUITÉRIA\", a via local número 04 do Loteamento Liberdade, localizado no Bairro Marbrasa, no Município de Cachoeiro de Itapemirim, Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim - ES, 06 de dezembro de 2018.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.622, de 6 de dezembro de 2018; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

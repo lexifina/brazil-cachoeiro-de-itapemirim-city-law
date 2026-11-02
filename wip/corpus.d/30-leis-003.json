@@ -1,0 +1,1254 @@
+{
+ "country": {
+  "code": "BR-ES-CACHOEIRO-DE-ITAPEMIRIM",
+  "name": "Cachoeiro de Itapemirim",
+  "slug": "brazil-cachoeiro-de-itapemirim-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cachoeiro de Itapemirim (SAPL)",
+   "email": "sapl@cachoeirodeitapemirim.es.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cachoeiro de Itapemirim, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cachoeirodeitapemirim.es.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cachoeiro de Itapemirim, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Cachoeiro de Itapemirim, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cachoeirodeitapemirim.es.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "22 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2019-07723": {
+   "label": "Lei nº 7.723, de 20 de agosto de 2019",
+   "title": "DENOMINA VIA PÚBLICA NO DISTRITO DE BURARAMA, MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM - ES. (RUA PAULO DORIGHETO).",
+   "kind": "law",
+   "enacted": "2019-08-20",
+   "published": "2019-09-20",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/913",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07722": {
+   "label": "Lei nº 7.722, de 20 de agosto de 2019",
+   "title": "DENOMINA VIA PÚBLICA NO DISTRITO DE BURARAMA, MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM - ES (RUA GABRIEL GAVA).",
+   "kind": "law",
+   "enacted": "2019-08-20",
+   "published": "2019-09-20",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/912",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07719": {
+   "label": "Lei nº 7.719, de 20 de agosto de 2019",
+   "title": "DENOMINA \"RUA RUTH MARIA MELLO\", A RUA PROJETADA LOCALIZADA ENTRE A RUA TEOTONIO SOUTO MACHADO E RUA PLÍNIO VIEIRA MACHADO, BAIRRO IBITIQUARA, NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-08-20",
+   "published": "2019-09-20",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/909",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07721": {
+   "label": "Lei nº 7.721, de 13 de agosto de 2019",
+   "title": "DENOMINA VIA PÚBLICA NO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS. (RUA ROMILDO PASSONI, BAIRRO SÃO FRANCISCO DE ASSIS.)",
+   "kind": "law",
+   "enacted": "2019-08-13",
+   "published": "2019-09-20",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/911",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07720": {
+   "label": "Lei nº 7.720, de 13 de agosto de 2019",
+   "title": "DECLARA DE UTILIDADE PÚBLICA O \"PROJETO BEM ME QUER FELIZ\", E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-08-13",
+   "published": "2019-09-20",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/910",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07707": {
+   "label": "Lei nº 7.707, de 16 de julho de 2019",
+   "title": "ALTERA ARTIGO QUE TRATA DA REMUNERAÇÃO DOS CARGOS EM COMISSÃO DE PROVIMENTO EFETIVO E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-07-16",
+   "published": "2019-07-19",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/863",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07708": {
+   "label": "Lei nº 7.708, de 9 de julho de 2019",
+   "title": "AUTORIZA O PODER EXECUTIVO A CONTRATAR OPERAÇÃO DE CRÉDITO COM O BANCO DO BRASIL S.A., COM A GARANTIA DA UNIÃO E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-07-09",
+   "published": "2019-07-31",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/866",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07703": {
+   "label": "Lei nº 7.703, de 26 de junho de 2019",
+   "title": "INSTITUI NO ÂMBITO MUNICIPAL, O MÊS DA FAMÍLIA, A SER COMEMORADO NO MÊS DE MAIO E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-06-26",
+   "published": "2019-07-01",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/851",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07702": {
+   "label": "Lei nº 7.702, de 26 de junho de 2019",
+   "title": "DISPÕE SOBRE A INSTITUIÇÃO DO DIA MUNICIPAL DO CELÍACO NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2019-06-26",
+   "published": "2019-07-01",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/850",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07701": {
+   "label": "Lei nº 7.701, de 26 de junho de 2019",
+   "title": "INSTITUI A SEMANA DE PREVENÇÃO E COMBATE À DEPRESSÃO PÓS-PARTO NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2019-06-26",
+   "published": "2019-07-01",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/849",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07700": {
+   "label": "Lei nº 7.700, de 26 de junho de 2019",
+   "title": "DISPÕE SOBRE ALTERAÇÕES NA LEI 6910/2013 - QUE TRATA DA REESTRUTURAÇÃO DO REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DOS SERVIDORES DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM , INSTITUÍDO PELA LEI N°4.501 DE 25 DE MARÇO DE 1998, ALTERAÇÕES NA LEI 7030/2014 .",
+   "kind": "law",
+   "enacted": "2019-06-26",
+   "published": "2019-06-27",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/864",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07711": {
+   "label": "Lei nº 7.711, de 18 de junho de 2019",
+   "title": "DISPÕE SOBRE A OBRIGATORIEDADE, NO ÂMBITO DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, DA DIVULGAÇÃO NO SITE DA PREFEITURA MUNICIPAL, INFORMAÇÕES SOBRE OBRAS PÚBLICAS MUNICIPAIS PARALISADAS.",
+   "kind": "law",
+   "enacted": "2019-06-18",
+   "published": "2019-08-15",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/874",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07710": {
+   "label": "Lei nº 7.710, de 18 de junho de 2019",
+   "title": "PROÍBE O ATENDIMENTO A IDOSOS, GESTANTES, LACTANTES, PESSOAS COM CRIANÇA DE COLO E PORTADORES DE NECESSIDADES ESPECIAIS NO PISO SUPERIOR DAS AGÊNCIAS BANCÁRIAS NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-06-18",
+   "published": "2019-08-15",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/873",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07699": {
+   "label": "Lei nº 7.699, de 18 de junho de 2019",
+   "title": "DISPÕE SOBRE A ALTERAÇÃO DOS ARTIGOS 9º, 22, 24 - § 1º, ART. 25 - § 1º E 3º, E REVOGA O ARTIGO 27 DA LEI Nº 7227, DE 02 DE JULHO DE 2015 - CÓDIGO MUNICIPAL DE POSTURAS DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-06-18",
+   "published": "2019-06-27",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/885",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07694": {
+   "label": "Lei nº 7.694, de 4 de junho de 2019",
+   "title": "AUTORIZA O IPACI - INSTITUTO DE PREVIDÊNCIA DE CACHOEIRO DE ITAPEMIRIM - ES, NA FORMA DO ARTIGO 11 DA LEI 6910/2013, A ALIENAR BENS IMÓVEIS.",
+   "kind": "law",
+   "enacted": "2019-06-04",
+   "published": "2019-06-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/824",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07691": {
+   "label": "Lei nº 7.691, de 14 de maio de 2019",
+   "title": "CRIA ESCOLA MUNICIPAL DE EDUCAÇÃO BÁSICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS. (EMEB PROFª. VALÉRIA AQUINO VIANA), NO DISTRITO DE ITAOCA.",
+   "kind": "law",
+   "enacted": "2019-05-14",
+   "published": "2019-05-14",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/794",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07690": {
+   "label": "Lei nº 7.690, de 14 de maio de 2019",
+   "title": "AUTORIZA O PODER EXECUTIVO MUNICIPAL A ABERTURA DE CRÉDITO ESPECIAL PARA INCLUSÃO DE DESPESA NÃO PREVISTA NO INSTITUTO DE PREVIDÊNCIA DE CACHOEIRO DE ITAPEMIRIM - IPACI E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-05-14",
+   "published": "2019-05-14",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/793",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07680": {
+   "label": "Lei nº 7.680, de 16 de abril de 2019",
+   "title": "ALTERA E ACRESCENTA DISPOSITIVOS NA LEI Nº 7515, DE 01 DE DEZEMBRO DE 2017, QUE TRATA DA TARIFA SOCIAL DE ÁGUA E ESGOTO.",
+   "kind": "law",
+   "enacted": "2019-04-16",
+   "published": "2019-04-16",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/780",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07679": {
+   "label": "Lei nº 7.679, de 2 de abril de 2019",
+   "title": "ALTERA DISPOSITIVOS DA LEI Nº 7654, DE 26 DE DEZEMBRO DE 2018, QUE DISPÕE SOBRE AS NORMAS DE CONDUTA DOS SERVIDORES DA GUARDA CIVIL DE CACHOEIRO DE ITAPEMIRIM, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-04-02",
+   "published": "2019-04-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/791",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07678": {
+   "label": "Lei nº 7.678, de 2 de abril de 2019",
+   "title": "ALTERA DISPOSITIVOS DA LEI Nº 7653, DE 26 DE DEZEMBRO DE 2018, QUE DISPÕE SOBRE A ESTRUTURA, ATRIBUIÇÕES E ORGANIZAÇÃO DA OUVIDORIA E DA CORREGEDORIA DA GUARDA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-04-02",
+   "published": "2019-04-12",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/790",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07692": {
+   "label": "Lei nº 7.692, de 26 de março de 2019",
+   "title": "DISPÕE SOBRE A CONCESSÃO DE INCENTIVOS FISCAIS PARA O DESENVOLVIMENTO DE ATIVIDADES ECONÔMICAS E GERAÇÃO DE EMPREGOS NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-03-26",
+   "published": "2019-05-27",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/807",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-07675": {
+   "label": "Lei nº 7.675, de 19 de março de 2019",
+   "title": "ALTERA DISPOSITIVOS DA LEI Nº5734, DE 27 DE JULHO DE 2005, QUE DISPÕE SOBRE O VENCIMENTO DOS PROFISSIONAIS DO PROGRAMA SAÚDE DA FAMÍLIA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2019-03-19",
+   "published": "2019-03-26",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/785",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2019-07723",
+   "short": "Lei 7723/2019",
+   "title": "Lei nº 7.723, de 20 de agosto de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/913",
+   "first_law": "lei-2019-07723",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-09-20",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/913/lei_7723.pdf",
+     "sha256": "28ac599a2aab28b1c28f529eb7712c8499d1d561619496e578267436d8e0bb71",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7723/2019 DENOMINA VIA PÚBLICA NO DISTRITO DE BURARAMA, MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado como Rua \"PAULO DORIGHETO\", o logradouro tido como Rua Pública ainda sem denominação oficial que inicia-se na Rua José Gava e termina sem saída no distrito de Burarama.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 13 de setembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.723, de 20 de agosto de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07722",
+   "short": "Lei 7722/2019",
+   "title": "Lei nº 7.722, de 20 de agosto de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/912",
+   "first_law": "lei-2019-07722",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-09-20",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/912/lei_7722.pdf",
+     "sha256": "23548e81ea6f768223f18e444a6111a2cd4089f541f31c1644c1a8edb4818ea5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7722/2019 DENOMINA VIA PÚBLICA NO DISTRITO DE BURARAMA, MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado como Rua \"GABRIEL GAVA\", no Distrito de Burarama, o logradouro tido como Rua Projetada Sequencial 10917, que ainda não possui denominação oficial. O logradouro inicia-se na rua Fernando de Abreu e termina no limite do perímetro urbano.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 13 de setembro de 2019.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7723/2019 DENOMINA VIA PÚBLICA NO DISTRITO DE BURARAMA, MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica denominado como Rua \"PAULO DORIGHETO\", o logradouro tido como Rua Pública ainda sem denominação oficial que inicia-se na Rua José Gava e termina sem saída no distrito de Burarama.\nArt. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 13 de setembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.722, de 20 de agosto de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07719",
+   "short": "Lei 7719/2019",
+   "title": "Lei nº 7.719, de 20 de agosto de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/909",
+   "first_law": "lei-2019-07719",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-09-20",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/909/lei_7719.pdf",
+     "sha256": "f5545eddd07d4c140ac02136acd80ac1124f1e4c2bc64fe2841ab70b786a36b6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7719/2019 DENOMINA \"RUA ALAYR COELHO DOS SANTOS\", LOCALIZADA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º É denominada \"Rua Alayr Coelho dos Santos\", a rua projetada localizada no bairro Ibitiquara, entre a Rua Teotonio Souto Machado e Rua Plinio Vieira Machado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 13 de setembro de 2019.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7720/2019 DISPÕE SOBRE DECLARAR DE UTILIDADE PÚBLICA AO \"PROJETO BEM ME QUER FELIZ\", DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica declarado de Utilidade Pública ao \"PROJETO BEM ME QUER FELIZ\", devidamente inscrito no Cadastro de Pessoas Jurídicas sob o nº 17.012.886/0001-96 com sede e foro na Rua João Sátiro de Almeida, nº 02, bairro Jardim América no Município de Cachoeiro de Itapemirim, Estado do Espírito Santo.\nArt. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 13 de setembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.719, de 20 de agosto de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07721",
+   "short": "Lei 7721/2019",
+   "title": "Lei nº 7.721, de 13 de agosto de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/911",
+   "first_law": "lei-2019-07721",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-09-20",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/911/lei_7721.pdf",
+     "sha256": "66bfb5206b42b9da06e345e864c23ea679e92b44af9d2127c4b2f4c2fa73d6ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7721/2019 DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado como Rua: \"ROMILDO PASSONI\", a rua Projetada 27, que inicia-se na rua Valdecy Antônio Savignon e termina na Rua Leontina Sedano da Costa, no bairro São Francisco de Assis, no município de Cachoeiro de Itapemirim, ES.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 13 de setembro de 2019.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7722/2019 DENOMINA VIA PÚBLICA NO DISTRITO DE BURARAMA, MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica denominado como Rua \"GABRIEL GAVA\", no Distrito de Burarama, o logradouro tido como Rua Projetada Sequencial 10917, que ainda não possui denominação oficial. O logradouro inicia-se na rua Fernando de Abreu e termina no limite do perímetro urbano.\nArt. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 13 de setembro de 2019.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7723/2019 DENOMINA VIA PÚBLICA NO DISTRITO DE BURARAMA, MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º Fica denominado como Rua \"PAULO DORIGHETO\", o logradouro tido como Rua Pública ainda sem denominação oficial que inicia-se na Rua José Gava e termina sem saída no distrito de Burarama.\nArt. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 13 de setembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.721, de 13 de agosto de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07720",
+   "short": "Lei 7720/2019",
+   "title": "Lei nº 7.720, de 13 de agosto de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/910",
+   "first_law": "lei-2019-07720",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-09-20",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/910/lei_7720.pdf",
+     "sha256": "79f8536e4f240e4f0ad57d75a0fe593723af3eca399014e3c1389091f5c89e4e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7720/2019 DISPÕE SOBRE DECLARAR DE UTILIDADE PÚBLICA AO \"PROJETO BEM ME QUER FELIZ\", DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado de Utilidade Pública ao \"PROJETO BEM ME QUER FELIZ\", devidamente inscrito no Cadastro de Pessoas Jurídicas sob o nº 17.012.886/0001-96 com sede e foro na Rua João Sátiro de Almeida, nº 02, bairro Jardim América no Município de Cachoeiro de Itapemirim, Estado do Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas às disposições em contrário.\nCachoeiro de Itapemirim - ES, 13 de setembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.720, de 13 de agosto de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07707",
+   "short": "Lei 7707/2019",
+   "title": "Lei nº 7.707, de 16 de julho de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/863",
+   "first_law": "lei-2019-07707",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-07-19",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/863/lei_7707.pdf",
+     "sha256": "fbd704ebc83aabaa33674b8e547ae687216f5aa8baea7cace24b0394073451c1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7707/2019 ALTERA ARTIGO QUE TRATA DA REMUNERAÇÃO DOS CARGOS EM COMISSÃO DE PROVIMENTO EFETIVO E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica modificada a redação do Art. 13, Capítulo III da Lei nº 7676/2019:\n"
+      },
+      "art-0013": {
+       "label": "Art 13",
+       "kind": "article",
+       "text": "Art 13 Quando os cargos de provimento em comissão forem providos por servidores do quadro de carreira do legislativo ou executivo municipal (provimento efetivo), estes farão jus a remuneração do cargo de efetivo acrescido de 100% (cem por cento) do valor da remuneração do cargo comissionado, sem prejuízo de qualquer vantagem pecuniária adquirida ou outros direitos estabelecidos na legislação municipal, obedecido o teto constitucional.\nArt. 2º Ficam revogados todos os dispositivos em contrário.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim - ES, 17 de julho de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.707, de 16 de julho de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07708",
+   "short": "Lei 7708/2019",
+   "title": "Lei nº 7.708, de 9 de julho de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/866",
+   "first_law": "lei-2019-07708",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-07-31",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/866/lei_7708_executivo.pdf",
+     "sha256": "6ca6f01926975db6eef4b922ec0c619701fafc23fb40c7946e11c084838a80ce",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7708 AUTORIZA O PODER EXECUTIVO A CONTRATAR OPERAÇÃO DE CRÉDITO COM O BANCO DO BRASIL S.A., COM A GARANTIA DA UNIÃO E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, aprova e eu, Prefeito Municipal, sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica o Poder Executivo autorizado a contratar operação de crédito junto ao BANCO DO BRASIL S.A., com a garantia da União, até o valor de R$ 85.000.000,00 (oitenta e cinco milhões de reais), no âmbito do Programa B.B. FINANCIAMENTO SETOR PÚBLICO, nos termos da Resolução CMN nº 4.589, de 29.06.2017, e suas alterações, destinados a investimentos em infraestrutura e outras despesas de capital, observada a legislação vigente, em especial as disposições da Lei Complementar n° 101, de 04 de maio de 2000.\nParágrafo único. Os recursos provenientes da operação de crédito autorizada serão obrigatoriamente aplicados na execução dos empreendimentos previstos no caput deste artigo, sendo vedada a aplicação de tais recursos em despesas correntes, em consonância com o § 1º do art. 35 da Lei Complementar Federal nº 101, de 04 de maio de 2000.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Executivo autorizado a vincular, como contragarantia à garantia da União, à operação de crédito de que trata esta Lei, em caráter irrevogável e irretratável, a modo \"pro solvendo\", as receitas a que se referem os artigos 158 e 159, inciso I, alínea \"b\", complementadas pelas receitas tributárias estabelecidas no artigo 156, nos termos do § 4º do art. 167, todos da Constituição Federal, bem como outras garantias admitidas em direito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos provenientes da operação de crédito a que se refere esta Lei deverão ser consignados como receita no Orçamento ou em créditos adicionais, nos termos do inc. II, § 1º, art. 32, da Lei Complementar 101/2000 e arts. 42 e 43, inc. IV, da Lei n° 4.320/1964.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os orçamentos ou os créditos adicionais deverão consignar, anualmente, as dotações necessárias às amortizações e aos pagamentos dos encargos, relativos aos contratos de financiamento a que se refere o artigo primeiro.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Mediante autorização do Legislativo, o chefe do Executivo poderá abrir créditos adicionais destinados a fazer face aos pagamentos de obrigações decorrentes da operação de crédito ora autorizada.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Para pagamento do principal, juros, tarifas bancárias e demais encargos financeiros e despesas da operação de crédito, fica o Banco do Brasil autorizado a debitar na conta-corrente de titularidade (do Estado ou do Distrito Federal, conforme o caso), mantida em sua agência, a ser indicada no contrato, em que são efetuados os créditos dos recursos (do Estado ou do Distrito Federal), os montantes necessários às amortizações e pagamento final da dívida, nos prazos contratualmente estipulados.\nParágrafo único. Fica dispensada a emissão da nota de empenho para a realização das despesas a que se refere este artigo, nos termos do §1º, do art. 60, da Lei 4.320, de 17 de março de 1964.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A autorização que trata a presente lei só terá validade caso o município não concretize a operação de crédito pretendida na Lei Municipal nº 7534, de 19 de dezembro de 2017 e Lei Municipal nº 7574, de 12 de julho de 2018.\nParágrafo único. No caso em que o município venha optar pela concretização da operação de crédito nos termos da Lei Municipal nº 7534, de 19 de dezembro de 2017 e Lei Municipal nº 7574, de 12 de julho de 2018, fica a presente lei revogada.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 30 de julho de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.708, de 9 de julho de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07703",
+   "short": "Lei 7703/2019",
+   "title": "Lei nº 7.703, de 26 de junho de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/851",
+   "first_law": "lei-2019-07703",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-07-01",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/851/lei_7703-2019.pdf",
+     "sha256": "be026fe1e4f454ccce365bf9b1920e61110e7b318b6622a33e32987aba71089e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7703/2019 INSTITUI NO ÂMBITO MUNICIPAL, O MÊS DA FAMÍLIA, A SER COMEMORANDO NO MÊS DE MAIO E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído no âmbito Municipal, o MÊS DA FAMÍLIA, a ser comemorado, anualmente, no mês de maio.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Poder Executivo autorizado a incluir no calendário de eventos do município, a data comemorativa criada por este Projeto.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Este Projeto entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 26 de junho de 2019.\nALEXON SOARES CIPRIANO Presidente PORTARIA Nº 224/2019.\nDISPÕE SOBRE CONCESSÃO DE GRATIFICAÇÃO DE ADICIONAL POR TEMPO DE SERVIÇO (QUINQUÊNIO).\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS E REGIMENTAIS, RESOLVE:\nArt. 1º - Conceder à servidora efetiva, abaixo mencionada, a Gratificação de Adicional por Tempo de Serviço (6º quinquênio), em caráter permanente, a qual corresponderá a mais 10% (dez por cento) sobre o valor do seu vencimento padrão, nos termos do art.\n142 e parágrafos, da Lei 4009/94:\nServidor Cargo Quinquênio Data ARLETE MARIA DOS ANJOS CARVALHO Assistente Legislativo 6º a partir de 15/05/2019\nArt. 2º - Publique-se para que produza todos os efeitos legais e administrativos.\nCachoeiro de Itapemirim/ES, 26 de junho de 2019.\nALEXON SOARES CIPRIANO Presidente PORTARIA Nº 225/2019.\nDISPÕE SOBRE CONCESSÃO DE GRATIFICAÇÃO DE ASSIDUIDADE A SERVIDOR EFETIVO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS E REGIMENTAIS; RESOLVE:\nArt. 1º - Conceder à servidora efetiva, abaixo mencionada, a Gratificação de Assiduidade, por opção, em caráter permanente, por completar o 3º decênio, a qual corresponderá a mais 25% (vinte e cinco por cento) sobre o valor do vencimento padrão, nos termos dos artigos 75, 78, 135, IX, e 148, da Lei 4009/1994:\nServidor Cargo Decênio Data ARLETE MARIA DOS ANJOS CARVALHO Assistente Legislativo 3º a partir de 16/05/2019\nArt. 2º - Publique-se para que produza todos os efeitos legais e administrativos.\nCachoeiro de Itapemirim/ES, 26 de junho de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.703, de 26 de junho de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07702",
+   "short": "Lei 7702/2019",
+   "title": "Lei nº 7.702, de 26 de junho de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/850",
+   "first_law": "lei-2019-07702",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-07-01",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/850/lei_7702-2019.pdf",
+     "sha256": "1c813869481d7fece30d146d65fc99c2951e5fed80960ae31f8fb103b3eeec92",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7702/2019 DISPÕE SOBRE A INSTITUIÇÃO DO DIA MUNICIPAL DO CELÍACO NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído no âmbito do município de Cachoeiro de Itapemirim o DIA MUNICIPAL DO CELÍACO, a ser comemorado no dia 16 de maio de cada ano.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Este DIA MUNICIPAL DO CELÍACO, terá como objetivo:\nI- Favorecer a concentração dos segmentos da saúde, para promoverem conscientização desta enfermidade dentro de um período (Calendário) específico de eventos;\nII - Favorecer e especificar o calendário de eventos na cidade, para contribuir para valorização do despertar da consciência sobre esta grave enfermidade;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim/ES, 26 de junho de 2019.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7703/2019 INSTITUI NO ÂMBITO MUNICIPAL, O MÊS DA FAMÍLIA, A SER COMEMORANDO NO MÊS DE MAIO E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º - Fica instituído no âmbito Municipal, o MÊS DA FAMÍLIA, a ser comemorado, anualmente, no mês de maio.\nArt. 2º - Fica o Poder Executivo autorizado a incluir no calendário de eventos do município, a data comemorativa criada por este Projeto.\nArt. 3º - Este Projeto entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 26 de junho de 2019.\nALEXON SOARES CIPRIANO Presidente PORTARIA Nº 224/2019.\nDISPÕE SOBRE CONCESSÃO DE GRATIFICAÇÃO DE ADICIONAL POR TEMPO DE SERVIÇO (QUINQUÊNIO).\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS E REGIMENTAIS, RESOLVE:\nArt. 1º - Conceder à servidora efetiva, abaixo mencionada, a Gratificação de Adicional por Tempo de Serviço (6º quinquênio), em caráter permanente, a qual corresponderá a mais 10% (dez por cento) sobre o valor do seu vencimento padrão, nos termos do art.\n142 e parágrafos, da Lei 4009/94:\nServidor Cargo Quinquênio Data ARLETE MARIA DOS ANJOS CARVALHO Assistente Legislativo 6º a partir de 15/05/2019\nArt. 2º - Publique-se para que produza todos os efeitos legais e administrativos.\nCachoeiro de Itapemirim/ES, 26 de junho de 2019.\nALEXON SOARES CIPRIANO Presidente PORTARIA Nº 225/2019.\nDISPÕE SOBRE CONCESSÃO DE GRATIFICAÇÃO DE ASSIDUIDADE A SERVIDOR EFETIVO.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS E REGIMENTAIS; RESOLVE:\nArt. 1º - Conceder à servidora efetiva, abaixo mencionada, a Gratificação de Assiduidade, por opção, em caráter permanente, por completar o 3º decênio, a qual corresponderá a mais 25% (vinte e cinco por cento) sobre o valor do vencimento padrão, nos termos dos artigos 75, 78, 135, IX, e 148, da Lei 4009/1994:\nServidor Cargo Decênio Data ARLETE MARIA DOS ANJOS CARVALHO Assistente Legislativo 3º a partir de 16/05/2019\nArt. 2º - Publique-se para que produza todos os efeitos legais e administrativos.\nCachoeiro de Itapemirim/ES, 26 de junho de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.702, de 26 de junho de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07701",
+   "short": "Lei 7701/2019",
+   "title": "Lei nº 7.701, de 26 de junho de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/849",
+   "first_law": "lei-2019-07701",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-07-01",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/849/lei_7701-2019.pdf",
+     "sha256": "9195eeefdd9752634c7327c2d71257ef15e041a366650ff171a2a6bcad02f4bf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7701/2019 INSTITUI A \"SEMANA DE PREVENÇÃO E COMBATE À DEPRESSÃO PÓS-PARTO\" NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituída, no calendário oficial de eventos da cidade de Cachoeiro de Itapemirim - ES, a \"Semana De Prevenção E Combate À Depressão Pós-Parto\".\n§ 1º - A semana a que se refere o caput será realizada, anualmente, na semana que compreender o dia 28 de maio, instituído como o \"Dia Internacional de Luta pela Saúde da Mulher\".\n"
+      },
+      "art-0002": {
+       "label": "Art 2°",
+       "kind": "article",
+       "text": "Art 2°- A \"Semana De Prevenção E Combate À Depressão Pós-Parto\" tem como objetivo informar sobre a existência da depressão pós-parto, os riscos, os cuidados com a mãe e o bebe, divulgar das políticas públicas já existentes no município de Cachoeiro de Itapemirim, bem como ampliar os meios de prevenção existentes para mulheres grávidas e mães de recém-nascidos, diminuindo a falta de conhecimento sobre o tema.\nI - para atingir os objetivos elencados no caput deste artigo, podem ser realizados seminários, aulas, workshops, palestras, distribuição de panfletos educativos, cartazes, concursos e outras atividades direcionadas às grávidas e mães de recém-nascidos, entre outras atividades relacionadas ao tema.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3°- Esta lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim/ES, 26 de junho de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.701, de 26 de junho de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07700",
+   "short": "Lei 7700/2019",
+   "title": "Lei nº 7.700, de 26 de junho de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/864",
+   "first_law": "lei-2019-07700",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-06-27",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/864/lei_7700.pdf",
+     "sha256": "9d1d0361d73c845c68ba15a5e20ac0fd5cb17d92d0ed6bfa1c1a3067d651074a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7700 DISPÕE SOBRE ALTERAÇÕES NA LEI 6910/2013 - QUE TRATA DA REESTRUTURAÇÃO DO REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DOS SERVIDORES DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, INSTITUÍDO PELA LEI N° 4.501, DE 25 DE MARÇO DE 1998, ALTERAÇÕES NA LEI 7030/2014 E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito SANCIONA e PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O artigo 11 da Lei n° 6910/2013, passará a vigorar com a seguinte redação:\n\"Art. 11. A aquisição, alienação, oneração ou construção de bens imóveis do IPACI, deverá ser precedida de autorização do Executivo, do Legislativo Municipal e do Conselho Deliberativo do IPACI.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os artigos 86 e seguintes da Lei n° 6910/2013, passarão a vigorar com a seguinte redação:\n\"Título VII Do Conselho Deliberativo e Do Conselho Fiscal \"Art. 86. O Conselho Deliberativo será composto por 07 (sete) membros titulares e 07 (sete) suplentes, nomeados pelo Prefeito, os quais deverão ser escolhidos dentre pessoas idôneas com curso superior, que possuam comprovada experiência no exercício de atividades nas áreas financeira, administrativa, contábil, jurídica, de fiscalização, atuarial ou de auditoria, que receberão pelo desempenho de seu mandato o valor de 5,35 (cinco vírgula trinta e cinco) UFCI - Unidade Fiscal do Município de Cachoeiro de Itapemirim, por presença em reunião, observado o seguinte:\nI - 01 (um) membro titular e 01 (um) suplente do quadro de servidores efetivos e estáveis, indicados pelo Poder Executivo Municipal,\nII - 01 (um) membro titular e 01 (um) suplente, do quadro de servidores efetivos e estáveis da Câmara Municipal, indicados pelo Poder Legislativo Municipal;\nIII - 01 (um) membro titular e 01 (um) suplente, do quadro de servidores efetivos e estáveis da AGERSA - Agência Municipal de Regulação dos Serviços Públicos Delegados de Cachoeiro de Itapemirim, indicado por seu Diretor Presidente;\nIV - 01 (um) membro titular e 01 (um) suplente indicados pela Associação de Servidores Segurados de Cachoeiro de Itapemirim, dentre seus membros;\nV - 03 (três) membros titulares e 03 (três) suplentes, eleitos em Assembleia Geral dos Servidores Públicos que deverá ocorrer com no mínimo 10% (dez) por cento dos segurados ativos, efetivos e estáveis do Município de Cachoeiro de Itapemirim, a ser convocada por ato da Presidência Executiva do IPACI que determinará dia, hora e local, para sua realização além das regras e prazos referentes a inscrição dos candidatos.\n§ 1º. A convocação da Assembleia de que trata o inciso V deverá ser efetivada com antecedência mínima de 20 (vinte) dias úteis da sua realização, a qual deverá ser dada ampla divulgação.\n§ 2º. Os membros do Conselho Deliberativo terão mandatos por 03 (três) anos, permitida a recondução em 50% (cinquenta por cento) de cada representação de seus membros, salvo a situação extraordinária definida nos próximos parágrafos.\n§ 3º. Objetivando que não ocorra perda do conhecimento acumulado, os mandatos dos membros dos Conselhos não serão coincidentes, permitindo que a renovação da composição ocorra de forma intercalada e não integral.\n§ 4º. Para os fins do cumprimento da regra do parágrafo terceiro deste artigo, no primeiro mandato do Conselho após a aprovação da presente lei, o mandato dos membros indicados pelo Poder Executivo, pelo Poder Legislativo e pela Agersa será de 02 (dois) anos após os quais ocorrerá nova indicação e o mandato dos membros indicados pela Associação dos Segurados e dos membros eleitos pelos servidores de 03 (três) anos.\n§ 5º. Será admitida a recondução, limitada ao máximo de três mandatos consecutivos para o mesmo Conselho, como forma de assegurar sua renovação periódica.\n"
+      },
+      "art-0087": {
+       "label": "Art. 87",
+       "kind": "article",
+       "text": "Art. 87. O Conselho Deliberativo se reunirá ordinariamente sempre que for necessário, conforme suas competências, sempre com a totalidade de seus membros titulares, que poderão ser substituídos pelos suplentes mediante justificativa de ausência, cabendo-lhe especificamente:\nI - elaborar seu regimento interno;\nII - eleger o seu presidente;\nIII - aprovar a estrutura administrativa quando for proposta alguma mudança;\nIV - aprovar a nomeação do ocupante do cargo de Presidente Executivo, conforme indicação feita pelo Chefe do Poder Executivo Municipal, na forma do artigo 6º e Parágrafos da Lei 7030/2014;\nV - decidir sobre qualquer questão administrativa e financeira que lhe seja submetida pela Presidência Executiva ou pelo Conselho Fiscal;\nVI - julgar os recursos interpostos das decisões do Conselho Fiscal e dos atos da Presidência Executiva, não sujeito a revisão daquele;\nVII - apreciar sugestões e encaminhar medidas tendentes a introduzir modificações na presente Lei, bem como resolver os casos omissos;\nVIII - julgar os recursos interpostos por segurados e dependentes dos despachos atinentes a processos de benefícios.\nIX - examinar e emitir parecer conclusivo sobre propostas de alteração da política previdenciária do Município;\nX - autorizar a alienação de bens imóveis integrantes do patrimônio do IPACI, bem como a aquisição de bens imóveis para o Instituto, observada à legislação pertinente;\nXI - aprovar a contratação de agentes financeiros pelo IPACI para a gestão terceirizada dos recursos do fundo previdenciário;\nXII - deliberar sobre a aceitação de doações, cessões de direitos e legados, quando onerados por encargos;\nXIII - adotar as providências cabíveis para a correção de atos e fatos, decorrentes de gestão, que prejudiquem o desempenho e o cumprimento das finalidades do IPACI;\nXIV - acompanhar e fiscalizar a aplicação da legislação pertinente ao RPPS;\nXV - dirimir as dúvidas quanto à aplicação das normas regulamentares, relativas ao RPPS, nas matérias de sua competência;\nXVI - garantir o pleno acesso dos segurados às informações relativas à gestão do RPPS;\nXVII - deliberar sobre os casos omissos no âmbito das regras aplicáveis ao RPPS;\nXVIII - Aprovar o Código de Ética do Instituto.\n§ 1º. As deliberações do Conselho Deliberativo serão promulgadas por meio de Resoluções.\n§ 2º. O Presidente do Conselho Deliberativo será escolhido entre seus membros, e exercerá o mandato por um ano, vedado a reeleição, e terá o voto de qualidade.\n§ 3º. A convocação para reuniões do Conselho Deliberativo será feita pelo seu presidente ou por 2/3 (dois terços) de seus membros, com 48 (quarenta e oito) horas de antecedência e com pauta definida.\n§ 4º. A Presidência Executiva do IPACI poderá efetuar convocações para reuniões e deliberações dentro de suas competências.\n§ 5º. O rol de competências do Conselho Deliberativo, estabelecido neste artigo, em especial no que se refere a elaboração e aprovação de projetos, planos e relatórios não é taxativo, devendo ser consideradas subsidiariamente eventuais inclusões de competências nos termos do Manual do Pró-Gestão, e suas atualizações, mesmo que aqui não estejam escritas.\n§ 6º. Os membros do Conselho Deliberativo não serão destituíveis ad nutum, e só serão afastados de suas funções, após processo administrativo disciplinar, se condenados por falta grave ou infração punível com demissão; em caso de vacância, assim entendida a ausência não justificada em duas (2) reuniões consecutivas ou em três (3) intercaladas no mesmo ano; através de renúncia expressa ou perda da condição de segurado do regime próprio de previdência social.\n"
+      },
+      "art-0088": {
+       "label": "Art. 88",
+       "kind": "article",
+       "text": "Art. 88. O Conselho Fiscal será composto por 07 (sete) membros titulares e 07 (sete) suplentes, nomeados pelo Chefe do Executivo Municipal, os quais deverão ser escolhidos dentre pessoas idôneas com reconhecida capacidade, experiência e curso superior, que possuam comprovada experiência no exercício de atividades nas áreas financeira, administrativa, contábil, jurídica, de fiscalização, atuarial ou de auditoria, que receberão pelo desempenho de seu mandato e 5,35 (cinco vírgula trinta e cinco) UFCI - Unidade Fiscal do Município de Cachoeiro de Itapemirim, por presença em reunião, observado o seguinte:\nI - 01 (um) membro titular e 01 (um) suplente, do quadro de servidores efetivos e estáveis, indicados pelo Poder Executivo Municipal;\nII - 01 (um) membro titular e 01 (um) suplente, do quadro de servidores efetivos e estáveis, da Câmara Municipal, indicados pelo Poder Legislativo Municipal;\nIII - 01 (um) membro titular e 01 (um) suplente, do quadro de servidores efetivos e estáveis da AGERSA - Agência Municipal de Regulação dos Serviços Públicos Delegados de Cachoeiro de Itapemirim, indicado pelo seu Diretor Presidente;\nIV - 01 (um) membro titular e 01 (um) suplente indicados pela Associação de Servidores Inativos de Cachoeiro de Itapemirim, dentre seus membros;\nV - 03 (três) membros titulares e 03 (três) suplentes, eleitos em Assembleia Geral dos Servidores Públicos que deverá ocorrer com no mínimo 10% (dez) por cento dos segurados ativos, efetivos e estáveis do Município de Cachoeiro de Itapemirim, a ser convocada por ato da Presidência Executiva do IPACI que determinará dia, hora e local, para sua realização além das regras e prazos referentes a inscrição dos candidatos.\n§ 1º. A convocação da Assembleia de que trata o inciso V deverá ser efetivada com antecedência mínima de 20 (vinte) dias úteis da sua realização, a qual deverá ser dada ampla divulgação.\n§ 2º. Os membros do Conselho Fiscal terão mandatos por 03 (três) anos, permitida a recondução em 50% (cinquenta por cento) de cada representação de seus membros, salvo a situação extraordinária definida nos próximos parágrafos.\n§ 3º. Objetivando que não ocorra perda do conhecimento acumulado, os mandatos dos membros dos Conselhos não serão coincidentes, permitindo que a renovação da composição ocorra de forma intercalada e não integral.\n§ 4º. Para os fins do cumprimento da regra do paragrafo terceiro deste artigo, no primeiro mandato do Conselho após a aprovação da presente lei, o mandato dos membros indicados pelo Poder Executivo, pelo Poder Legislativo e pela Agersa será de 02 (dois) anos após os quais ocorrerá nova indicação e o mandato dos membros indicados pela Associação dos Segurados e dos membros eleitos pelos servidores de 03 (três) anos.\n§ 5º. Será admitida a recondução, limitada ao máximo de três mandatos consecutivos para o mesmo Conselho, como forma de assegurar sua renovação periódica.\n§ 6º. Os membros do Conselho Fiscal não serão destituíveis ad nutum, e só serão afastados de suas funções, após processo administrativo disciplinar, se condenados por falta grave ou infração punível com demissão; em caso de vacância, assim entendida a ausência não justificada em duas (2) reuniões consecutivas ou em três (3) intercaladas no mesmo ano; através de renúncia expressa ou perda da condição de segurado do regime próprio de previdência social.\n"
+      },
+      "art-0089": {
+       "label": "Art. 89",
+       "kind": "article",
+       "text": "Art. 89. O Conselho Fiscal se reunirá ordinariamente uma vez por mês, e, extraordinariamente, sempre que convocada por seu Presidente, sempre com a totalidade de seus membros titulares, que poderão ser substituídos pelos suplentes mediante justificativa de ausência, sempre que convocado por seu Presidente, cabendo-lhe especificamente:\nI - elaborar seu regimento interno;\nII - eleger seu presidente;\nIII - acompanhar a execução orçamentária do IPACI.\nIV- Fiscalizar, assegurar o acesso das informações de qualquer natureza, as demonstrações das receitas e despesas do Regime Próprio de Previdência Social - RPPS;\nV- fiscalizar os destinos de verbas dos benefícios, assim como à aplicação dos recursos\nVI - Aprovar a Política de Investimentos do IPACI;\nVII - Manifestar-se sobre a prestação de contas anual a ser remetida ao Tribunal de Contas;\nVIII - Aprovar os relatórios mensais elaborados pelo Comitê de Investimento;\nIX - Zelar pela gestão econômico-financeira;\nX - Examinar o balanço anual, balancetes e demais atos de gestão;\nXI - Verificar a coerência das premissas e resultados da avaliação atuarial;\nXII - Acompanhar o cumprimento do plano de custeio, em relação ao repasse das contribuições e aportes previstos;\nXIII - Examinar, a qualquer tempo, livros e documentos;\nXIV - Relatar as discordâncias eventualmente apuradas, sugerindo medidas saneadoras.\n§ 1º. O Presidente do Conselho Fiscal será escolhido entre seus membros, e exercerá o mandato por um ano, vedado a reeleição, e terá o voto de qualidade.\n§ 2º. A convocação para reuniões ordinárias ou extraordinárias do Conselho Fiscal será feita pelo seu presidente ou por 2/3 (dois terços) de seus membros, com 48 (quarenta e oito) horas de antecedência e com pauta definida.\n§ 3º. A Presidência Executiva do IPACI poderá efetuar convocações para reuniões e deliberações dentro de suas competências.\n§ 4º. O rol de competências do Conselho Fiscal, estabelecido neste artigo, em especial no que se refere a elaboração e aprovação de projetos, planos e relatórios não é taxativo, devendo ser consideradas subsidiariamente eventuais inclusões de competências nos termos do Manual do Pró-Gestão, e suas atualizações, mesmo que aqui não estejam escritas.\n"
+      },
+      "art-0090": {
+       "label": "Art. 90",
+       "kind": "article",
+       "text": "Art. 90. A função de Secretário dos Conselhos Deliberativo e Fiscal será exercida por um conselheiro eleito entre os membros de cada Conselho.\"\nArt. 3º O artigo 6º da Lei n° 7030/2014, passa a vigorar com a seguinte redação:\n\"Art. 6º (…)\n§ 1º. A Presidência Executiva é dirigida por Servidor Público Municipal de Cachoeiro de Itapemirim, efetivo e estável, com mais de 10 (dez) anos de exercício na função pública, possuidor de idoneidade moral, reputação ilibada e notório conhecimento na área pública, com grau de escolaridade superior, com formação em administração, economia, direito ou contabilidade, mesmo que não possua registro nos órgãos de classe, designado pelo Chefe do Poder Executivo Municipal, com as responsabilidades institucionais, estratégicas, organizacionais e gerenciais relativas ao cumprimento das políticas públicas inerentes ao seu âmbito de atuação, com remuneração e status de secretário municipal.\n§ 2º. A nomeação do cargo de Presidente Executivo deverá ser precedida de indicação pelo Chefe do Executivo e aprovada pelo Conselho Deliberativo por maioria absoluta dos seus membros, incluídos os membros suplentes, em reunião convocada, especialmente, para este fim.\n§ 3º. O Conselho Deliberativo será convocado para reunião extraordinária de que trata o § 2º, deste artigo, pelo Chefe do Poder Executivo em exercício de mandato ou eleito para cumprir mandato seguinte, com prazo de antecedência mínima de 48 (quarenta e oito) horas.\n§ 4º. O prazo para deliberação do Conselho Deliberativo sobre a indicação do nome para ocupar o cargo de Presidente Executivo não poderá ultrapassar 05 (cinco) dias, contados da primeira reunião extraordinária.\n§ 5º. É vedada a nomeação e remuneração do cargo de Presidente Executivo sem a devida aprovação do Conselho Deliberativo, na forma estabelecida no parágrafo anterior, sob pena de incorrer em improbidade administrativa, conforme Lei Federal nº. 8.429, de 2 de junho de 1992.\n§ 6º. Na vacância do cargo de Presidente Executivo, por falta de indicação ou aprovação do nome indicado, o IPACI será gerido pelo Pleno do Conselho Deliberativo, até que seja aprovado o respectivo Presidente Executivo, sem ônus financeiros para o Instituto.\n§ 7º. Quando dos impedimentos e/ou ausências do ocupante do cargo de Presidente Executivo, este será substituído por servidor efetivo e estável no Município de Cachoeiro que esteja desempenhando suas funções no IPACI, como membro do seu quadro próprio ou cedido, que cumpra as mesmas exigências técnicas do titular, conforme § 1º deste artigo, não sendo necessário, porém, aprovação do Conselho Deliberativo, mas tão somente autorização do Chefe do Poder Executivo.\nArt. 6°-A Os Dirigentes do IPACI e os membros dos seus conselhos e comitês respondem diretamente por infração ao disposto na legislação, sujeitando-se, no que couber, ao regime disciplinar estabelecido na Lei Complementar n° 109, de 29 de maio de 2001 e seu regulamento e conforme diretrizes gerais.\n§ 1º. As infrações serão apuradas mediante processo administrativo que tenha por base o auto, a representação ou a denúncia positiva dos fatos irregulares, assegurados ao acusado o contraditório e a ampla defesa, em conformidade com diretrizes gerais.\n§ 2º. São também responsáveis quaisquer profissionais que prestem serviços técnicos ao IPACI diretamente ou por intermédio de pessoa jurídica contratada.\nArt. 6°-B Os dirigentes do IPACI e os demais responsáveis pelas ações de investimento e aplicação dos recursos previdenciários, inclusive os consultores, os distribuidores, a instituição financeira administradora da carteira, o fundo de investimentos que tenha recebido os recursos e seus gestores e administradores serão solidariamente responsáveis, na medida de sua participação, pelo ressarcimento dos prejuízos decorrentes de aplicação em desacordo com a legislação vigente a que tiverem dado causa.\nArt. 6°C Os dirigentes do IPACI deverão atender aos seguintes requisitos mínimos, além daqueles estabelecidos no artigo 6° e parágrafos desta Lei.\nI - não ter sofrido condenação criminal ou incidido em alguma das demais situações de inelegibilidade previstas no inciso I do Cachoeiro de Itapemirim (ES), quinta-feira, 27 de Junho de 2019 DOM nº 5849 Página 10 caput do art. 1° da Lei Complementar n° 64, de 18 de maio de 1990, observados os critérios e prazos previstos na referida Lei Complementar;\nII - possuir certificação e habilitação comprovadas, nos termos definidos em parâmetros gerais;\nIII - possuir comprovada experiência no exercício de atividade nas áreas financeira, administrativa, contábil, jurídica, de fiscalização, atuarial ou de auditoria.\nParágrafo único. Os requisitos a que se referem os incisos I e II do caput deste artigo aplicam-se aos membros dos conselhos deliberativo e fiscal e do comitê de investimento do IPACI.\"\nArt. 4º O mandato do atual Conselho de Previdência será prorrogado até o momento da posse dos novos conselheiros conforme expresso nessa Lei.\nArt. 5º Esta Lei entra em vigor na data da sua publicação, revogando as disposições em contrário.\nCachoeiro de Itapemirim/ES, 26 de junho de 2019.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO Nº 28.667 APROVA O REGULAMENTO PARA O 7º CONCURSO DE QUALIDADE E SUSTENTABILIDADE DE CAFÉ CONILON DE CACHOEIRO DE ITAPEMIRIM-ES.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, e CONSIDERANDO que compete ao Poder Público Municipal, na forma do Art. 130 da Lei Orgânica do Município, a promoção, a restauração e a melhoria do setor rural;\nCONSIDERANDO que o concurso previsto no Regimento aprovado por este Decreto contribuirá de forma direta para o fortalecimento da produção leiteira do Município, DECRETA:\nArt. 1º Fica aprovado o Regulamento, estabelecendo normas e critérios, para o 7º CONCURSO DE QUALIDADE E SUSTENTABILIDADE DE CAFÉ CONILON DE CACHOEIRO DE ITAPEMIRIM-ES, e que faz parte integrante deste Decreto.\nArt. 2º As despesas decorrentes da execução deste decreto correrão à conta de dotações orçamentárias vigentes no presente exercício e constantes da Lei Municipal nº 7.651, de 21 de dezembro de 2018.\nArt. 3º Este Decreto entrará em vigor na data de sua publicação, revogadas as disposições em contrários.\nCachoeiro de Itapemirim, 25 de junho de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.700, de 26 de junho de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07711",
+   "short": "Lei 7711/2019",
+   "title": "Lei nº 7.711, de 18 de junho de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/874",
+   "first_law": "lei-2019-07711",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-08-15",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/874/lei_7711.pdf",
+     "sha256": "a8bd48343838b2a1306a8d60e00f072ad60eb72122c816f8442dbaa569e1ba2c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7711/2019 DISPÕE SOBRE A OBRIGATORIEDADE, NO ÂMBITO DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, DA DIVULGAÇÃO NO SITE DA PREFEITURA MUNICIPAL, INFORMAÇÕES SOBRE AS OBRAS PÚBLICAS MUNICIPAIS PARALISADAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - É obrigatória, no âmbito do município de Cachoeiro de Itapemirim, a divulgação no site da Prefeitura Municipal em canal apropriado no Portal da Transparência, informações acerca das obras públicas municipais paralisadas, contendo, exposição dos motivos, período de sua interrupção, cópia do contrato, identificação do fiscal do contrato e o responsável pela execução.\nParágrafo Único - Considerar-se-á obra paralisada, para os efeitos desta Lei, aquela com atividades interrompidas por mais de 30 (trinta) dias corridos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim - ES, 09 de agosto de 2019.\nALEXON SOARES CIPRIANO Presidente ATO DA PRESIDÊNCIA Nº 002/2019 O PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS E REGIMENTAIS;\nConsiderando A Criação Da Comissão Especial Para Estudo E Revisão Da Lei Nº 7054, De 27 De Agosto De 2014, Que Dispõe Sobre A Adoção De Medidas E Procedimentos Legais Necessários Ao Controle Da População Canina E Felina No Âmbito Do Município De Cachoeiro De Itapemirim-Es;\nRESOLVE:\nArt. 1º - Nomear a Comissão Especial para Estudo e Revisão da Lei nº 7054, de 27 de agosto de 2014, que trata da adoção de medidas e procedimentos legais necessários ao controle da população canina e felina no âmbito do município de Cachoeiro de Itapemirim-ES;\nPaulo Sérgio de Almeida - Presidente Antônio Geraldo de Almeida Costa - Relator Edison Valentim Fassarella - Membro Renata Sabra Baião Fiório Nascimento - Membro Diego Volpini Bizoni - Membro (Representante da Secretaria Municipal de Saúde) Fábio Gava da Silva - Membro (Representante da Secretaria Municipal de Saúde) Jader José Cardoso - Membro (Representante da Secretaria Municipal de Meio Ambiente) Mirian Teixeira Cleto Lira - Membro (Representante da Secretaria Municipal de Meio Ambiente)\nArt. 2º - Revogam-se as disposições em contrário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Publica-se para que produza todos os efeitos legais e administrativos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° - Esta portaria entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, ES, 12 de agosto de 2019\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.711, de 18 de junho de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07710",
+   "short": "Lei 7710/2019",
+   "title": "Lei nº 7.710, de 18 de junho de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/873",
+   "first_law": "lei-2019-07710",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-08-15",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/873/lei_7710.pdf",
+     "sha256": "d3d811fcff18536b467e9f888ebf732cad348ea18d94cd243a3c42a6b4673826",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7710/2019 PROÍBE O ATENDIMENTO A IDOSOS, E PESSOAS PORTADORAS DE NECESSIDADE ESPECIAIS NO PISO SUPERIOR DAS AGÊNCIAS BANCÁRIAS, INSTITUIÇÕES FINANCEIRAS E DEMAIS INSTITUIÇÕES PÚBLICAS E PRIVADAS DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica proibido o atendimento a idosos e pessoas portadoras de necessidades especiais no piso superior das agências bancárias, instituições financeiras e demais instituições públicas e privadas.\nParágrafo Único Excetuam-se do caput deste artigo os estabelecimentos que possuam elevador ou escada rolante.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os estabelecimentos que descumprirem esta Lei ficarão sujeitos às seguintes penalidades:\nI - advertência, quando da primeira autuação da infração;\nII - multa, quando da segunda autuação.\n§ 1º . A multa prevista no inciso II deste artigo será fixada em 500 UFCI's (Unidade Fiscal do Município de Cachoeiro de Itapemirim).\n§ 2º . As agências bancárias as instituições financeiras e demais instituições públicas e privadas, em caso de reincidência, serão multadas em 1000 UFCI's (Unidade Fiscal do Município de Cachoeiro de Itapemirim).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A multa arrecadada será revertida para o Fundo de Assistência Social, visando a implementação de programas que garantam a acessibilidade nos espaços, no meio físico, no transporte, na informação e comunicação, inclusive nos sistemas e tecnologias da informação e comunicação, bem como em outros serviços e instalações de uso público.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As agências bancárias, instituições financeiras e demais instituições públicas e privadas deverão se adaptar às exigências desta Lei no prazo de cento e oitenta (180) dias de sua entrada em vigor.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim/ES, 09 de agosto de 2019.\nALEXON SOARES CIPRIANO Presidente LEI Nº 7711/2019 DISPÕE SOBRE A OBRIGATORIEDADE, NO ÂMBITO DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, DA DIVULGAÇÃO NO SITE DA PREFEITURA MUNICIPAL, INFORMAÇÕES SOBRE AS OBRAS PÚBLICAS MUNICIPAIS PARALISADAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, faz saber que a Câmara PROMULGA a seguinte Lei:\nArt. 1º - É obrigatória, no âmbito do município de Cachoeiro de Itapemirim, a divulgação no site da Prefeitura Municipal em canal apropriado no Portal da Transparência, informações acerca das obras públicas municipais paralisadas, contendo, exposição dos motivos, período de sua interrupção, cópia do contrato, identificação do fiscal do contrato e o responsável pela execução.\nParágrafo Único - Considerar-se-á obra paralisada, para os efeitos desta Lei, aquela com atividades interrompidas por mais de 30 (trinta) dias corridos.\nArt. 2º - Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim - ES, 09 de agosto de 2019.\nALEXON SOARES CIPRIANO Presidente ATO DA PRESIDÊNCIA Nº 002/2019 O PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS E REGIMENTAIS;\nConsiderando A Criação Da Comissão Especial Para Estudo E Revisão Da Lei Nº 7054, De 27 De Agosto De 2014, Que Dispõe Sobre A Adoção De Medidas E Procedimentos Legais Necessários Ao Controle Da População Canina E Felina No Âmbito Do Município De Cachoeiro De Itapemirim-Es;\nRESOLVE:\nArt. 1º - Nomear a Comissão Especial para Estudo e Revisão da Lei nº 7054, de 27 de agosto de 2014, que trata da adoção de medidas e procedimentos legais necessários ao controle da população canina e felina no âmbito do município de Cachoeiro de Itapemirim-ES;\nPaulo Sérgio de Almeida - Presidente Antônio Geraldo de Almeida Costa - Relator Edison Valentim Fassarella - Membro Renata Sabra Baião Fiório Nascimento - Membro Diego Volpini Bizoni - Membro (Representante da Secretaria Municipal de Saúde) Fábio Gava da Silva - Membro (Representante da Secretaria Municipal de Saúde) Jader José Cardoso - Membro (Representante da Secretaria Municipal de Meio Ambiente) Mirian Teixeira Cleto Lira - Membro (Representante da Secretaria Municipal de Meio Ambiente)\nArt. 2º - Revogam-se as disposições em contrário.\nArt. 3º - Publica-se para que produza todos os efeitos legais e administrativos.\nArt. 4° - Esta portaria entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, ES, 12 de agosto de 2019\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.710, de 18 de junho de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07699",
+   "short": "Lei 7699/2019",
+   "title": "Lei nº 7.699, de 18 de junho de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/885",
+   "first_law": "lei-2019-07699",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-06-27",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/885/lei_7699.pdf",
+     "sha256": "09106caf2269aa1d3c0d1e3fa3d6d806a8e53f44f11b8dad0f0221a7657e6b78",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7699 DISPÕE SOBRE A ALTERAÇÃO DOS ARTIGOS 9º, 22, 24, PARÁGRAFO PRIMEIRO, ARTIGO 25, PARÁGRAFOS PRIMEIRO E TERCEIRO, E REVOGA O ARTIGO 27 DA LEI Nº 7227, DE 02 DE JULHO DE 2015 - CÓDIGO MUNICIPAL DE POSTURAS DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O artigo 9º da Lei n° 7227, de 02 de julho de 2015, passa a viger com a seguinte redação:\n\"Art. 9º A notificação compreende o ato de advertir o infrator para o cumprimento das exigências deste Código.\n§ 1º. A notificação será feita em 03 (três) vias e registrará a ciência do notificado.\n§ 2º. A notificação conterá:\nI - dados pessoais e endereço do infrator;\nII - localização e data da diligência;\nIII - indicação do fato com os dispositivos legais infringidos;\nIV - prazo de 10 (dez) para regularização ou apresentar defesa;\nV - identificação e assinatura do notificante e notificado.\n§ 3º. Caso o notificado se recuse a assinar ou não seja encontrado, a notificação deverá ser enviada por AR;\n§ 4º. Decorrido o prazo da notificação, e não sendo satisfeitas as exigências apontadas ou não apresentada defesa, será lavrado o auto de infração.\n§ 5º. No caso de apresentação de defesa o Auditor Fiscal certificará a sua tempestividade e emitirá manifestação fiscal que será, imediatamente, encaminhada ao Gerente de Fiscalização para análise e decisão.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O caput do artigo 22 da Lei n° 7227, de 02 de julho de 2015, passa a viger com a seguinte redação:\n\"Art. 22. Da aplicação de medidas elencadas neste Código caberá ao infrator o direito de apresentar defesa em primeira instância ao Gerente de Fiscalização de Posturas, no prazo de 10 (dez) dias, a contar da data de recebimento do auto de infração.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O § 1º do artigo 24 da Lei nº 7227, de 02 de julho de 2015, passa a viger com a seguinte redação:\n\"§ 1º. Após instruído com o relatório motivado do Auditor Fiscal autuante, o Recurso Administrativo será imediatamente encaminhado ao Gerente de Fiscalização de Posturas para análise e decisão no prazo de 30 (trinta) dias.\"\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os §§ 1º e 3º do artigo 25 da Lei nº 7227, de 02 de julho de 2015, passa a viger com a seguinte redação:\n\"§ 1º. Fica estabelecido que será competente para julgar na esfera administrativa, em segunda instância, o Secretário da Pasta, que no gozo de suas atribuições, poderá manter ou reformar a decisão de primeira instância, no todo ou em parte.\n(...)\n§ 3º. A decisão do Secretário da Pasta encerrará a fase de litígio na esfera administrativa.\"\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica revogado o artigo 27 da Lei nº 7227, de 02 de julho de 2015.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data da sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 26 de junho de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.699, de 18 de junho de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07694",
+   "short": "Lei 7694/2019",
+   "title": "Lei nº 7.694, de 4 de junho de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/824",
+   "first_law": "lei-2019-07694",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-06-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/824/lei_7694.pdf",
+     "sha256": "dba661a7047347231b848f6d1976a9a442f054f3c9f375b4346742947b6b8d59",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7694 AUTORIZA O IPACI - INSTITUTO DE PREVIDÊNCIA DE CACHOEIRO DE ITAPEMIRIM - ES, NA FORMA DO ARTIGO 11 DA LEI 6910/2013, A ALIENAR BENS IMÓVEIS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito SANCIONA e PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o IPACI - Instituto de Previdência de Cachoeiro de Itapemirim - ES autorizado a alienar, cumpridas as disposições da Lei Federal nº. 8.666/93, os imóveis a seguir descritos:\nI - Uma área de terreno urbana, em terra nua, localizada à Rodovia Mauro Miranda Madureira (Valão), nesta cidade, medindo 41.230,00m², divisando em sua maior extensão com a CEASA/ SUL na lateral esquerda. Matrícula 42.592 do Registro de Imóveis de Cachoeiro de Itapemirim.\nII - Uma área de terreno urbana, dotada de galpões, prédios e benfeitorias, localizada à Rodovia Mauro Miranda Madureira (Valão), nesta cidade, medindo 37.683,00 m2, área que divisa ao fundo com o imóvel citado no item I, Matrícula 12762 do Registro de Imóveis de Cachoeiro de Itapemirim.\nIII - Um lote de terreno com toda a área construída, distribuída em 07 (sete) pavimentos, medindo 944,00 m², dotado de infraestrutura, identificado como o antigo prédio do SESC, localizado à Rua Brahin Seder, centro, desta cidade, Matrícula 19120 do Registro de Imóveis de Cachoeiro de Itapemirim.\nIV - Dois (02) lotes de terrenos contíguos em terra nua , um medindo 322,75 m² e outro 514,75 m², ambos localizados no Centro, sendo um divisando com o antigo prédio do antigo SESC, contíguo na sua extensão, Matrícula 38.104 e 38.141 do Registro de Imóveis de Cachoeiro de Itapemirim.\nV - Uma área de terreno em terra nua, localizada na Rodovia Safra/Cachoeiro, Vista Alegre, medindo 166.666,00m², divisando com Rio Itapemirim e a Rod. Safra/Cachoeiro em toda sua extensão, Matrícula 8352 do Registro de Imóveis de Cachoeiro de Itapemirim.\nVI - Uma área de terreno em terra nua, medindo 2.527,45m², localizado na Rua Paulo Babisk, localidade de Sambra, Distrito de Soturno, Matrícula 31926 do Registro de Imóveis de Cachoeiro de Itapemirim.\nVII - Um lote de terreno, não edificado, medindo 274,55m², localizado à Rua B. Marins, Morro Marins, Centro, confrontando com a Rua Brahin Seder, Matrícula 9280 do Registro de Imóveis de Cachoeiro de Itapemirim.;\nVIII - Um imóvel composto de uma sala comercial e fração ideal de terreno, medindo 43,523 m², localizado no Edifício Itapuã, Bairro Guandu/Centro, Matrícula 13116 do Registro de Imóveis de Cachoeiro de Itapemirim.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O produto da alienação dos imóveis de que trata esta Lei será destinado integralmente ao Fundo Previdenciário gerido pelo IPACI.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A alienação será procedida através de licitação na modalidade legalmente prevista.\nParágrafo único. O valor mínimo para alienação, à época da licitação, seja apurado mediante avaliação elaborada por profissional de engenharia ou arquitetura, pessoa física ou jurídica, com habilitação para tanto , levando-se em conta as condições de mercado vigente na ocasião e mediante laudo fundamentado que tenha sido elaborado em até um ano antes da alienação, na forma determinada pelo Tribunal de Contas do Estado do Espírito Santo, para fins de avaliação de imóveis pertencentes ao RPPS, nunca inferior ao avaliado para fins de recebimento do imóvel pelo IPACI.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As demais condições para a alienação serão estabelecidas pelo IPACI no respectivo edital.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data da sua publicação, revogando as disposições em contrário.\nCachoeiro de Itapemirim/ES, 10 de junho de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.694, de 4 de junho de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07691",
+   "short": "Lei 7691/2019",
+   "title": "Lei nº 7.691, de 14 de maio de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/794",
+   "first_law": "lei-2019-07691",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-05-14",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/794/lei_7691.pdf",
+     "sha256": "14b2dedc7f549232413155572fe1379b346da7996b229055666bba67ba59aa54",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7691 CRIA ESCOLA MUNICIPAL DE EDUCAÇÃO BÁSICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criada a Unidade de Ensino denominada Escola Municipal de Educação Básica - EMEB \"Prof.ª Valéria Aquino Viana\", situada no distrito de Itaoca, no Município de Cachoeiro de Itapemirim.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Escola se destina a oferecer Ensino de Educação Básica, visando o atendimento a alunos da localidade e arredores.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Autoriza-se o funcionamento imediato da referida unidade de ensino, ficando convalidados os atos praticados em atendimento ao Primeiro Termo Aditivo ao Convênio de Municipalização n° 9011/2018, firmado com o Governo Estadual.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica o Poder Executivo Municipal autorizado a firmar Convênios com entidades públicas ou privadas, visando a obtenção de recursos técnicos e financeiros para a EMEB \"Prof.ª Valéria Aquino Viana\", criada através desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entrará em vigor a partir da data de sua publicação, revogada as disposições em contrário.\nCachoeiro de Itapemirim, 17 de maio de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.691, de 14 de maio de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07690",
+   "short": "Lei 7690/2019",
+   "title": "Lei nº 7.690, de 14 de maio de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/793",
+   "first_law": "lei-2019-07690",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-05-14",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/793/lei_7690.pdf",
+     "sha256": "8510e55581445f20a3cc09d05850be2aa738ab2efdf6d2fb57f249910ec080ff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7690 AUTORIZA O PODER EXECUTIVO MUNICIPAL A ABERTURA DE CRÉDITO ESPECIAL PARA INCLUSÃO DE DESPESA NÃO PREVISTA NO INSTITUTO DE PREVIDÊNCIA DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM - IPACI E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo Municipal autorizado a incluir nas unidades orçamentárias abaixo descritas, despesa não prevista no orçamento 2019, criando para tanto o seguinte:\nUnidade Orçamentária Programa de Trabalho Natureza da Despesa Fonte Valor - R$ 72.01 09.122.1841.2.196 4.4.90.51.05.000 - ALMOXARIFADO DE OBRAS 1.410.0131 25.000,00 72.01 09.122.1841.2.196 4.4.90.51.80.000 - ESTUDOS E PROJETOS 1.410.0131 100.000,00 72.01 09.122.1841.2.196 4.4.90.51.99.000 - OUTRAS OBRAS E INSTALAÇÕES 1.410.0131 300.000,00 72.01 09.122.1841.2.196 4.4.90.52.12.000 - EQUIPAMENTO DE PROTEÇÃO, SEGURANÇA E SOCORRO 1.410.0131 50.000,00 72.01 09.122.1841.2.196 4.4.90.52.99.000 - OUTROS MATERIAIS PERMANENTES 1.410.0131 25.000,00 SOMA 500.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os recursos a serem utilizados para atender ao que dispõe o artigo anterior são os provenientes da REDUÇÃO nos termos de que dispõe o Art. 43, Parágrafo Primeiro, item III, da Lei Federal nº 4.320/64, conforme segue:\nUnidade Orçamentária Programa de Trabalho Natureza da Despesa Fonte Ficha Valor - R$ 72.01 09.272.7249.2.192 33909104 - SENTENCAS JUDICIAIS 1.410.0131 004204 100.000,00 72.01 09.272.7249.2.192 3909801 - COMPENSAÇÃO PREVIDENCIÁRIA APOSENTADORIAS ENTRE RPPS E RGPS 1.410.0131 004205 400.000,00 SOMA 500.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, ES, 17 de maio de 2019.\nVICTOR DA SILVA COELHO Prefeito Municipal LEI N° 7691 CRIA ESCOLA MUNICIPAL DE EDUCAÇÃO BÁSICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM, E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\nArt. 1º Fica criada a Unidade de Ensino denominada Escola Municipal de Educação Básica - EMEB \"Prof.ª Valéria Aquino Viana\", situada no distrito de Itaoca, no Município de Cachoeiro de Itapemirim.\nArt. 2º A Escola se destina a oferecer Ensino de Educação Básica, visando o atendimento a alunos da localidade e arredores.\nArt. 3º Autoriza-se o funcionamento imediato da referida unidade de ensino, ficando convalidados os atos praticados em atendimento ao Primeiro Termo Aditivo ao Convênio de Municipalização n° 9011/2018, firmado com o Governo Estadual.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica o Poder Executivo Municipal autorizado a firmar Convênios com entidades públicas ou privadas, visando a obtenção de recursos técnicos e financeiros para a EMEB \"Prof.ª Valéria Aquino Viana\", criada através desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entrará em vigor a partir da data de sua publicação, revogada as disposições em contrário.\nCachoeiro de Itapemirim, 17 de maio de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.690, de 14 de maio de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07680",
+   "short": "Lei 7680/2019",
+   "title": "Lei nº 7.680, de 16 de abril de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/780",
+   "first_law": "lei-2019-07680",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-04-16",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/780/lei_7680.pdf",
+     "sha256": "bec737bcfcce95043cfcc2dfc3ad601853e88591d1cfe03e656e1f12de57956b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7680 ALTERA E ACRESCENTA DISPOSITIVOS NA LEI N° 7515, DE 01 DE DEZEMBRO DE 2017, QUE TRATA DA CRIAÇÃO DO PRAGRAMA TARIFA SOCIAL DE ÁGUA E ESGOTO.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O artigo 16 da Lei n° 7515, de 01/12/2017, fica alterado e passa a vigorar acrescido do inciso XI e do parágrafo único, conforme a seguir:\n\"Art. 16 Os valores da diferença entre o número de famílias atendidas e o limite máximo de famílias serão depositados em conta especial pela Concessionária, criada e mantida pela SEMDES, e serão aplicadas exclusivamente em ações no âmbito do saneamento básico, após ampla divulgação do programa e segundo os critérios abaixo:\n(...)\nXI - custeio de atendimentos com carro-pipa em comunidades que comprovadamente estejam prejudicadas pela escassez hídrica e que não disponham de alternativas para abastecimento de água para consumo humano.\nParágrafo único. Caberá à Agência Municipal de Regulação dos Serviços Públicos Delegados de Cachoeiro de Itapemirim - AGERSA, a emissão de parecer prévio informando a constatação da veracidade da demanda para carro-pipa, de modo a garantir que o atendimento seja feito apenas em localidades com risco sanitário ou na iminência de desabastecimento, podendo para tal solicitar apoio dos órgãos da Administração Direta.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim - ES, 12 de abril de 2019.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO N° 28.508 O PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, RESOLVE:\nArt. 1° Nomear os servidores abaixo relacionados para exercerem os respectivos cargos em comissão, em conformidade com o padrão de remuneração citado, lotados na Secretaria Municipal de Administração - SEMAD, a partir de 15 de abril de 2019, fixando-lhe o vencimento mensal estabelecido nos termos da Lei n° 7516/17:\nSERVIDOR CARGO PADRÃO LOTAÇÃO Renata Lopes dos Santos Zagotto Gerente de Licitação C2 SEMAD Amanda Cipriano Leal Assessora Técnica Nível Médio C5 SEMAD Ana Carolina Fornazier Bedim Assessora Técnica Nível Médio C5 SEMAD Ana Karolyna Santos da Silva Bahiense Pessanha Assessora Técnica Nível Médio C5 SEMAD Carolina Pastore Cansi Assessora Técnica Nível Médio C5 SEMAD Natália Terra Verediano Assessora Técnica Nível Superior C3 SEMAD\nArt. 2° Revogam-se as disposições em contrário.\nCachoeiro de Itapemirim, 12 de abril de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.680, de 16 de abril de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07679",
+   "short": "Lei 7679/2019",
+   "title": "Lei nº 7.679, de 2 de abril de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/791",
+   "first_law": "lei-2019-07679",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-04-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/791/lei_7679.pdf",
+     "sha256": "6931052de063e87b7be3ff7d37f85d73805cef8d94b442b8402b8c211ea3d9d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7679 Altera dispositivoS DA Lei Nº 7.654, de 26 de dezembro de 2018, que DISPÕE SOBRE AS NORMAS DE CONDUTA DOS SERVIDORES DA GUARDA CIVIL MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA e PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os artigos 16, 42, 98 e 105 da Lei nº 7.654, de 26 de dezembro de 2018, passam a vigorar com a seguinte redação:\n\"Art. 16. Será aplicada a pena de suspensão sem vencimentos para os casos de abuso de autoridade e uso excessivo ou desnecessário da força na seguinte dosimetria:\nI - Trinta dias de suspensão na primeira condenação;\nII - Sessenta dias de suspensão na segunda condenação;\nIII - Noventa dias de suspensão da terceira condenação;\"\n\"Art. 42. É vedado ao Guarda Civil Municipal envolvido comparecer ao ato trajando uniforme e principalmente arma de fogo.\"\n\"Art. 98. Das decisões do Corregedor da Guarda Civil Municipal no processo administrativo disciplinar não cabe recurso.\"\n\"Art.\n105.\nSubsidiariamente, aplicar-se-á ao processo administrativo as disposições previstas na Lei Federal nº 9.784/1999.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data da sua publicação.\nCachoeiro de Itapemirim-ES, 11 de abril de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.679, de 2 de abril de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07678",
+   "short": "Lei 7678/2019",
+   "title": "Lei nº 7.678, de 2 de abril de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/790",
+   "first_law": "lei-2019-07678",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-04-12",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/790/lei_7678.pdf",
+     "sha256": "598cf3adf94e581cb4338317a94879c9b3570212487055823a8fb9e26e65c1da",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7678 Altera dispositivoS DA Lei Nº 7.653, de 26 de DEZEMBRO de 2018, que DISPÕE SOBRE A ESTRUTURA, ATRIBUIÇÕES E ORGANIZAÇÃO DA OUVIDORIA E DA CORREGEDORIA DA GUARDA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA e PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os artigos 2º, 4º, 5º, 10 e 14 da Lei nº 7.653, de 26 de dezembro de 2018, ficam alterados, passando a vigorar conforme a seguir:\n\"Art. 2° A Corregedoria tem plena autonomia e independência funcional, presidida por um Corregedor da Guarda Civil Municipal nomeado livremente pelo Prefeito em cargo em comissão de chefia do órgão com os seguintes requisitos:\n(...)\nIII - cidadão brasileiro não ocupante de cargo de Guarda Civil Municipal ou carreira militar;\n(...)\n§ 5º. O Corregedor da Guarda Civil Municipal terá mandato de 02 (dois) anos, sendo permitida a recondução, onde só poderá ser destituído de seu cargo em caso de renúncia, de condenação judicial transitada em julgado ou de processo administrativo disciplinar ou ainda por decisão da maioria absoluta da Câmara dos Vereadores do Município de Cachoeiro de Itapemirim em processo de iniciativa do Prefeito do Município em que lhe seja assegurada ampla defesa.\"\n\"Art. 4° A Corregedoria tem as seguintes atribuições:\nI - promover, privativamente, a apuração das infrações administrativas disciplinares atribuídas aos servidores da Guarda Civil Municipal, seguindo o procedimento da Lei Municipal nº 7.654/2018 e o Estatuto Geral das Guardas Municipais;\n(...)\" \"Art. 5° Além de outras atribuições previstas em lei e regulamentos, compete ao Corregedor:\nPODER EXECUTIVO MUNICIPAL VICTOR DA SILVA COELHO Prefeito Municipal JONAS NOGUEIRA DIAS JUNIOR Vice - Prefeito DIÁRIO OFICIAL DO MUNICÍPIO Prefeitura Municipal de Cachoeiro de Itape-mirim Secretaria Municipal de Administração Rua Brahim Antônio Seder, 34 - 3° Andar - Centro Cachoeiro de Itapemirim - ES E-mail: pmci.diario.oficial@gmail.com Diário Oficial (28) 3522-4708 Cachoeiro de Itapemirim (ES), sexta-feira, 12 de abril de 2019 DOM nº 5801 Página 7 Secretaria Municipal de Administração - SEMAD (...)\nVII - aplicar a penalidade cabível segundo a Lei Municipal nº 7.654/2018 e Estatuto Geral das Guardas Municipais, com exceção da pena de demissão que será aplicada pelo prefeito;\n(...)\" \"Art. 10. A Ouvidoria da Guarda Municipal de Cachoeiro de Itapemirim - ES, em caráter permanente, tem plena autonomia e independência funcional, presidida pelo Ouvidor da Guarda Civil Municipal, cargo em comissão de livre nomeação pelo Prefeito Municipal, devendo atender aos seguintes requisitos:\n(...)\nIII - cidadão brasileiro não ocupante de cargo de guarda municipal ou carreira militar;\n(...)\nParágrafo único. O Ouvidor da Guarda Civil Municipal terá mandato de 02 (dois) anos, sendo permitida a recondução, onde só poderá ser destituído de seu cargo em caso de renúncia, de condenação judicial transitada em julgado ou de processo administrativo disciplinar ou ainda por decisão da maioria absoluta da Câmara dos Vereadores do Município de Cachoeiro de Itapemirim em processo de iniciativa do Prefeito do Município em que lhe seja assegurada ampla defesa.\"\n\"Art. 14. Aos procedimentos administrativos disciplinares da Corregedoria da Guarda Municipal aplicam-se as disposições da Lei nº 7.654/2018, aplicando-se as penalidades ali previstas.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei em vigor na data da sua publicação.\nCachoeiro de Itapemirim-ES, 11 de abril de 2019.\nVICTOR DA SILVA COELHO Prefeito Municipal LEI Nº 7679 Altera dispositivoS DA Lei Nº 7.654, de 26 de dezembro de 2018, que DISPÕE SOBRE AS NORMAS DE CONDUTA DOS SERVIDORES DA GUARDA CIVIL MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA e PROMULGA a seguinte Lei:\nArt. 1º Os artigos 16, 42, 98 e 105 da Lei nº 7.654, de 26 de dezembro de 2018, passam a vigorar com a seguinte redação:\n\"Art. 16. Será aplicada a pena de suspensão sem vencimentos para os casos de abuso de autoridade e uso excessivo ou desnecessário da força na seguinte dosimetria:\nI - Trinta dias de suspensão na primeira condenação;\nII - Sessenta dias de suspensão na segunda condenação;\nIII - Noventa dias de suspensão da terceira condenação;\"\n\"Art. 42. É vedado ao Guarda Civil Municipal envolvido comparecer ao ato trajando uniforme e principalmente arma de fogo.\"\n\"Art. 98. Das decisões do Corregedor da Guarda Civil Municipal no processo administrativo disciplinar não cabe recurso.\"\n\"Art.\n105.\nSubsidiariamente, aplicar-se-á ao processo administrativo as disposições previstas na Lei Federal nº 9.784/1999.\"\nArt. 2º Esta Lei entrará em vigor na data da sua publicação.\nCachoeiro de Itapemirim-ES, 11 de abril de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.678, de 2 de abril de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07692",
+   "short": "Lei 7692/2019",
+   "title": "Lei nº 7.692, de 26 de março de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/807",
+   "first_law": "lei-2019-07692",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-05-27",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/807/lei_7692_executivo.pdf",
+     "sha256": "4bddbb451c71aa0129affb6933637fa855f7371a112902cca7d6ab396ff065c0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7692 DISPÕE SOBRE A CONCESSÃO DE INCENTIVOS FISCAIS PARA O DESENVOLVIMENTO DE ATIVIDADES ECONÔMICAS E GERAÇÃO DE EMPREGOS NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a conceder incentivos fiscais, destinados a promover a atração de investimentos produtivos geradores de emprego, renda e receitas tributárias, contribuindo com o desenvolvimento sócio econômico local.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para fazerem jus aos incentivos previstos nesta lei, as pessoas jurídicas estarão obrigadas a:\nI - Apresentar projeto de investimento descrevendo o empreendimento e as expectativas de resultados para o Município com a sua implantação, a ser avaliado pelo Poder Executivo Municipal;\nII - Admitir majoritariamente, no seu quadro funcional, moradores do município de Cachoeiro de Itapemirim, tanto na implantação quanto na operação do empreendimento proposto;\nIII - Contratar, preferencialmente, bens e serviços de fornecedores sediados no Município de Cachoeiro de Itapemirim;\nIV - Não destinar ou utilizar os imóveis beneficiários dos incentivos para outros fins senão os relacionados ao empreendimento descrito no projeto de investimento;\nV - VETADO.\n§ 1º. Poderão habilitar-se á percepção dos incentivos que trata a presente Lei, as empresas cujos projetos de investimentos contemplem a implantação ou ampliação de plantas empresariais.\n§ 2º. A concessão a que trata os benefícios da presente lei ficará condicionada à análise, pela Secretaria de Fazenda em conjunto com a Secretaria de Desenvolvimento Econômico, sem prejuízo das análises técnicas de cada setor competente, dos impactos dos empreendimentos na economia municipal, considerando o desenvolvimento sócio econômico local, a geração de emprego, renda e receitas tributárias, cujos critérios serão estabelecidos mediante Decreto regulamentar.\n§ 3º. O interessado deverá protocolar requerimento, com comprovação dos requisitos e condições, à Secretaria Municipal de Fazenda, submetendo o seu projeto de investimento relativo ao empreendimento a ser implantado e/ou ampliado, devidamente instruído com a documentação a ser definida em Decreto regulamentar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Não fará jus aos benefícios previstos nesta Lei, a Empresa e/ou Projeto que:\nI - Esteja irregular no Cadastro Fiscal do Município de Cachoeiro de Itapemirim/ES;\nII - Tenha débitos com a Fazenda Municipal, salvo se suspensa a exigibilidade na forma do Artigo 151 do Código Tributário Nacional - CTN;\nIII - Participe ou contenha sócio que participe de empresa com débito inscrito na Dívida Ativa do Município, ou com inscrição estadual cancelada ou suspensa em consequência de irregularidade fiscal, salvo se suspensa sua exigibilidade na forma do Artigo 151 do Código Tributário Nacional - CTN.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Para os fins desta Lei, considera-se Projeto toda e qualquer implantação ou ampliação de planta empresarial.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Durante o período de análise do projeto pelo Poder Público Municipal, a empresa poderá, a seu critério, dar início as atividades propostas, não sendo garantido pelo Município o enquadramento após a conclusão da análise.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Será concedido os seguintes incentivos fiscais às pessoas jurídicas que atenderem os pressupostos estabelecidos nesta lei, mediante aprovação do projeto de investimento pelo Poder Público Municipal:\nI - Isenção sobre o Imposto de Transmissão Inter Vivos de Bens Imóveis - ITBI, concedido ao requerente no momento da ocorrência do fato gerador por ocasião da escrituração do respectivo título aquisitivo, a contar do deferimento do benefício;\nPODER EXECUTIVO MUNICIPAL VICTOR DA SILVA COELHO Prefeito Municipal JONAS NOGUEIRA DIAS JUNIOR Vice - Prefeito DIÁRIO OFICIAL DO MUNICÍPIO Prefeitura Municipal de Cachoeiro de Itapemirim Secretaria Municipal de Administração Rua Brahim Antônio Seder, 34 - 3° Andar - Centro Cachoeiro de Itapemirim - ES E-mail: pmci.diario.oficial@gmail.com Diário Oficial (28) 3522-4708 Cachoeiro de Itapemirim (ES), segunda-feira, 27 de maio de 2019 DOM nº 5828 Página 7 Secretaria Municipal de Administração - SEMAD\nII - Isenção sobre Imposto Predial e Territorial Urbano - IPTU aos imóveis objeto da implantação ou ampliação efetivamente utilizados no desenvolvimento da atividade econômica;\nIII - Até 50% de redução na alíquota sobre o Imposto Sobre Serviço de Qualquer Natureza - ISSQN próprio, não podendo este benefício resultar em alíquota inferior a 2% a contar do deferimento do benefício;\nIV - Isenção sobre o Imposto Sobre Serviço de Qualquer Natureza - ISSQN sobre os serviços a que se referem os subitens 7.02, 7.05 e 7.19 da lista anexa à Lei Complementar 116/2003, tomados pelos beneficiários desta lei, visando a construção, instalação ou ampliação do empreendimento.\n§ 1º. O prazo de fruição do benefício é de 5 anos a contar do deferimento do benefício, prorrogável por mais 5 anos, a critério do Poder Executivo Municipal.\n§ 2º. O benefício concedido não exime a empresa de manter as condições necessárias à obtenção da autorização, bem como não exime ao Fisco Municipal de realizar as respectivas e competentes auditorias e vistorias.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As empresas que adquirirem imóveis com edificações já prontas no Município, com o intuito de implantar, ampliar e/ ou reativar suas unidades industriais, comerciais e de serviços, também farão jus, no que couber, aos benefícios desta Lei.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Os processos administrativos de licenciamento ambiental, sanitário, de obras, cadastro mobiliário ou qualquer outro ato decorrente do poder de polícia do município, referentes aos empreendimentos beneficiários da presente lei, terão tramitação prioritária nos órgãos da administração direta e indireta do Município.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Os benefícios concedidos podem ser revogados a qualquer tempo se constatado o não atendimento aos motivos que ensejaram a sua concessão, bem como se incorrerem nos seguintes fatos:\nI - Não iniciar a construção das instalações e empreendimentos no prazo de 12 (doze) meses, contados a partir da data da concessão do enquadramento na presente Lei ou da aprovação dos respectivos projetos de construção, o que vier depois;\nII - Deixar de comunicar ao Poder Público, no prazo máximo de 30 dias, a venda, cessão, locação, permuta, gravame ou qualquer tipo de alienação no imóvel objeto do benefício, no todo ou em parte, a terceiros;\nIII - Não comprovar o recolhimento, na forma da legislação vigente, dos tributos federais, estaduais e municipais, referentes à atividade no Município de Cachoeiro de Itapemirim, mesmo que a empresa tenha sede em outra unidade da Federação;\nIV - Não atender a auditoria fiscal do Município de Cachoeiro de Itapemirim, a qualquer tempo, a fim de que esta possa verificar se o beneficiário está cumprindo os termos convencionados a época da concessão daquele benefício;\nV - Prática de crimes contra a ordem tributária ou de sonegação fiscal.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. As empresas que sucederem aquelas que obtiverem o (s) benefício (s) decorrente da presente Lei, poderão requerer a continuidade do (s) mesmo (s) beneficios (s) pelo período que faltar para completar o tempo concedido à antecessora, desde que permaneçam atendidos os requisitos legais.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O não cumprimento de qualquer das normas contidas na presente Lei, implicará no descredenciamento da empresa infratora, após análise pelo Poder Público Municipal, devendo a empresa, a título de penalidade, restituir ao Município, o valor correspondente aos benefícios concedidos a título de incentivo fiscal, com os devidos acréscimos legais e reestabelecimento das alíquotas aos percentuais descritos no Código Tributário Municipal vigente, sem qualquer desconto na base de cálculo.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. As empresas enquadradas nesta lei deverão permanecer no Município de Cachoeiro de Itapemirim pelo período da percepção do benefício, sob pena de ressarcir ao erário as diferenças entre os valores de impostos e taxas pagos por ela e seus valores de origem, com os devidos acréscimos legais, conforme Código Tributário Municipal vigente.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Os benefícios desta lei não são cumulativos com outros benefícios fiscais concedidos pela municipalidade.\nParágrafo único. VETADO.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. O Poder Executivo regulamentará a presente lei no prazo de cento e vinte dias a contar da data de sua publicação.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Revogam-se todas as disposições em contrário, em especial a Lei n° 4.970, de 17 de abril de 2000.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 24 de maio de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.692, de 26 de março de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-07675",
+   "short": "Lei 7675/2019",
+   "title": "Lei nº 7.675, de 19 de março de 2019",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/785",
+   "first_law": "lei-2019-07675",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-03-26",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2019/785/lei_7675.pdf",
+     "sha256": "aa39379dcccb73a2743f1b6bfb9f6716d1a0292ed09def2f0887095288e8dc6e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7675 ALTERA DISPOSITIVOS DA LEI N° 5.734, DE 27 DE JULHO DE 2005, QUE DISPÕE SOBRE O VENCIMENTO DOS PROFISSIONAIS DO PROGRAMA SAÚDE DA FAMÍLIA E DÁ OUTRAS PROVIDÊNCIAS.\nA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterada a redação do artigo 1° da Lei nº 5.734, de 27 de julho de 2005, que passam a vigorar com a seguinte redação:\n\"Art. 1º Fica o Poder Executivo autorizado a reajustar os vencimentos dos profissionais Médicos, Enfermeiros e Odontólogos do PROGRAMA SAÚDE DA FAMÍLIA, estabelecidos pela Lei 5.690, de 27 de abril de 2005, a fim de compatibilizar com o grau de complexidade e exclusividade, exigidos pelo Ministério da Saúde, a saber:\nPODER EXECUTIVO MUNICIPAL JONAS NOGUEIRA DIAS JUNIOR Vice - Prefeito DIÁRIO OFICIAL DO MUNICÍPIO Prefeitura Municipal de Cachoeiro de Itapemirim Secretaria Municipal de Administração Rua Brahim Antônio Seder, 34 - 3° Andar - Centro Cachoeiro de Itapemirim - ES E-mail: pmci.diario.oficial@gmail.com Diário Oficial (28) 3522-4708 Cachoeiro de Itapemirim (ES), terça-feira, 26 de março de 2019 DOM nº 5788 Página 7 Secretaria Municipal de Administração - SEMAD\nI - Médico da Família (generalista), salário mensal de R$ 10.000,00 (dez mil reais);\nII - Odontólogo da Família, salário mensal de R$ 3.500,00 (três mil e quinhentos reais);\nIII - Enfermeiro da Família, salário mensal de R$ 3.500,00 (três mil e quinhentos reais).\n(...)\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica alterada a redação do artigo 2°, caput e inciso I do parágrafo primeiro, da Lei nº 5.734, de 27 de julho de 2005, onde consta \"Auxílio Transporte/Alimentação\" passe a constar \"Auxílio Transporte\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São obrigações do profissional Médico da Família (generalista), Odontólogo da Família e Enfermeiro da Família do Programa Saúde da Família (PSF):\nI - atuar como Médico da Família (generalista), Odontólogo da Família e Enfermeiro da Família, atendendo a todos os componentes da família, independente de sexo e faixa etária, conforme preconiza a Política Nacional de Atenção Básica;\nII - cumprir carga horária de 40 (quarenta) horas semanais, sendo 08 (oito) horas diárias, de segunda a sexta-feira, atendendo a demanda espontânea dos usuários na unidade em que estiver prestando serviço, bem como proceder às visitas domiciliares;\nIII - solicitar previamente os afastamentos para participar de congressos, cursos, seminários e outros, devendo aguardar em serviço a autorização formal da coordenação do Programa Saúde da Família - PSF;\nIV - estar comprometido com a pessoa inserida no seu contexto biopsicossocial, cuja atenção não deve estar restrita a problemas de saúde rigorosamente definidos. Seu compromisso deve envolver, também, ações com indivíduos saudáveis, abordando aspectos de promoção, prevenção e educação para saúde;\nV - valorizar a relação profissional-paciente como parte de um processo terapêutico de confiança;\nVI - executar ações básicas de vigilância epidemiológica e sanitária em sua área de abrangência, participando da elaboração dos relatórios mensais a serem produzidos pela unidade de saúde;\nVII - executar as ações de assistência nas áreas de atenção à criança, ao adolescente, à mulher, ao trabalhador, ao adulto e ao idoso, além do atendimento de pequenas cirurgias ambulatoriais dentro de suas competências profissionais;\nVIII - promover a qualidade de vida e contribuir para que o meio ambiente seja mais saudável;\nIX - valorizar os Programas de Saúde instituídos pelo Município, proceder às visitas domiciliares, empenhando-se no trabalho em equipe que envolve a participação de Agente Comunitário de Saúde, Auxiliares de Enfermagem e demais profissionais;\nX - acatar seu remanejamento para qualquer unidade da rede municipal, atendendo necessidade ou posicionamento estratégico de readequação;\nXI - compromete-se com a integração das ações de educação permanente em saúde e na formação de profissionais de saúde em consonância com os princípios e diretrizes do SUS;\nXII - atender convocação da Secretaria Municipal de Saúde para participar de curso, treinamento e afins que estejam ligados à sua área de atuação como profissional, no âmbito do Programa Saúde da Família.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As obrigações descritas nos incisos I a XII do Artigo 3º, comporão o Termo de Compromisso, conforme o Anexo I desta Lei, que deverá ser assinado pelo profissional do Programa Saúde da Família - PSF por ocasião de sua admissão, e o descumprimento, parcial ou total, sujeitará na rescisão automática do contrato de trabalho.\nParágrafo único. Os profissionais do Programa Saúde da Família - PSF que já estejam admitidos, por ocasião da aprovação desta Lei, também deverão assinar o Termo de Compromisso de que trata o caput deste artigo.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da presente Lei correrão à conta dos recursos da Unidade Orçamentária 16.02 - Fundo Municipal de Saúde até o limite do excesso de arrecadação e/ou superávit financeiro na fonte 1212.1002 - Atenção Básica Saúde da Família.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, em especial a Lei n° 6.028, de 09/11/2007.\nCachoeiro de Itapemirim/ES, 25 de março de 2019.\nANEXO I TERMO DE COMPROMISSO DO PROFISSIONAL DO PROGRAMA SAÚDE DA FAMÍLIA (PSF) (A que se refere o Artigo 4º da Lei Municipal n° 7.675/2019) Firmo o presente Termo de Compromisso e assumo as obrigações descritas nos incisos I a XII, do Artigo 3°, da Lei Municipal n° 7.675/2019, no exercício do cargo de Profissional do Programa Saúde da Família, e fico ciente que o descumprimento, parcial ou total, sujeitará na rescisão automática do contrato de trabalho.\nObrigações do profissional do Programa Saúde da Família:\nI - atuar como Médico da Família (generalista), Odontólogo da Família e Enfermeiro da Família, atendendo a todos os componentes da família, independente de sexo e faixa etária, conforme preconiza a Política Nacional de Atenção Básica;\nII - cumprir carga horária de 40 (quarenta) horas semanais, sendo 08 (oito) horas diárias, de segunda a sexta-feira, atendendo a Cachoeiro de Itapemirim (ES), terça-feira, 26 de março de 2019 DOM nº 5788 Página 8 Secretaria Municipal de Administração - SEMAD demanda espontânea dos usuários na unidade em que estiver prestando serviço, bem como proceder às visitas domiciliares;\nIII - solicitar previamente os afastamentos para participar de congressos, cursos, seminários e outros, devendo aguardar em serviço a autorização formal da coordenação do Programa Saúde da Família - PSF;\nIV - estar comprometido com a pessoa inserida no seu contexto biopsicossocial, cuja atenção não deve estar restrita a problemas de saúde rigorosamente definidos. Seu compromisso deve envolver, também, ações com indivíduos saudáveis, abordando aspectos de promoção, prevenção e educação para saúde;\nV - valorizar a relação profissional-paciente como parte de um processo terapêutico de confiança;\nVI - executar ações básicas de vigilância epidemiológica e sanitária em sua área de abrangência, participando da elaboração dos relatórios mensais a serem produzidos pela unidade de saúde;\nVII - executar as ações de assistência nas áreas de atenção à criança, ao adolescente, à mulher, ao trabalhador, ao adulto e ao idoso, além do atendimento de pequenas cirurgias ambulatoriais dentro de suas competências profissionais;\nVIII - promover a qualidade de vida e contribuir para que o meio ambiente seja mais saudável;\nIX - valorizar os Programas de Saúde instituídos pelo Município, proceder às visitas domiciliares, empenhando-se no trabalho em equipe que envolve a participação de Agente Comunitário de Saúde, Auxiliares de Enfermagem e demais profissionais;\nX - acatar seu remanejamento para qualquer unidade da rede municipal, atendendo necessidade ou posicionamento estratégico de readequação;\nXI - compromete-se com a integração das ações de educação permanente em saúde e na formação de profissionais de saúde em consonância com os princípios e diretrizes do SUS;\nXII - atender convocação da Secretaria Municipal de Saúde para participar de curso, treinamento e afins que estejam ligados à sua área de atuação como profissional, no âmbito do Programa Saúde da Família.\nCachoeiro de Itapemirim-ES, / / Ciente e de acordo:\n______________________________________ Assinatura e Carimbo do Profissional do PSF DECRETO Nº 28.445 O PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, tendo em vista o teor do Memorando de Seq. n° 2-5179/2019, da SEMAD/SGRH, RESOLVE:\nExonerar o servidor EDIEL GOMES PINHEIRO, do cargo em comissão de Assessor Técnico de Nível Médio, Padrão C 5, com lotação na Secretaria Municipal de Serviços Urbanos - SEMSUR, a partir de 07 de janeiro de 2019.\nCachoeiro de Itapemirim, 19 de março de 2019.\nDECRETO Nº 28.449 O PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, RESOLVE:\nArt. 1° Exonerar os servidores abaixo relacionados, dos respectivos cargos em comissão, lotados na Secretaria Municipal de Gestão de Transportes - SEMTRA, a partir de 25 de março de 2019, conforme segue:\nServidor Cargo Em Comissão Padrão Lotação RONALDO ÍNDIO BRASIL Gerente Da Frota De Veículos C 2 Semtra FRANCISCO ERNANDES PORTELA BELONIA Gerente De Logística C 2 Semtra\nArt. 2° Nomear os servidores abaixo relacionados para exercerem os respectivos cargos em comissão, em conformidade com os padrões de remuneração citados, lotados na Secretaria Municipal de Gestão de Transportes - SEMTRA, a partir de 25 de março de 2019, fixando-lhes o vencimento mensal estabelecido nos termos da Lei n° 7516/17:\nSERVIDOR CARGO EM COMISSÃO PADRÃO LOTAÇÃO RONALDO ÍNDIO BRASIL Gerente de Logística C 2 SEMTRA FRANCISCO ERNANDES PORTELA BELONIA Gerente da Frota de Veículos C 2 SEMTRA\nArt. 3° Revogam-se as disposições em contrário.\nCachoeiro de Itapemirim, 20 de março de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.675, de 19 de março de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
