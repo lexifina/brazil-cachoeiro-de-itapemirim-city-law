@@ -1,0 +1,833 @@
+{
+ "country": {
+  "code": "BR-ES-CACHOEIRO-DE-ITAPEMIRIM",
+  "name": "Cachoeiro de Itapemirim",
+  "slug": "brazil-cachoeiro-de-itapemirim-city",
+  "lang": "pt",
+  "tz": "America/Sao_Paulo",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cachoeiro de Itapemirim (SAPL)",
+   "email": "sapl@cachoeirodeitapemirim.es.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cachoeiro de Itapemirim, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cachoeirodeitapemirim.es.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cachoeiro de Itapemirim, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-04",
+   "licence": "Texts: Câmara Municipal de Cachoeiro de Itapemirim, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cachoeirodeitapemirim.es.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "13 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2017-07475": {
+   "label": "Lei nº 7.475, de 19 de junho de 2017",
+   "title": "REESTRUTURA O SERVIÇO DE ESTACIONAMENTO ROTATIVO DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2017-06-19",
+   "published": "2017-06-20",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/447",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07474": {
+   "label": "Lei nº 7.474, de 6 de junho de 2017",
+   "title": "DISPÕE SOBRE INTEGRAÇÃO DA EDUCAÇÃO FÍSICA COMO COMPONENTE CURRICULAR OBRIGATÓRIO NO ENSINO FUNDAMENTAL E NA EDUCAÇÃO INFANTIL.",
+   "kind": "law",
+   "enacted": "2017-06-06",
+   "published": "2017-06-13",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/436",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07473": {
+   "label": "Lei nº 7.473, de 23 de maio de 2017",
+   "title": "AUTORIZA O PODER EXECUTIVO MUNICIPAL A ABERTURA DE CRÉDITO ESPECIAL PARA INCLUSÃO DE DESPESA NÃO PREVISTA NA SECRETARIA MUNICIPAL DE ESPORTES E LAZER E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2017-05-23",
+   "published": "2017-05-24",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/444",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07472": {
+   "label": "Lei nº 7.472, de 23 de maio de 2017",
+   "title": "AUTORIZA O PODER EXECUTIVO MUNICIPAL A REPASSAR RECURSOS FINANCEIROS AO MEPES - MOVIMENTO DE EDUCAÇÃO PROMOCIONAL DO ESPÍRITO SANTO - ESCOLA FAMÍLIA AGRÍCOLA DE CACHOEIRO DE ITAPEMIRIM, A TÍTULO DE CONTRIBUIÇÃO.",
+   "kind": "law",
+   "enacted": "2017-05-23",
+   "published": "2017-05-24",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/438",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07469": {
+   "label": "Lei nº 7.469, de 8 de maio de 2017",
+   "title": "DISPÕE SOBRE A ALTERAÇÃO DO ARTIGO 1º DA LEI MUNICIPAL Nº 7.458/16 DE CACHOEIRO DE ITAPEMIRIM-ES E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2017-05-08",
+   "published": "2017-05-15",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/446",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07468": {
+   "label": "Lei nº 7.468, de 8 de maio de 2017",
+   "title": "DISPÕE SOBRE REAJUSTE REMUNERATÓRIO DOS SERVIDORES EFETIVOS E COMISSIONADOS DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM-ES.",
+   "kind": "law",
+   "enacted": "2017-05-08",
+   "published": "2017-05-15",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/423",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07467": {
+   "label": "Lei nº 7.467, de 22 de março de 2017",
+   "title": "AUTORIZA A ABERTURA DE CRÉDITO ESPECIAL PARA INCLUSÃO DE DESPESA NÃO PREVISTA NA SECRETARIA MUNICIPAL DE DESENVOLVIMENTO SOCIAL - SEMDES E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2017-03-22",
+   "published": "2017-03-23",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/418",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07466": {
+   "label": "Lei nº 7.466, de 21 de março de 2017",
+   "title": "AUTORIZA O PODER EXECUTIVO MUNICIPAL A FIRMAR CONVÊNIO COM ENTIDADES DA SOCIEDADE CIVIL PARA TRANSFERÊNCIA DE RECURSOS FINANCEIROS, A TÍTULO DE SUBVENÇÃO E/ OU AUXÍLIO, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2017-03-21",
+   "published": "2017-03-22",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/434",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07463": {
+   "label": "Lei nº 7.463, de 22 de fevereiro de 2017",
+   "title": "DISPÕE SOBRE A REALIZAÇÃO ANUAL DO DEZEMBRO VERMELHO, SENDO REALIZADAS ATIVIDADES DIRECIONADAS AO ENFRENTAMENTO DO HIV/AIDS DURANTE O MÊS DE DEZEMBRO.",
+   "kind": "law",
+   "enacted": "2017-02-22",
+   "published": null,
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/428",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2017-07462": {
+   "label": "Lei nº 7.462, de 22 de fevereiro de 2017",
+   "title": "DENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM-ES.(RUA DENIR BLUNK SILVEIRA, QUE INICIA NA RUA FIRMINO JOSÉ PEREIRA COM O TÉRMINO SEM SAÍDA NO BAIRRO MARBRASA.",
+   "kind": "law",
+   "enacted": "2017-02-22",
+   "published": null,
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/429",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2016-07449": {
+   "label": "Lei nº 7.449, de 9 de novembro de 2016",
+   "title": "FICA A CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM AUTORIZADA A CONSTRUIR OU DE QUALQUER FORMA MODIFICAR AS ÁREAS DE ACESSO FISICAMENTE LIGADAS A SUA SEDE, BEM COMO EM TODO TERRENO QUE SE ESTENDE ENTRE SUA SEDE, A PRAÇA JERÔNIMO MONTEIRO E A RUA BARÃO DE ITAPEMIRIM.",
+   "kind": "law",
+   "enacted": "2016-11-09",
+   "published": "2016-11-09",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/386",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-07035": {
+   "label": "Lei nº 7.035, de 18 de julho de 2014",
+   "title": "INSTITUI A POLÍTICA MUNICIPAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL SUSTENTÁVEL - PMSAN.",
+   "kind": "law",
+   "enacted": "2014-07-18",
+   "published": "2014-07-29",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/725",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-06845": {
+   "label": "Lei nº 6.845, de 29 de outubro de 2013",
+   "title": "INSTITUI O &#8220;DIA DE LUTA CONTRA A HOMOFOBIA&#8221; E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2013-10-29",
+   "published": "2013-10-31",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/431",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2017-07475",
+   "short": "Lei 7475/2017",
+   "title": "Lei nº 7.475, de 19 de junho de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/447",
+   "first_law": "lei-2017-07475",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-06-20",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/447/447_texto_integral.pdf",
+     "sha256": "d5973d16b31613c02ba2dc8dfd95b0fea57d9d755f021e56ce4c95f3146c85c8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7475 REESTRUTURA O SERVIÇO DE ESTACIONAMENTO ROTATIVO DO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, no uso de suas atribuições legais, que lhe são conferidas pelos incisos III e IV do Art. 69 da Lei Orgânica Municipal, faz saber que a Câmara aprovou e sanciona a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## Capítulo I Do Serviço de Estacionamento Rotativo Municipal\nArt. 1º Fica o Poder Executivo Municipal autorizado a reestruturar o Sistema de Estacionamento Rotativo de Cachoeiro de Itapemirim, instituindo o pagamento pelo estacionamento de veículos por período de tempo determinado nas regiões do município consideradas pólos geradores de tráfego.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Sistema de Estacionamento Rotativo de Cachoeiro de Itapemirim poderá ser operado e mantido diretamente pelo município ou por intermédio de terceiros, consistindo no estabelecimento de áreas específicas para estacionamento previamente delimitadas pela Administração Municipal e devidamente sinalizadas na forma da legislação de trânsito, obedecendo os princípios instituídos pelo Plano Municipal de Mobilidade Urbana.\nParágrafo único. A operacionalização e manutenção do Sistema de Estacionamento Rotativo quando realizada por terceiros dependerá de procedimento licitatório na modalidade prevista na Lei Federal n°. 8.666/1993 e suas alterações e na Lei Federal nº 8.987/1995.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Sistema de Estacionamento Rotativo de que trata a presente Lei, compreende a cobrança pela utilização do espaço público por veículos automotores.\nParágrafo único. Os veículos automotores de duas rodas deverão utilizar as áreas pré-determinadas pela municipalidade como bolsões de estacionamento, estando vedada aos seus condutores a utilização do espaço público destinado ao estacionamento rotativo dos demais veículos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Chefe do Poder Executivo Municipal fixará:\nI - as áreas destinadas ao estacionamento rotativo e os critérios de isenção quando for o caso;\nII - os dias e horários de funcionamento;\nIII - os valores a serem cobrados.\n§ 1º. Fica estabelecido que a quantidade mínima de vagas a serem disponibilizadas pelo município para a exploração do serviço de estacionamento rotativo é de 600 (seiscentas) vagas para automóveis e 300 (trezentas) vagas para veículos automotores de duas rodas, sem prejuízo da disponibilização de novas vagas pela municipalidade.\n§ 2°. O quantitativo de vagas disposto no parágrafo anterior respeitará os limites legais estabelecidos para estacionamentos especiais de idosos e pessoas com mobilidade reduzida estabelecidos nas Resoluções de n°. 303/2008 e 304/2008 do Conselho Nacional de Trânsito - CONTRAN.\n§ 3º. Caberá ao Chefe do Poder Executivo Municipal por meio de estudos técnicos específicos dos setores responsáveis pelas áreas de planejamento urbano, trânsito e mobilidade identificarem as regiões pólos geradoras de tráfego aptas a receberem o serviço de estacionamento rotativo.\n§ 4º. O estabelecimento do valor da tarifa por tempo de permanência deverá se sustentar em estudos técnico-financeiros que considerem os custos da gestão do serviço, e no programa mais amplo de gestão dos espaços urbanos preconizados pelo \"Plano de Mobilidade do Município de Cachoeiro de Itapemirim\" e aprovado pelos conselhos do Plano Diretor Municipal, Conselho Municipal de Transportes e Tarifas e Conselho Municipal de Trânsito.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A exploração do Sistema de Estacionamento Rotativo de veículos automotores nas vias e logradouros públicos será efetuada por:\nI - exploração direta pelo município; ou,\nII - delegação nas condições definidas no edital, observado os dispositivos da Lei Federal nº 8.987/1995.\nPODER EXECUTIVO MUNICIPAL VICTOR DA SILVA COELHO Prefeito Municipal JONAS NOGUEIRA DIAS JUNIOR Vice - Prefeito DIÁRIO OFICIAL DO MUNICÍPIO Prefeitura Municipal de Cachoeiro de Itapemirim Secretaria Municipal de Administração e Serviços Internos Rua Brahim Antônio Seder, 34 - 3° Andar - Centro Cachoeiro de Itapemirim - ES E-mail: pmci.diario.oficial@gmail.com Publicações e Contatos (28) 3521-2001 Diário Oficial (28) 3522-4708 Cachoeiro de Itapemirim (ES), terça-feira, 20 de junho de 2017 DOM nº 5361 Página 2 Secretaria Municipal de Administração e Serviços Internos - SEMASI\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os veículos automotores estacionados nos locais destinados ao Sistema de Estacionamento Rotativo em desacordo com as regras instituídas serão considerados como estacionados em local proibido e sujeitos às penalidades previstas na Lei nº 9.503/1997 - Código de Trânsito Brasileiro e suas alterações, especialmente o art. 24, VI, VII, X, XVI.\n§ 1º. Caberá exclusivamente aos agentes públicos competentes a aplicação das penalidades previstas no Código de Trânsito Brasileiro.\n§ 2º. Compete aos agentes operadores do Sistema de Estacionamento Rotativo a verificação do cumprimento das normas estabelecidas para o serviço de estacionamento, visando o controle da utilização, compatibilidade do veículo à vaga, o pagamento e demais procedimentos necessários.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O uso do estacionamento rotativo e o não pagamento devido, aplicar-se-á os dispositivos da Resolução nº 302/2008 do Conselho Nacional de Trânsito - CONTRAN.\nParágrafo único. As áreas situadas em frente a hospitais, prontos-socorros e outros locais considerados estratégicos que necessitem de parada de emergência, bem como as destinadas a pontos de ônibus, de táxis e de carga e descarga não integrarão as vagas para exploração do serviço de estacionamento de que trata esta Lei, que serão regulamentadas por meio de Decreto do Chefe do Poder Executivo Municipal.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Considerar-se-á irregular a utilização na área do estacionamento rotativo municipal, o veículo que:\nI - ocupe irregularmente as vagas demarcadas;\nII - não pague pelo período de ocupação da vaga;\nIII - apresente incorreção ou rasuras nos dispositivos de cobrança quando impressos;\nIV - permaneça na vaga após o período de 15 minutos depois de expirado o prazo regulamentar;\nV - ocupe as vagas especiais destinadas a idosos e a pessoas com necessidades especiais sem portar a identificação fornecida pela municipalidade.\n§ 1º. É obrigatório o pagamento pelo uso do estacionamento rotativo respeitado o valor, os limites de tempo e os demais pré-requisitos a serem estabelecidos.\n§ 2º. O descumprimento dos dispositivos deste artigo sujeita o infrator às penalidades estabelecidas no Código de Trânsito Brasileiro.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "## Capítulo II Do Estacionamento para Carga e Descarga\nArt. 9º Os veículos que necessitam de efetuar carga ou descarga de mercadorias dentro do espaço destinado ao estacionamento rotativo deverão respeitar as regras estabelecidas para o serviço.\nParágrafo único. O descumprimento do disposto no caput deste artigo e demais requisitos estabelecidos nesta Lei, sujeitará o infrator às penalidades previstas Código de Trânsito Brasileiro e as demais previstas em legislação municipal.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Aos veículos empregados nos serviços de carga e descarga não serão permitidos o depósito de cargas nas pistas de rolamento e passeios públicos, sujeito a aplicação das normas regulamentadoras de trânsito.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A utilização das vagas de estacionamento de veículos para a colocação de caçambas somente será permitida fora do horário de funcionamento do rotativo, desde que observadas às determinações estabelecidas nas normas municipais.\nParágrafo único. As caçambas que se encontrarem ocupando vagas do estacionamento rotativo durante o horário de funcionamento do serviço serão removidas ao depósito público pelos agentes públicos competentes, sujeitando o seu proprietário ao recolhimento dos valores relativos aos custos de transporte e armazenamento, sem prejuízo das demais penalidades previstas em Lei.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## Capítulo III Da Destinação dos Recursos Captados pela Exploração do Serviço\nArt. 12. Os recursos provenientes da exploração do Sistema de Estacionamento Rotativo de que trata esta Lei serão utilizados em prol do Fundo Municipal de Saúde de Cachoeiro de Itapemirim, excetuados aqueles necessários à disponibilização e manutenção do Sistema de Estacionamento Rotativo.\n§ 1º. Os recursos de que trata o presente artigo deverão ser depositados em instituição financeira oficial em conta específica a ser criada pelo Município, vinculada ao Fundo Municipal de Saúde.\n§ 2º. O Conselho Municipal de Saúde ficará responsável pela análise da prestação de contas da utilização dos recursos captados pela exploração do serviço de estacionamento rotativo.\n§ 3º. A prestação de contas de que trata o parágrafo anterior deverá ser apresentada trimestralmente quando da realização das reuniões Cachoeiro de Itapemirim (ES), terça-feira, 20 de junho de 2017 DOM nº 5361 Página 3 Secretaria Municipal de Administração e Serviços Internos - SEMASI ordinárias do Conselho Municipal de Saúde ou extraordinariamente mediante solicitação do seu presidente.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "## Capítulo IV Das Disposições Gerais\nArt. 13. A criação e demarcação das vagas a serem operadas pelo serviço de estacionamento rotativo de que trata esta Lei deverá observar o que dispõe o Código de Trânsito Brasileiro e Resoluções do Conselho Nacional de Trânsito - CONTRAN.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. Os casos omissos serão tratados pela Administração Municipal através dos setores responsáveis pelo planejamento urbano, trânsito e mobilidade.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Revogam-se as disposições em contrário, em especial as Leis Municipais nos 3.972, 10 de outubro de 1994; Art. 3º da Lei 6.032, de 21 de novembro de 2007 e 7.409, de 07 de junho de 2016; e demais disposições em contrário.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim-ES, 19 de junho de 2017.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO Nº 27.020 DISPÕE SOBRE A DESIGNAÇÃO TEMPORÁRIA DE PROFESSORA, NO EXERCÍCIO DE 2017.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, tendo em vista o Memorando de Seq. n° 2-8799/2017 (processo n° 20549/2017), da SEMDES, RESOLVE:\nArt. 1° Designar temporariamente a professora abaixo mencionada, para atuar junto à Subsecretaria de Assistência Social - SUBAS/ CREAS, vinculada à Secretaria Municipal de Desenvolvimento Social - SEMDES, conforme quadro com a respectiva carga horária, período e disciplina discriminadas, de acordo com o\n"
+      },
+      "art-0038": {
+       "label": "Artigo 38",
+       "kind": "article",
+       "text": "Artigo 38 da Lei n° 3.995/94, fixando-lhe o vencimento mensal estabelecido em Lei.\nNome Cargo\nC.H.\nLocal de Atuação A partir de:\nAriana Zanezi da Silva Araújo PEB-D IV (Pedagogia) h/s SEMDES/ SUBAS (CREAS) 20/06/17 a 31/12/17\nArt. 2° Revogam-se as disposições em contrário.\nCachoeiro de Itapemirim, 19 de junho de 2017.\nVICTOR DA SILVA COELHO Prefeito Municipal DECRETO Nº 27.021 O Prefeito Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, RESOLVE:\nArt. 1° Retificar o Decreto n° 27.016, de 14/06/2017, que dispõe sobre nomeação de servidores para o exercício de cargos em comissão ou funções gratificadas, no Município, conforme segue:\nOnde se lê:\nSERVIDOR:\nCARGO EM COMISSÃO / FUNÇÃO GRATIFICADA PADRÃO LOTAÇÃO ELIAS SILVA Coordenador de Acompanhamento dos Serviços de Iluminação Pública PC-TA3 SEMSUR JOSÉ HERCULANO DA SILVA Coordenador de Praças, Parques e Jardins PC-TA3 SEMSUR Leia-se:\nSERVIDOR:\nCARGO EM COMISSÃO / FUNÇÃO GRATIFICADA PADRÃO LOTAÇÃO ELIAS SILVA Coordenador de Praças, Parques e Jardins PC-TA3 SEMSUR JOSÉ HERCULANO DA SILVA Coordenador de Acompanhamento dos Serviços de Iluminação Pública PC-TA3 SEMSUR\nArt. 2° Revogam-se as disposições em contrário.\nCachoeiro de Itapemirim, 19 de junho de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.475, de 19 de junho de 2017; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07474",
+   "short": "Lei 7474/2017",
+   "title": "Lei nº 7.474, de 6 de junho de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/436",
+   "first_law": "lei-2017-07474",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-06-13",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/436/436_texto_integral.pdf",
+     "sha256": "0185d0bdbc592de974f4395c1bf716cbe76b9a8c0ef555d52adaa818b16e79f3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7474 O PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, NO USO DE SUAS ATRIBUIÇÕES LEGAIS, PROMULGA A SEGUINTE LEI:\nDISPÕE SOBRE A INTEGRAÇÃO DA EDUCAÇÃO FÍSICA COMO COMPONENTE CURRICULAR OBRIGATÓRIO NO ENSINO FUNDAMENTAL E NA EDUCAÇÃO INFANTIL.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Fica instituído que a Educação Física será componente curricular obrigatório no Ensino Fundamental e na Educação Infantil, em todas as escolas deste Município, tendo em vista o disposto § 3º, do art. 26, da Lei nº. 9.394/96, que estabelece as diretrizes e bases da educação nacional.\nParágrafo único - A educação física será ministrada, exclusivamente, por professor habilitado em curso de licenciatura em Educação Física.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° - O disposto nesta Lei deverá ser observado a partir do ano letivo posterior a publicação desta.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim/ES, 07 de junho de 2017.\nALEXANDRE BASTOS RODRIGUES Presidente PORTARIA Nº 171/2017.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS, RESOLVE:\nArt. 1º - Ceder o Plenário desta Casa de Leis ao Conselho Municipal de Saúde, para realização de Audiência Pública de prestação de contas do primeiro quadrimestre de 2017, do Fundo Municipal de Saúde da SEMUS\", no dia 08 de junho de 2017 (quinta-feira), no horário de 17h30min às 21h00min.\nArt. 2º - Publique-se para todos os efeitos.\nCachoeiro de Itapemirim-ES, 01 de junho de 2017.\nALEXANDRE BASTOS RODRIGUES Presidente PORTARIA Nº 172/2017.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, ESTADO DO ESPÍRITO SANTO, NO USO DE SUAS ATRIBUIÇÕES LEGAIS, RESOLVE:\nArt. 1º - Ceder o Plenário desta Casa de Leis aos Edis Vereador Delandi P. Macedo, Silvio Coelho Neto, Sebastião Gomes e Paulo Sérgio de Almeida, para realização de Audiência Pública com o tema \"A Saúde Pública e os Hospitais em Cachoeiro\", no dia 22 de junho de 2017 (quinta-feira), no horário de 15h00min.\nArt. 2º - Publique-se para todos os efeitos.\nCachoeiro de Itapemirim-ES, 01 de junho de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.474, de 6 de junho de 2017; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07473",
+   "short": "Lei 7473/2017",
+   "title": "Lei nº 7.473, de 23 de maio de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/444",
+   "first_law": "lei-2017-07473",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-05-24",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/444/444_texto_integral.pdf",
+     "sha256": "3efa09be5f38aceafbcea8aab59df3a22c4496c621acead5344bcc65bf785bbb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7473 AUTORIZA O PODER EXECUTIVO MUNICIPAL A ABERTURA DE CRÉDITO ESPECIAL PARA INCLUSÃO DE DESPESA NÃO PREVISTA NA SECRETARIA MUNICIPAL DE ESPORTES E LAZER E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Poder Executivo Municipal autorizado a incluir na Unidade Orçamentária 13.01 - Secretaria Municipal de Esportes e Lazer, despesas não previstas no orçamento 2017, criando para tanto o seguinte:\nELEMENTO DE DESPESA VALOR ( R$ ) 3.3.50.43.00.00 SUBVENÇÕES SOCIAIS 3.3.50.43.00.17 SUBVENCOES SOCIAIS AREA ESPORTE E LAZER 100.000,00 FONTE DE RECURSO 100000000000 RECURSOS ORDINÁRIOS PROGRAMA DE TRABALHO 27.811.1330.000.2135.0000 APOIO A ENTIDADES ESPORTIVAS E ATLETAS\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O recurso a ser utilizado para atender ao disposto no artigo anterior é o proveniente de anulações de dotações orçamentárias, nos termos do que estabelece o Artigo 43, § 1º, item III, da Lei Federal 4.320/64, conforme segue:\nUNIDADE ORÇAMENTÁRIA: 13.01 - SECRETARIA MUNICIPAL DE ESPORTES E LAZER ELEMENTO DE DESPESA VALOR ( R$ ) 3.3.90.39.00.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURIDICA 3.3.90.39.76.00 PATROCINIOS 100.000,00 FONTE DE RECURSO 100000000000 RECURSOS ORDINÁRIOS PROGRAMA DE TRABALHO 27.811.1330.000.2135.0000 APOIO A ENTIDADES ESPORTIVAS E ATLETAS\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, ES, 23 de maio de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.473, de 23 de maio de 2017; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07472",
+   "short": "Lei 7472/2017",
+   "title": "Lei nº 7.472, de 23 de maio de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/438",
+   "first_law": "lei-2017-07472",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-05-24",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/438/438_texto_integral.pdf",
+     "sha256": "5c3c067c7aaf4d0e33d7686c99354c5ba8f988a4c53eb94325bde30c323e4ee7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7472 AUTORIZA O PODER EXECUTIVO MUNICIPAL A REPASSAR RECURSOS FINANCEIROS AO MEPES - MOVIMENTO DE EDUCAÇÃO PROMOCIONAL DO ESPÍRITO SANTO - ESCOLA FAMÍLIA AGRÍCOLA DE CACHOEIRO DE ITAPEMIRIM, A TÍTULO DE CONTRIBUIÇÃO.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Poder Executivo Municipal autorizado a repassar recursos financeiros ao MEPES - Movimento de Educação Promocional do Espírito Santo - Escola Família Agrícola de Cachoeiro de Itapemirim, a título de Contribuição, no valor de R$ 140.000,00 (cento e quarenta mil reais), no presente exercício.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Os recursos a serem utilizados para atender ao disposto no artigo anterior são provenientes de dotação consignada no Orçamento Programa do Município no exercício 2017, na Unidade Orçamentária 10.01 - Secretaria Municipal de Agricultura e Abastecimento; Programa de Trabalho 20.606.1020.000.2097.0000 - Apoio a Entidades para o Desenvolvimento e Extensão Rural; na Natureza de Despesa 3.3.50.41.00.01 - Contribuição a ESCOLA FAMÍLIA AGRÍCOLA.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 23 de maio de 2017.\nVICTOR DA SILVA COELHO Prefeito Municipal LEI Nº 7473 AUTORIZA O PODER EXECUTIVO MUNICIPAL A ABERTURA DE CRÉDITO ESPECIAL PARA INCLUSÃO DE DESPESA NÃO PREVISTA NA SECRETARIA MUNICIPAL DE ESPORTES E LAZER E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\nArt. 1º - Fica o Poder Executivo Municipal autorizado a incluir na Unidade Orçamentária 13.01 - Secretaria Municipal de Esportes e Lazer, despesas não previstas no orçamento 2017, criando para tanto o seguinte:\nELEMENTO DE DESPESA VALOR ( R$ ) 3.3.50.43.00.00 SUBVENÇÕES SOCIAIS 3.3.50.43.00.17 SUBVENCOES SOCIAIS AREA ESPORTE E LAZER 100.000,00 FONTE DE RECURSO 100000000000 RECURSOS ORDINÁRIOS PROGRAMA DE TRABALHO 27.811.1330.000.2135.0000 APOIO A ENTIDADES ESPORTIVAS E ATLETAS\nArt. 2º - O recurso a ser utilizado para atender ao disposto no artigo anterior é o proveniente de anulações de dotações orçamentárias, nos termos do que estabelece o Artigo 43, § 1º, item III, da Lei Federal 4.320/64, conforme segue:\nUNIDADE ORÇAMENTÁRIA: 13.01 - SECRETARIA MUNICIPAL DE ESPORTES E LAZER ELEMENTO DE DESPESA VALOR ( R$ ) 3.3.90.39.00.00 OUTROS SERVIÇOS DE TERCEIROS - PESSOA JURIDICA 3.3.90.39.76.00 PATROCINIOS 100.000,00 FONTE DE RECURSO 100000000000 RECURSOS ORDINÁRIOS PROGRAMA DE TRABALHO 27.811.1330.000.2135.0000 APOIO A ENTIDADES ESPORTIVAS E ATLETAS\nArt. 3º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, ES, 23 de maio de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.472, de 23 de maio de 2017; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07469",
+   "short": "Lei 7469/2017",
+   "title": "Lei nº 7.469, de 8 de maio de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/446",
+   "first_law": "lei-2017-07469",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-05-15",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/446/446_texto_integral.pdf",
+     "sha256": "09e8a960f413e5736cd2e2619b5f21ff28de15b7229ca615ffc1e64aeb03b9d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7469/2017 DISPÕE SOBRE A ALTERAÇÃO DO ARTIGO 1º DA LEI MUNICIPAL Nº 7.458, DE 29 DE DEZEMBRO DE 2016, DE CACHOEIRO DE ITAPEMIRIM E DÁ OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, NO USO DE SUAS ATRIBUIÇÕES LEGAIS, PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O Artigo 1º da Lei Municipal Nº 7.458/2016 passa a ter a seguinte redação:\nArt. 1º - A remuneração dos Cargos em Comissão, constantes da Estrutura Administrativa da Câmara Municipal de Cachoeiro de Itapemirim-ES, é a seguinte:\nCARGOS DE PROVIMENTO EM COMISSÃO NOMENCLATURA VENCIMENTOS (R$) Assessor Técnico 1.788,00 Assessor Corregedoria/Ouvidoria 1.541,00 Chefe de Gabinete 4.187,00 Contador 5.824,00 Diretor Geral 4.187,00 Procurador Legislativo Geral 4.187,00 Gerente de Limpeza e Manutenção 1.341,00 Secretário da Presidência 1.541,00\n§ 1º - Na fixação dos valores constantes do quadro acima, já foi considerado o índice inflacionário do exercício de 2016.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 08 de maio de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.469, de 8 de maio de 2017; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07468",
+   "short": "Lei 7468/2017",
+   "title": "Lei nº 7.468, de 8 de maio de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/423",
+   "first_law": "lei-2017-07468",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-05-15",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/423/423_texto_integral.pdf",
+     "sha256": "23754deabd86a0c00b09cba16aa38eefa77dd3bce9f66b490dd75e8a5000f480",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7468 DE 08 DE MAIO DE 2017.\nDISPÕE SOBRE REAJUSTE REMUNERATÓRIO DOS SERVIDORES EFETIVOS E COMISSIONADOS DA CÂMARA MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM-ES.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Autoriza-se o reajuste da remuneração de todos os servidores efetivos e comissionados desta Casa pelo percentual de 6,28% (seis vírgula vinte e oito por cento) correspondente ao índice oficial do IPCA/2016 (Índice Nacional de Preços ao Consumidor - Amplo).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 08 de maio de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.468, de 8 de maio de 2017; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07467",
+   "short": "Lei 7467/2017",
+   "title": "Lei nº 7.467, de 22 de março de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/418",
+   "first_law": "lei-2017-07467",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-03-23",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/418/418_texto_integral.pdf",
+     "sha256": "c49d469b8283d510aba590c2e40fffaeac6556a0eaa8f7812201d7e30bc5f64e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7467 DE 22 DE MARÇO DE 2017.\nAUTORIZA A ABERTURA DE CRÉDITO ESPECIAL PARA INCLUSÃO DE DESPESA NÃO PREVISTA NA SECRETARIA MUNICIPAL DE DESENVOLVIMENTO SOCIAL - SEMDES E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Poder Executivo Municipal autorizado a incluir na Unidade Orçamentária 09.02 - Secretaria Municipal de Desenvolvimento Social, despesas não previstas no orçamento 2017, criando para tanto o seguinte:\nUNIDADE ORÇAMENTÁRIA: 09.02 - SECRETARIA MUNICIPAL DE DESENVOLVIMENTO SOCIAL - SEMDES ELEMENTO DE DESPESA VALOR ( R$ ) 4.0.00.00.00.00 DESPESAS DE CAPITAL 4.4.00.00.00.00 INVESTIMENTOS 4.4.90.00.00.00 APLICAÇÕES DIRETAS 4.4.90.51.00.00 OBRAS E INSTALAÇÕES 4.4.90.51.02.99 OBRAS EM ANDAMENTO 266.207,12 FONTE DE RECURSO 139900000501 GESTÃO SUAS/FEAS - FUNCOP PROGRAMA DE TRABALHO R$ TOTAL 08.244.0917.000.2083 ATENDIMENTO A PESSOA EM SITUAÇÃO DE RISCO SOCIAL 266.207,12\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O recurso a ser utilizado para atender ao disposto no artigo anterior é o proveniente de anulações de dotações orçamentárias, nos termos do que estabelece o Artigo 43, § 1º, item III, da Lei Federal 4.320/64, conforme segue:\nUNIDADE ORÇAMENTÁRIA: 09.02 - SECRETARIA MUNICIPAL DE DESENVOLVIMENTO SOCIAL - SEMDES ELEMENTO DE DESPESA VALOR ( R$ ) 3.0.00.00.00.00 DESPESAS CORRENTES 3.3.00.00.00.00 OUTRAS DESPESAS CORRENTES 3.3.90.00.00.00 APLICAÇÕES DIRETAS 3.3.90.30.00.00 MATERIAL DE CONSUMO 3.3.90.30.07.00 GÊNEROS DE ALIMENTAÇÃO 200.000,00 FONTE DE RECURSO 139900000501 GESTÃO SUAS/FEAS - FUNCOP PROGRAMA DE TRABALHO 08.244.0915.000.2065.0000 MANUT.\nCOZINHA COMUNITÁRIA 200.000,00 ELEMENTO DE DESPESA VALOR ( R$ ) 4.0.00.00.00.00 DESPESAS DE CAPITAL 4.4.00.00.00.00 INVESTIMENTOS 4.4.90.00.00.00 APLICAÇÕES DIRETAS 4.4.90.52.00.00 EQUIPAMENTOS E MATERIAL PERMANENTE 4.4.90.52.99.00 OUTROS MATERIAIS PERMANENTES 66.207,12 FONTE DE RECURSO 139900000501 GESTÃO SUAS/FEAS - FUNCOP PROGRAMA DE TRABALHO 08.244.0916.000.2078.0000 FORTALEC DA REDE PROT SOC BÁSICA 66.207,12\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 22 de março de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.467, de 22 de março de 2017; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07466",
+   "short": "Lei 7466/2017",
+   "title": "Lei nº 7.466, de 21 de março de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/434",
+   "first_law": "lei-2017-07466",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-03-22",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/434/434_texto_integral.pdf",
+     "sha256": "a6a175cf0ac2b098a9755bcbcd790efef9fa14e8c7d5fd3bf73a16e424fe7fe1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7466 AUTORIZA O PODER EXECUTIVO MUNICIPAL A FIRMAR CONVÊNIO COM ENTIDADES DA SOCIEDADE CIVIL PARA TRANSFERÊNCIA DE RECURSOS FINANCEIROS, A TÍTULO DE SUBVENÇÃO E/OU AUXÍLIO, E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Poder Executivo Municipal autorizado a firmar Convênio com Entidades da Sociedade Civil para transferência de recursos financeiros, a título de subvenção e/ou auxílio, conforme quadro demonstrativo abaixo:\nFonte de Recurso Programa de Trabalho Natureza de Despesa Valor até R$ 1399 Fundo Estadual 08.244.0917.000.2084 Fortalecimento da Rede de Proteção Social Especial Subvenção Social a APAE - Associação de Pais e Amigos dos Excepcionais - 3.3.50.43.00.01 287.457,04 Subvenção Social ao Lar Nina Arueira - 3.3.50.43.00.02 60.640,00 Subvenção Social ao Asilo João XXIII - 3.3.50.43.00.03 231.820,00 Subvenção Social ao Instituto Pro-Vitae (Adelson Rebello Moreira) - 3.3.50.43.00.04 145.936,00 Subvenção Social a Caritas Diocesana - 3.3.50.43.00.06 108.000,00 1301 Fundo Federal 08.244.0917.000.2084 Fortalecimento da Rede de Proteção Social Especial Subvenção Social a APAE - Associação de Pais e Amigos dos Excepcionais - 3.3.50.43.00.01 96.610,32 Subvenção Social ao Lar Nina Arueira - 3.3.50.43.00.02 55.404,00 Subvenção Social ao Asilo João XXIII - 3.3.50.43.00.03 203.170,00 Subvenção Social ao Instituto Pro-Vitae (Adelson Rebello Moreira) - 3.3.50.43.00.04 136.972,00 Subvenção Social a Caritas Diocesana - 3.3.50.43.00.06 78.000,00 1000 Fundo Municipal 08.244.0917.000.2084 Fortalecimento da Rede de Proteção Social Especial Subvenção Social a APAE - Associação de Pais e Amigos dos Excepcionais - 3.3.50.43.00.01 266.000,00 Subvenção Social ao Lar Nina Arueira - 3.3.50.43.00.02 30.000,00 Subvenção Social ao Asilo João XXIII - 3.3.50.43.00.03 96.000,00 Subvenção Social ao Instituto Pro-Vitae (Adelson Rebello Moreira) - 3.3.50.43.00.04 78.000,00 Subvenção Social a Caritas Diocesana - 3.3.50.43.00.06 24.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Os recursos a serem utilizados para atender ao que dispõe esta Lei, são provenientes de dotações consignadas no Orçamento Programa do Município, exercício 2017, na Secretaria Municipal de Desenvolvimento Social - SEMDES.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entrará em vigor a partir da data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 21 de março de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.466, de 21 de março de 2017; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07463",
+   "short": "Lei 7463/2017",
+   "title": "Lei nº 7.463, de 22 de fevereiro de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/428",
+   "first_law": "lei-2017-07463",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-02-22",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/428/428_texto_integral.pdf",
+     "sha256": "b96989139d08d8e75799a3506f8b908b9ee82cc37459006ca9a4e82af75a3f8a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7463 DE 22 DE FEVEREIRO DE 2017.\nDISPÕE SOBRE A REALIZAÇÃO ANUAL DO DEZEMBRO VERMELHO, SENDO REALIZADAS ATIVIDADES DIRECIONADAS AO ENFRENTAMENTO DO HIV/AIDS DURANTE O MÊS DE DEZEMBRO.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Serão realizadas anualmente durante o mês de dezembro, a nível municipal, atividades e mobilizações direcionadas ao enfrentamento do HIV/AIDS e outras DST, com foco na conscientização, prevenção, assistência, proteção e promoção dos direitos humanos das pessoas vivendo com HIV/AIDS, denominado como Dezembro Vermelho.\nParágrafo único - Mediante a participação direta e a critério dos gestores, serão desenvolvidas atividades em consonância com os princípios do Sistema Único de Saúde (SUS) de modo integrado com o Poder Legislativo, as entidades e instituições do movimento social organizado e Organismos Internacionais, como forma de contribuir para a resposta brasileira à epidemia incluindo, dentre outras ações:\nI. Iluminação de prédios públicos com luzes de cor vermelha;\nII. Promoção de palestras e atividades educativas;\nIII. Veiculação de campanhas de mídia;\nIV. Realização de eventos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação.\nCachoeiro de Itapemirim/ES, 22 de fevereiro de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.463, de 22 de fevereiro de 2017; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2017-07462",
+   "short": "Lei 7462/2017",
+   "title": "Lei nº 7.462, de 22 de fevereiro de 2017",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/429",
+   "first_law": "lei-2017-07462",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2017-02-22",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2017/429/429_texto_integral.pdf",
+     "sha256": "ce48d5b06ec324fcf2c0fe6d7ff0f531324aa8b0eed0679756fa75a26460e036",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 7462 DE 22 DE FEVEREIRO DE 2017.\nDENOMINA VIA PÚBLICA NO MUNICÍPIO DE CACHOEIRO DE ITAPEMIRIM.\nO Presidente da Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, no uso de suas atribuições legais, PROMULGA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada como Rua \"DENIR BLUNCK SILVEIRA\", a Rua Projetada, que se inicia na Rua Firmino José Pereira, sendo seu término sem saída, no Bairro Marbrasa, conforme mapa em anexo do logradouro, no Município de Cachoeiro de Itapemirim-ES.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim/ES, 22 de fevereiro de 2017.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.462, de 22 de fevereiro de 2017; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2016-07449",
+   "short": "Lei 7449/2016",
+   "title": "Lei nº 7.449, de 9 de novembro de 2016",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/386",
+   "first_law": "lei-2016-07449",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2016-11-09",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2016/386/386_texto_integral.pdf",
+     "sha256": "7612db9b845255a080f47e6a5321febd9e5ab24b870a47e524a87483747d6ab0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7449 AUTORIZA A CÂMARA MUNICIPAL A CONSTRUIR E ALTERAR ÁREAS DE ACESSO CIRCUNVIZINHAS A SUA SEDE E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica a Câmara Municipal de Cachoeiro de Itapemirim autorizada a construir ou de qualquer forma modificar as áreas de acesso fisicamente ligadas a sua sede, bem como em todo terreno que se estende entre sua sede, a Praça Jerônymo Monteiro e a Rua Barão de Itapemirim.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 09 de novembro de 2016.\nCARLOS ROBERTO CASTEGLIONE DIAS Prefeito Municipal DECRETO Nº 26.558 DISPÕE SOBRE DESIGNAÇÃO TEMPORÁRIA DE PROFESSORES, NO EXERCÍCIO DE 2016.\nO PREFEITO MUNICIPAL DE CACHOEIRO DE ITAPEMIRIM, Estado do Espírito Santo, no uso de suas atribuições legais, tendo em vista o que consta dos Memorandos de Seq. n° 2-16050/2016, 2-16146/2016, 2-16197/2016 e 2-16661/2016, da SEME, RESOLVE:\nNome Cargo Disciplina\nC.H Localização Período ALBA LÍVIA DIAS PAULO PEB-A IV Ed. Básica 40 h/s Emeb Dr.ª Rita de Cássia Vieira Vereza 19/10/16 a 02/11/16 LUCIMARA COELHO LIMA TARGA PEB-A IV Ed. Básica 40 h/s Emeb São João da Lancha 31/10/16 a 23/12/16 ARIANA ZANEZI DA SILVA ARAUJO PEB-A IV Ed. Básica 40 h/s Emeb Sandra Monteiro de Vargas Piassi 04/11/16 a 18/11/16 RENATA MANTOVANELLI GOMES PEB-B IV Ed. Básica 25 h/s Emeb Prof. Florisbelo Neves 20/10/16 a 23/12/16 NEURI CRISTINA DALFIOR UNGARATO PEB-B IV Ed. Básica 25 h/s Emeb Dr. Pedro Nolasco Teixeira de Rezende 24/10/16 a 20/11/16 ANA PAULA MACHADO MENDONÇA PEB-B IV Ed. Básica 25 h/s Emeb Oswaldo Machado 24/10/16 a 23/12/16 FRANCIELE SILVA DE OLIVEIRA GROLA PEB-B IV Ed. Básica 25 h/s Emeb Prof.ª Ariette Moulin Costa 26/10/16 a 09/11/16 INGRID CABRAL FERNANDES PEB-B IV Ed. Básica 25 h/s Emeb Albertina Macedo 27/10/16 a 11/11/16 YARA PEÇANHA BETTCHER PEB-B IV Ed. Básica 25 h/s Emeb Córrego Vermelho 01/11/16 a 23/12/16 ISABELA VENÂNCIO PEB-C IV Ciências 40 h/s Emeb Jácomo Siloti/Emeb Maria das Dores Pinheiro Amaral 26/10/16 a 10/11/16 ELISSON SPOLADORI SCARTON PEB-C IV Matemática 25 h/s Emeb Prof. Florisbelo Neves 21/09/16 a 23/12/16 BRUNA DAL RIO BARCELOS DA SILVA PEB-C IV Ed. Física 25 h/s Emeb São Francisco de Assis 04/11/16 a 17/12/16 GABRIELA MACHADO MEDEIROS PAIVA PEB-C IV Arte 13 h/s Emeb Maria das Dores Pinheiro Amaral 29/09/16 a 23/12/16\nArt. 1° Designar temporariamente os professores abaixo relacionados, para atuarem junto às Unidades de Ensino do Município, vinculadas à Secretaria Municipal de Educação - SEME, conforme quadro com as respectivas cargas horárias, períodos e disciplinas discriminadas, de acordo com o Artigo 38 da Lei n° 3.995/94, fixando-lhes o vencimento mensal estabelecido em Lei.\nArt. 2° Este Decreto entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 08 de novembro de 2016.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.449, de 9 de novembro de 2016; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-07035",
+   "short": "Lei 7035/2014",
+   "title": "Lei nº 7.035, de 18 de julho de 2014",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/725",
+   "first_law": "lei-2014-07035",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-07-29",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2014/725/7035.pdf",
+     "sha256": "cdfa76fef4bbe98b8270926327d88561d192bb65d947bd5823b4c024d0d3bb68",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 7035 INSTITUI A POLÍTICA MUNICIPAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL SUSTENTÁVEL - PMSAN.\nO Prefeito do Município de Cachoeiro de Itapemirim, no uso das atribuições legais, e tendo em vista o interesse do Município em aderir ao Sistema Nacional/Estadual de Segurança Alimentar e Nutricional, onde estabelece os parâmetros para a elaboração do Plano Municipal de Segurança Alimentar e Nutricional - PLAMSAN, o disposto no art. 6o, da Constituição Federal, art. 2o da Lei Federal no 11.346, de 15 de setembro de 2006, assim como, art 2º da Lei Complementar Estadual nº 609, de 08 de dezembro de 2011, faço saber que a Câmara dos Vereadores aprovou e eu sanciono a seguinte Lei:\nLEI MUNICIPAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES PRELIMINARES\nArt. 1º. O Poder Público Municipal, em conformidade com o disposto nesta Lei, institui a Política Municipal de Segurança Alimentar e Nutricional Sustentável - PMSAN, partindo do princípio básico segundo o qual a Alimentação Adequada e Saudável é um Direito Absoluto, Intransmissível e Imprescritível, de natureza extrapatrimonial, de todos os seres humanos sem discriminação nenhuma.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. No âmbito da presente Lei, o Poder Executivo Municipal de Cachoeiro de Itapemirim fica autorizado a aderir o Sistema Nacional/Estadual de Segurança Alimentar e Nutricional Sustentável - SISAN, observando seus princípios e suas diretrizes contidos na Lei Complementar do Estado do Espírito Santo nº 609, de 8 de Dezembro de 2011 e na Lei Federal nº 11.346, de 15 de Setembro de 2006.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. A Segurança Alimentar e Nutricional consiste na realização do direito de todos ao acesso regular e permanente a alimentos de qualidade, em quantidade suficiente, sem comprometer o acesso a outras necessidades essenciais, tendo como base, práticas alimentares promotoras de saúde que respeitem a diversidade cultural e que sejam social, econômica e ambientalmente sustentáveis.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. A Política de Segurança Alimentar e Nutricional Sustentável é o conjunto de ações e programas planejados para garantir a oferta e o acesso à alimentação adequada e saudável à população residente no território municipal, promovendo os hábitos alimentares e o estilo de vida saudável, além de prestar assistência alimentar emergencial e criar condições favoráveis para o desenvolvimento social e económico sustentável do município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. A Política Municipal de Segurança Alimentar e Nutricional Sustentável será operacionalizada mediante o Plano Municipal de Segurança Alimentar e Nutricional - PLAMSAN, observada a natureza intersetorial no processo de sua elaboração, execução e avaliação.\nParágrafo único. A intersetorialidade refere-se às intervenções articuladas e coordenadas, utilizando-se os recursos humanos, materiais e financeiros disponíveis em cada órgãos ou entidade, de modo eficiente, direcionando-os para as ações e programas que obedeçam a uma escala de prioridade estabelecidas conjuntamente, evitando assim qualquer forma de enfrentamento fragmentada.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DA POLÍTICA MUNICIPAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL SUSTENTÁVEL\nArt. 6º. A Política Municipal de Segurança Alimentar e Nutricional Sustentável tem por objetivo realizar o Direito Humano à Alimentação Adequada e Saudável, promovendo ações e programas que compõem o Plano Municipal de Segurança Alimentar e Nutricional Sustentável.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. A Política Municipal de Segurança Alimentar e Nutricional Sustentável reger-se-á pelas seguintes diretrizes:\nI - Promoção do acesso universal à alimentação adequada e saudável, com prioridade para as famílias e pessoas em situação de insegurança alimentar e nutricional;\nII - Promoção do abastecimento e estruturação de sistemas sustentáveis e descentralizados, de base agroecológica, de produção, extração, processamento e distribuição de alimentos;\nIII - Instituição de processos permanentes de educação alimentar e nutricional, pesquisa, extensão e formação nas áreas de segurança alimentar e nutricional e do direito humano à alimentação adequada e saudável;\nIV - Promoção, universalização e coordenação das ações PODER EXECUTIVO MUNICIPAL ABEL SANT ANNA JUNIOR Vice - Prefeito DIÁRIO OFICIAL DO MUNICÍPIO Prefeitura Municipal de Cachoeiro de Itapemirim Secretaria Municipal de Administração e Serviços Internos Rua Brahim Antônio Seder, 34 - 3° Andar - Centro Cachoeiro de Itapemirim - ES E-mail: diariooficial.publicacao@gmail.com Publicações e Contatos (28) 3521-2001 Diário Oficial (28) 3522-4708 de segurança alimentar e nutricional voltadas para Povos e Comunidades Tradicionais de que trata o art. 3 o , inciso I, do Decreto do Presidente da República n o 6.040, de 7 de fevereiro de 2007;\nV - Fortalecimento das ações de alimentação e nutrição em todos os níveis da atenção à saúde, de modo articulado às demais ações de segurança alimentar e nutricional;\nVI - Promoção do acesso universal à água de qualidade e em quantidade suficiente, com prioridade para as famílias em situação de insegurança hídrica e para a produção de alimentos da agricultura familiar e da pesca e aquicultura;\nVII - Apoio a iniciativas de promoção da soberania alimentar, segurança alimentar e nutricional e do direito humano à alimentação adequada em âmbito internacional e a negociações internacionais baseadas nos princípios e diretrizes da Lei nº 11.346, de 2006; e\nVIII - Monitoramento da realização do direito humano à alimentação adequada e saudável.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DA GESTÃO DA POLÍTICA E DO SISTEMA DE SEGURANÇA ALIMENTAR E NUTRICIONAL\nArt. 8º. A PMSAN será implementada pelos órgãos públicos, entidades da sociedade civil integrantes do SISAN, conforme suas respectivas competências.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. O SISAN conta, no âmbito municipal, com três principais instâncias, que terão as seguintes atribuições, no que se refere à gestão da PMSAN, sem prejuízo às outras competências dispostas em outras normas legais:\nI - Conferência Municipal de Segurança Alimentar e Nutricional:\na) estabelecimento de balanço da situação de Segurança Alimentar e Nutricional Sustentável no Município, apontando os avanços e os desafios do processo de realização do Direito Humano à Alimentação Adequada e Saudável;\nb) indicação ao Conselho Municipal de Segurança Alimentar e Nutricional - COMSEAN das diretrizes e prioridades da PMSAN e do PLAMSAN; e\nc) formular recomendações para o fortalecimento do SISAN nas esferas Nacional e Estadual.\nII - Conselho Municipal de Segurança Alimentar e Nutricional - COMSEAN, órgão de assessoramento imediato do Prefeito Municipal:\na)organização e convocação da Conferência Municipal de Segurança Alimentar e Nutricional;\nb) sistematização das deliberações da Conferência Municipal de Segurança Alimentar e Nutricional e seu encaminhamento à Câmara Intersetorial de Segurança Alimentar e Nutricional/ CAISAN, responsável pela elaboração e coordenação do Plano Municipal de Segurança Alimentar e Nutricional - PLAMSAN;\nc) Interlocução com os CONSEAs Estadual e Nacional;\nd) apreciação e acompanhamento da elaboração do Plano Municipal de Segurança Alimentar e Nutricional e manifestação sobre o seu conteúdo final, bem como avaliação e monitoramento da sua implementação e proposição de alterações visando ao seu aprimoramento;\ne) normatização, em parceria com a CAISAN, a adesão das entidades da sociedade civil com ou sem fim lucrativo ao SISAN, observados os critérios adotados nas esferas Nacional e Estadual;\nf) contribuição para a proposição e disponibilização de mecanismos e instrumentos de exigibilidade do direito humano à alimentação adequada e saudável assim como monitoramento da sua aplicação;\ne\ng) promoção da participação e controle social, em sintonia com as ações mobilizadoras promovidas pelos demais COMSEAs municipais e as lideranças das Entidades da sociedade civil.\nIII - Câmara Intersetorial de Segurança Alimentar e Nutricional - CAISAN:\na)elaboração do PLAMSAN e coordenação, monitoramento e avaliação do processo de sua execução;\nb) instituição e coordenação de fórum para a interlocução e pactuação, com os órgãos e entidades municipais sobre a gestão e a integração dos programas e ações do PLAMSAN;\nc) interlocução com as Câmaras Estaduais e Nacional de Segurança Alimentar e Nutricional no âmbito de Fóruns de Pactuação Bi e Tripartite;\nd) elaboração de relatórios semestrais sobre o processo de execução do PLAMSAN e sua apresentação ao COMSEAN;\ne) normatização, em colaboração com o COMSEAN, a adesão das entidades da sociedade civil com ou sem fim lucrativo ao SISAN, observados os critérios adotados nas esferas Nacional e Estadual;\nf) contribuição para a proposição e disponibilização de mecanismos e instrumentos de exigibilidade do Direito Humano à Alimentação Adequada e Saudável, em colaboração com o COMSEAN; e\ng) promoção da intersetorialidade no desenvolvimento das Políticas Públicas e Privadas.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Sem prejuizo a qualquer outro dispositivo pertinente, a Conferência Municipal de SAN será convocada pelo Prefeito Municipal sob proposta do COMSEAN, observando uma periocidade de 4 anos.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O COMSEAN contará com 18 conselheiros titulares e igual número de suplentes, observada a proporcionalidade de 1/3 de representantes governamentais e 2/3 de representantes da sociedade civil.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. A seleção dos integrantes do COMSEAN representantes da sociedade civil será realizada sem interferência do poder público e deverá contemplar diferentes segmentos atuantes em áreas de grande interesse para a SAN.\n§ 1º. Conforme deliberação da IV Conferência Nacional de SAN, os ocupantes de cargos públicos governamentais de livre nomeação e exoneração, em qualquer esfera de governo, não poderão exercer o mandato de conselheiro como representante da sociedade civil, enquanto estiver exercendo o cargo, evitando assim qualquer conflito de interesse no exercício da função.\n§ 2º. Deverá ser estimulada a representação de grupos populacionais em situação de vulnerabilidade alimentar e insegurança alimentar e nutricional, bem como as entidades que lidam com esses segmentos, incluindo os Povos e Comunidades Tradicionais, conforme Decreto presidencial nº 6040/2007, que dispõe sobre a Política Nacional para os Povos e Comunidades Tradicionais;\ne também pessoas com necessidades alimentares especiais e afrodescendentes não contemplados no referido decreto.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A CAISAN será integrada pelos órgãos de Governo responsáveis pela execução das ações e programas de SAN, assim como aqueles que interferem no processo de planejamento.\n§ 1º. Sem prejuízo aos demais órgãos que podem participar, as seguintes Secretarias deverão necessariamente fazer parte da CAISAN: Agricultura, Assistência Social, Educação, Meio Ambiente, Planejamento e Saúde.\n§ 2º. Os titulares das Secretarias integrantes da CAISAN formarão o Pleno Secretarial, enquanto que os representantes governamentais do COMSEAs formarão o Pleno Executivo.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 - Caberá ao Governo Municipal de Cachoeiro de Itapemirim adotar providências necessárias para que o COMSEAN possa desempenhar as suas funções sem dificuldades, disponibilizando estrutura física bem como recursos financeiros, materiais e humanos necessários.\n§ 1º. O COMSEAN contará com uma equipe técnico-administrativa cujo número de integrantes crescerá com o evoluir do tempo, devendo inicialmente ser composto por um(a) secretario(a) executivo(a) qualificado, um(a) auxiliar técnico-administrativo(a) do nível médio e um(a) estagiário(a).\n§ 2º. Os recursos disponibilizados para o funcionamento do COMSEAN deverá contemplar, entre outros, diárias e passagens terrestres e aereas para facilitar os deslocamentos necessários dos conselheiros(as) assim como os servidores públicos vinculados ao conselho, fora do município e/ou fora do estado.\n§ 3º. Para facilitar a disponibilização dos recursos necessários, cabe ao Conselho apresentar o plano de suas necessidades com antecedência para que o Executivo Municipal possa incluir no seu Plano Orçamentário Anual/PLOA e no PPA as demandas do COMSEAN.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DO PLANO MUNICIPAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL\nArt. 15. O Plano Municipal de Segurança Alimentar e Nutricional, a ser construído intersetorialmente pela CAISAN e o COMSEAN, com base nas prioridades estabelecidas por este, a partir das deliberações da Conferência Municipal de Segurança Alimentar e Nutricional, é principal instrumento para operacionalização da PMSAN.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. O Plano Municipal de Segurança Alimentar e Nutricional deverá:\nI - conter análise da situação de segurança alimentar e nutricional do município;\nII - ser quadrienal de acordo com as deliberações das Conferências, Municipal, Estadual e Federal;\nIII - consolidar os programas e ações relacionados às diretrizes da PMSAN e indicar as prioridades, metas e requisitos orçamentários para a sua execução;\nIV - explicitar as responsabilidades dos órgãos e entidades municipais integrantes do SISAN, no âmbito do município e os mecanismos de integração e coordenação daquele Sistema com os sistemas setoriais de políticas públicas;\nV - incorporar estratégias territoriais e intersetoriais e visões articuladas das demandas das populações, com atenção para as especificidades dos diversos grupos populacionais em situação de vulnerabilidade e de insegurança alimentar e nutricional, respeitando a diversidade social, cultural, ambiental, étnico-racial, a equidade de gênero, determinadas condições de saúde; e\nVI - definir seus mecanismos de monitoramento e avaliação.\nParágrafo único. O Plano Municipal de Segurança Alimentar e Nutricional será revisado a cada dois anos, com base nas orientações das CAISAN, nas propostas do COMSEAN e no monitoramento da sua execução.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "## CAPÍTULO V DO FINANCIAMENTO DA POLÍTICA E DO SISTEMA DE SEGURANÇA ALIMENTAR E NUTRICIONAL NO ÂMBITO MUNICIPAL\nArt. 17. O financiamento da PMSAN será de responsabilidade do Poder Executivo Municipal, apoiado com recursos Federais e Estaduais.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. Fica criado o Fundo Municipal de Segurança Alimentar e Nutricional - FUMSAN com finalidade de financiar projetos destinados aos grupos de maior vulnerabilidade, além das ações de fortalecimento do COMSEAN e da CAISAN.\n§ 1º. Caberá à CAISAN apresentar uma proposta quanto as fontes de receitas do fundo de que trata o \"caput\" do presente artigo, que será incluída, após o parecer favorável do COMSEAN, na legislação que regulamentará a presente lei.\n§ 2º. A gestão do FUMSAN ficará a cargo da Secretaria Municipal de Desenvolvimnto Social - SEMDES, sendo o COMSEAN sua instância de controle social.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. Além dos recursos oriundos do FUMSAN, a Política de Segurança Alimentar e Nutricional Sustentável, contará com os das seguintes fontes:\nI - dotações orçamentárias municipais e dos demais entes federados destinadas aos diversos setores que compõem a segurança alimentar e nutricional; e\nII - recursos específicos para gestão e manutenção do SISAN, consignados nas respectivas peças orçamentárias: Lei de Diretrizes Orçamentária (LDO), Plano Orçamentário Anual (POA) e Plano Plurianual (PPA).\n§ 1º. O COMSEAN e a CAISAN poderão elaborar proposições aos respectivos orçamentos, a serem enviadas ao Executivo Municipal, previamente à elaboração dos projetos da lei orçamentária anual, propondo, inclusive, as ações prioritárias.\n§ 2º. A CAISAN, observando as indicações e prioridades apresentadas pelo COMSEAN articulará com as Secretarias afetas à SAN a proposição de dotação e metas para os programas e ações integrantes do respectivo plano de segurança alimentar e nutricional.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. A CAISAN discriminará, por meio de Portaria, anualmente, as ações orçamentárias prioritárias constantes do PLAMSAN e apresentará, após parecer favorável do COMSEAN:\nI - estratégias para adequar a cobertura das ações, sobretudo visando ao atendimento da população mais vulnerável; e\nII - a revisão de mecanismos de implementação para a garantia da equidade no acesso da população às ações de segurança alimentar e nutricional.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. As entidades privadas com e sem fins lucrativos que aderirem ao SISAN poderão firmar termos de parceria, contratos e convênios com órgãos e entidades de Segurança Alimentar e Nutricional do Município.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DO MONITORAMENTO E AVALIAÇÃO DA POLÍTICA MUNICIPAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL\nArt. 22. O monitoramento e avaliação da PMSAN será feito por sistema constituído de instrumentos, metodologias e recursos capazes de aferir a realização progressiva do direito humano à alimentação adequada e saudável, o grau de implementação daquela Política e o atendimento dos objetivos e metas estabelecidas e pactuadas no Plano Municipal de Segurança Alimentar e Nutricional.\n§ 1º. O monitoramento e avaliação da PMSAN deverá contribuir para o fortalecimento dos sistemas de informação existentes nos diversos setores que a compõem e para o desenvolvimento de sistema articulado de informação em todas as esferas de governo.\n§ 2º. O sistema de monitoramento e avaliação utilizar-se-á de informações e indicadores disponibilizados nos sistemas de informações existentes em todos os setores e esferas de governo.\n§ 3º. Caberá à CAISAN tornar públicas as informações relativas à segurança alimentar e nutricional da população.\n§ 4º. O sistema referido no \"caput\" deste artigo terá como princípios a participação social, equidade, transparência, publicidade e facilidade de acesso às informações.\n§ 5º. O sistema de monitoramento e avaliação deverá organizar, de forma integrada, os indicadores existentes nos diversos setores e contemplar as seguintes dimensões de análise:\nI - produção de alimentos;\nII - disponibilidade e consumo de alimentos;\nIII - renda e condições de vida;\nIV - acesso à alimentação adequada e saudável, incluindo água;\nV - saúde, nutrição e acesso a serviços relacionados;\nVI - educação; e\nVII - programas e ações relacionadas a segurança alimentar e nutricional.\n§ 6º. O sistema de monitoramento e avaliação deverá identificar os grupos populacionais mais vulneráveis à violação do direito humano à alimentação adequada e saudável, consolidando dados sobre as condições de saúde, as desigualdades sociais, regionais, étnico-raciais e de gênero.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DAS DISPOSIÇÕES FINAIS\nArt. 23. A CAISAN, em colaboração com o COMSEAN, elaborará o primeiro Plano Municipal de Segurança Alimentar e Nutricional no prazo de até doze meses a contar da data da publicação desta lei, observado o disposto no art. 14.\nParágrafo único. O primeiro Plano Municipal de Segurança Alimentar e Nutricional deverá conter políticas, programas e ações relacionados, entre outros, aos seguintes temas:\nI - oferta de alimentos aos estudantes, trabalhadores e pessoas em situação de vulnerabilidade alimentar;\nII - transferência de renda;\nIII - educação permanente para segurança alimentar e nutricional;\nIV - apoio a pessoas de baixa renda com necessidades alimentares especiais;\nV - promoção do aleitamento materno exclusive nos primeiros seis meses de vida, criação e fortalecimento dos bancos de leite humano;\nVI - fortalecimento da agricultura familiar, da produção urbana e periurbana de alimentos e de hortas escolares e comunitárias;\nVII - aquisição governamental de alimentos provenientes da agricultura familiar para o abastecimento e formação de estoques;\nVIII - mecanismos de garantia de preços mínimos para os produtos da agricultura familiar e da sociobiodiversidade;\nIX - acesso à terra e ao território;\nX - conservação, manejo e uso sustentável da agrobiodiversidade;\nXI - alimentação e nutrição para a saúde;\nXII - vigilância sanitária de alimentos;\nXIII - acesso à água de qualidade, em quantidade suficiente para consumo humano e para produção de alimentos;\nXIV - assistência alimentar emergencial;\nXV - segurança alimentar e nutricional dos Povos e Comunidades Tradicionais e dos Assentados de Reforma Agrária;\nXVI - estabelecimento dos mecanismos de exigibilidade do Direito Humano à Alimentação Adequada e saudável;\nXVII - produção comercialização de alimentos agroecológicos e orgânicos, com adoção de medidas capazes de facilitar a aquisição dos mesmos pelas famílias de baixa renda;\nXVIII - Preservação e conservação de recursos naturais renováveis, nascentes e mananciais.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24 . Revogam-se as disposições em contrário.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. Esta Lei entra em vigor na data de sua publicação.\nCachoeiro de Itapemirim, 18 de julho de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 7.035, de 18 de julho de 2014; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-06845",
+   "short": "Lei 6845/2013",
+   "title": "Lei nº 6.845, de 29 de outubro de 2013",
+   "url": "https://sapl.cachoeirodeitapemirim.es.leg.br/norma/431",
+   "first_law": "lei-2013-06845",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-10-31",
+     "source_url": "https://sapl.cachoeirodeitapemirim.es.leg.br/media/sapl/public/normajuridica/2013/431/431_texto_integral.pdf",
+     "sha256": "475167fa964e49ddd28ba6043ad29efe22cb3654601bb67c64108a57ac8daa78",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6845, DE 29 DE OUTUBRO DE 2013 INSTITUI O \"DIA DE LUTA CONTRA A HOMOFOBIA\" E DÁ OUTRAS PROVIDÊNCIAS.\nA Câmara Municipal de Cachoeiro de Itapemirim, Estado do Espírito Santo, APROVA e o Prefeito Municipal SANCIONA a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o dia 17 de maio como o \"Dia de Luta contra a Homofobia\" no âmbito do Município de Cachoeiro de Itapemirim-ES.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Inclui no Calendário Oficial do município, o \"Dia de Luta contra a Homofobia\".\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nCachoeiro de Itapemirim, 29 de outubro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.845, de 29 de outubro de 2013; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
