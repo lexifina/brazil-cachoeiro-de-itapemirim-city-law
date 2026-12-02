@@ -1,0 +1,21 @@
+{
+ "corpus": "br/espirito-santo/cachoeiro-de-itapemirim/acts",
+ "path": "brazil/espirito-santo/cachoeiro-de-itapemirim/acts",
+ "acts": 174,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Cachoeiro de Itapemirim (SAPL)",
+ "name": "Cachoeiro de Itapemirim",
+ "code": "BR-ES-CACHOEIRO-DE-ITAPEMIRIM",
+ "language": "pt",
+ "coverage": "174 acts, 174 dated versions from 2007-01-12 to 2020-06-23; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2007-01-12",
+ "record_to": "2026-11-04",
+ "checked_on": "2026-11-04",
+ "record_note": "Publisher: Câmara Municipal de Cachoeiro de Itapemirim (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
